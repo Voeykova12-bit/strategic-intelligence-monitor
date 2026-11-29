@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-28T14:19:39.244796+00:00",
+  "updated_at": "2026-11-29T14:23:14.738373+00:00",
   "source_count": 43,
-  "item_count": 3790,
+  "item_count": 3799,
   "retention_days": 365,
   "categories": [
     {
@@ -86,11 +86,11 @@
     },
     {
       "source": "РБК — бизнес и экономика",
-      "added": 3
+      "added": 0
     },
     {
       "source": "Коммерсантъ — новости",
-      "added": 2
+      "added": 5
     },
     {
       "source": "Ведомости — новости",
@@ -98,7 +98,7 @@
     },
     {
       "source": "Sostav — маркетинг и бренды",
-      "added": 0
+      "added": 2
     },
     {
       "source": "CNews — бизнес и технологии",
@@ -114,7 +114,7 @@
     },
     {
       "source": "АВТОСТАТ — авторынок",
-      "added": 6
+      "added": 1
     },
     {
       "source": "РБК Недвижимость — рынок недвижимости",
@@ -137,7 +137,7 @@
     },
     {
       "source": "Retail Dive",
-      "added": 4,
+      "added": 3,
       "status": "ok"
     },
     {
@@ -197,8 +197,8 @@
     },
     {
       "source": "РБК Тренды",
-      "added": 0,
-      "status": "no_dated_items"
+      "added": 1,
+      "status": "ok"
     },
     {
       "source": "ФармМедПром",
@@ -273,7 +273,7 @@
     {
       "source": "Банк России — исследования",
       "added": 0,
-      "status": "no_dated_items"
+      "status": "error"
     }
   ],
   "errors": [
@@ -291,6 +291,10 @@
     },
     {
       "source": "ВЦИОМ",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Банк России — исследования",
       "error": "HTTP Error 403: Forbidden"
     }
   ],
@@ -6573,6 +6577,37 @@
       "pdf_urls": [],
       "research_primary": false,
       "publisher_id": "adindex.ru"
+    },
+    {
+      "id": "bf372a7bb46cb9ee19",
+      "title": "Ипотека в России: итоги октября 2026 года в цифрах - Frank RG",
+      "url": "https://frankrg.com/news/ipoteka-v-rossii-itogi-oktyabrya-2026-goda-v-tsifrah",
+      "source": "Frank RG",
+      "published_at": "2026-11-25T00:00:00+00:00",
+      "summary": "Итоги работы крупнейших ипотечных банков в октябре 2026 года: последние новости ипотеки, средняя ставка в России, прогноз - Frank RG",
+      "categories": [
+        "BanksFintech"
+      ],
+      "primary_category": "BanksFintech",
+      "topics": [
+        "Исследования и прогнозы"
+      ],
+      "brands": [],
+      "score": 4.0,
+      "strategic_relevance_score": 80,
+      "why_it_matters": "Сигнал влияет на рыночный, потребительский или коммуникационный контекст и может быть полезен для стратегической работы. Есть исследовательская или прогнозная база.",
+      "market_scope": "Russia",
+      "metrics": [],
+      "image_url": "",
+      "source_quality": 4.8,
+      "content_type": "forecast",
+      "future_signal": true,
+      "future_horizon": [
+        "future"
+      ],
+      "pdf_urls": [],
+      "research_primary": true,
+      "publisher_id": "frankrg.com"
     },
     {
       "id": "482f317ea43bb29a9d",
@@ -56749,11 +56784,11 @@
       "published_at": "2026-11-27T00:00:00+00:00",
       "summary": "Сбербанк и автозавод «Москвич» подписали соглашение сроком на 3 года о стратегическом сотрудничестве в области искусственного интеллекта и технологий. Как ...",
       "categories": [
-        "Automotive",
         "BanksFintech",
+        "Automotive",
         "TechnologyAI"
       ],
-      "primary_category": "Automotive",
+      "primary_category": "BanksFintech",
       "topics": [
         "Digital и технологии"
       ],
@@ -56766,7 +56801,7 @@
       "relevance_reasons": [
         "крупный игрок"
       ],
-      "why_it_matters": "Важен для понимания продаж, цен, модельного ряда, дилерской сети и конкурентной динамики авторынка. В фокусе: Сбер, Москвич. Отобрано как: крупный игрок.",
+      "why_it_matters": "Может менять банковские офферы, финтех-сервисы, клиентское поведение и коммуникационную конкуренцию. В фокусе: Сбер, Москвич. Отобрано как: крупный игрок.",
       "client_matches": {},
       "market_scope": "Russia",
       "future_horizon": [],
@@ -62705,6 +62740,39 @@
       "publisher_id": "rbc.ru"
     },
     {
+      "id": "eecff1bd653a72f32c",
+      "title": "«Роскосмос» сообщил о планах расширить задачи GigaChat на МКС",
+      "url": "https://kommersant.ru/doc/9145287",
+      "source": "Коммерсантъ — новости",
+      "published_at": "2026-11-29T11:39:57+00:00",
+      "summary": "«Роскосмос» намерен поручить нейросети GigaChat больше задач на Международной космической станции (МКС). О планах сообщил замгендиректора госкорпорации по цифровой трансформации Дмитрий Горшков на конференции «AIJ Путешествие в мир искусственного интеллекта».",
+      "categories": [
+        "TechnologyAI"
+      ],
+      "primary_category": "TechnologyAI",
+      "topics": [
+        "Форматы и экспансия",
+        "Digital и технологии"
+      ],
+      "brands": [],
+      "score": 2.7,
+      "strategic_relevance_score": 54,
+      "relevance_reasons": [
+        "будущий горизонт"
+      ],
+      "why_it_matters": "Материал влияет на рыночный или конкурентный контекст. Горизонт: future. Отобрано как: будущий горизонт.",
+      "client_matches": {},
+      "market_scope": "Global",
+      "future_horizon": [
+        "future"
+      ],
+      "future_signal": true,
+      "content_type": "company_plan",
+      "metrics": [],
+      "source_quality": 4.6,
+      "publisher_id": "kommersant.ru"
+    },
+    {
       "id": "e1c458e7425b83e469",
       "title": "«Самолет» обжаловал взыскание 284 млн рублей в пользу 2R-Media",
       "url": "https://sostav.ru/publication/samolet-obzhaloval-vzyskanie-284-mln-rublej-v-polzu-2r-media-88977.html",
@@ -65039,6 +65107,45 @@
       "publisher_id": "rbc.ru"
     },
     {
+      "id": "d8ac8204eeca68645c",
+      "title": "Mastercard: розничные продажи в США в «черную пятницу» выросли на 5,8%",
+      "url": "https://kommersant.ru/doc/9145302",
+      "source": "Коммерсантъ — новости",
+      "published_at": "2026-11-29T12:35:43+00:00",
+      "summary": "Согласно предварительным данным Mastercard SpendingPulse (MC), объем розничных продаж в США в минувшую «черную пятницу», 27 ноября, вырос на 5,8% по сравнению с «черной пятницей» 2025 года. Система MC SpendingPulse отслеживает розничные продажи как в обычных магазинах, так и в интернете, охватывая все виды платежей.",
+      "categories": [
+        "Retail",
+        "BanksFintech",
+        "Consumer"
+      ],
+      "primary_category": "Retail",
+      "topics": [
+        "Рынок и продажи"
+      ],
+      "brands": [],
+      "score": 2.6,
+      "strategic_relevance_score": 52,
+      "relevance_reasons": [
+        "рынок / бизнес",
+        "есть данные"
+      ],
+      "why_it_matters": "Показывает изменение в бизнесе ритейла: формате, продажах, ценах, ассортименте или конкурентной динамике. Отобрано как: рынок / бизнес, есть данные.",
+      "client_matches": {},
+      "market_scope": "Global",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [
+        {
+          "type": "Продажи",
+          "value": "5,8%",
+          "context": "Mastercard: розничные продажи в США в «черную пятницу» выросли на 5,8%."
+        }
+      ],
+      "source_quality": 4.6,
+      "publisher_id": "kommersant.ru"
+    },
+    {
       "id": "01fd4c7611b504c50a",
       "title": "Закрытый фонд инвестировал миллиарда в российского «убийцу» Cisco",
       "url": "https://cnews.ru/news/top/2026-11-25_zakrytyj_paevyj_fond_investiroval",
@@ -67276,6 +67383,43 @@
       "content_type": "news",
       "source_quality": 4.0,
       "publisher_id": "sostav.ru"
+    },
+    {
+      "id": "f8f4dfacbf71a3b5cb",
+      "title": "На субботних торгах спросом пользовались акции «Русагро» и ВТБ",
+      "url": "https://finam.ru/publications/item/na-subbotnikh-torgakh-sprosom-polzovalis-aktsii-rusagro-i-vtb-20261128-2043?news_to_finamb=new_compaigns",
+      "source": "Finam — компании и рынки",
+      "published_at": "2026-11-28T17:43:09+00:00",
+      "summary": "Продажами отметились бумаги «М.видео», «ЭсЭфАй», «Астры», ОВК, «Сбера»...",
+      "categories": [
+        "BanksFintech",
+        "FMCG"
+      ],
+      "primary_category": "BanksFintech",
+      "topics": [
+        "Рынок и продажи",
+        "Потребитель"
+      ],
+      "brands": [
+        "ВТБ",
+        "Русагро"
+      ],
+      "score": 2.5,
+      "strategic_relevance_score": 50,
+      "relevance_reasons": [
+        "рынок / бизнес",
+        "потребитель",
+        "крупный игрок"
+      ],
+      "why_it_matters": "Может менять банковские офферы, финтех-сервисы, клиентское поведение и коммуникационную конкуренцию. В фокусе: ВТБ, Русагро. Отобрано как: рынок / бизнес, потребитель, крупный игрок.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.0,
+      "publisher_id": "finam.ru"
     },
     {
       "id": "742e69b757177d11fe",
@@ -87704,6 +87848,35 @@
       "publisher_id": "rbc.ru"
     },
     {
+      "id": "b7f9d7d269264a58c5",
+      "title": "Стали известны спикеры форума автобизнеса «AI-революция – 2026»",
+      "url": "https://autostat.ru/news/63566",
+      "source": "АВТОСТАТ — авторынок",
+      "published_at": "2026-11-27T00:00:00+00:00",
+      "summary": "Несмотря на то, что искусственный интеллект (AI) может ответить на любой вопрос, экспертности ему все же порой не хватает. А найти ее представители автобизнеса смогут ...",
+      "categories": [
+        "Automotive"
+      ],
+      "primary_category": "Automotive",
+      "topics": [
+        "Digital и технологии",
+        "Исследования и прогнозы"
+      ],
+      "brands": [],
+      "score": 2.0,
+      "strategic_relevance_score": 40,
+      "relevance_reasons": [],
+      "why_it_matters": "Важен для понимания продаж, цен, модельного ряда, дилерской сети и конкурентной динамики авторынка.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.8,
+      "publisher_id": "autostat.ru"
+    },
+    {
       "id": "90d4c979e6cf431cc3",
       "title": "Электромобиль АМБЕРАВТО А5 прошел сертификацию и снова появится в продаже",
       "url": "https://autostat.ru/news/63576",
@@ -87724,35 +87897,6 @@
         "рынок / бизнес"
       ],
       "why_it_matters": "Важен для понимания продаж, цен, модельного ряда, дилерской сети и конкурентной динамики авторынка. Отобрано как: рынок / бизнес.",
-      "client_matches": {},
-      "market_scope": "Russia",
-      "future_horizon": [],
-      "future_signal": false,
-      "content_type": "news",
-      "metrics": [],
-      "source_quality": 4.8,
-      "publisher_id": "autostat.ru"
-    },
-    {
-      "id": "b7f9d7d269264a58c5",
-      "title": "Стали известны спикеры форума автобизнеса «AI-революция – 2026»",
-      "url": "https://autostat.ru/news/63566",
-      "source": "АВТОСТАТ — авторынок",
-      "published_at": "2026-11-27T00:00:00+00:00",
-      "summary": "Несмотря на то, что искусственный интеллект (AI) может ответить на любой вопрос, экспертности ему все же порой не хватает. А найти ее представители автобизнеса смогут ...",
-      "categories": [
-        "Automotive"
-      ],
-      "primary_category": "Automotive",
-      "topics": [
-        "Digital и технологии",
-        "Исследования и прогнозы"
-      ],
-      "brands": [],
-      "score": 2.0,
-      "strategic_relevance_score": 40,
-      "relevance_reasons": [],
-      "why_it_matters": "Важен для понимания продаж, цен, модельного ряда, дилерской сети и конкурентной динамики авторынка.",
       "client_matches": {},
       "market_scope": "Russia",
       "future_horizon": [],
@@ -101016,6 +101160,70 @@
       "publisher_id": "finam.ru"
     },
     {
+      "id": "b1e63e090f83a09a98",
+      "title": "IKEA меняет формат магазинов, чтобы вернуть покупателей",
+      "url": "https://sostav.ru/publication/ikea-menyaet-format-magazinov-chtoby-vernut-pokupatelej-88995.html",
+      "source": "Sostav — маркетинг и бренды",
+      "published_at": "2026-11-29T10:01:00+00:00",
+      "summary": "Шведский ретейлер делает ставку на небольшие городские точки",
+      "categories": [
+        "Retail",
+        "Consumer"
+      ],
+      "primary_category": "Retail",
+      "topics": [
+        "Потребитель"
+      ],
+      "brands": [],
+      "score": 1.8,
+      "strategic_relevance_score": 36,
+      "relevance_reasons": [
+        "потребитель"
+      ],
+      "why_it_matters": "Показывает изменение в бизнесе ритейла: формате, продажах, ценах, ассортименте или конкурентной динамике. Отобрано как: потребитель.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.2,
+      "publisher_id": "sostav.ru"
+    },
+    {
+      "id": "a3bc8f0f0c15231a78",
+      "title": "«Яндекс» предложил пользователям Telegram позвонить «Алисе AI»",
+      "url": "https://sostav.ru/publication/yandeks-predlozhil-polzovatelyam-telegram-pozvonit-alise-ai-88992.html",
+      "source": "Sostav — маркетинг и бренды",
+      "published_at": "2026-11-28T15:01:00+00:00",
+      "summary": "Команда нейросети запустила горячую линию в рамках промокампании режима «Действуй!»",
+      "categories": [
+        "TechnologyAI"
+      ],
+      "primary_category": "TechnologyAI",
+      "topics": [
+        "Цены и промо",
+        "Маркетинг и медиа",
+        "Digital и технологии",
+        "Запуск продукта/сервиса"
+      ],
+      "brands": [],
+      "score": 1.8,
+      "strategic_relevance_score": 36,
+      "relevance_reasons": [
+        "маркетинг"
+      ],
+      "why_it_matters": "Материал влияет на рыночный или конкурентный контекст. Отобрано как: маркетинг.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.2,
+      "publisher_id": "sostav.ru"
+    },
+    {
       "id": "980f432a193efe2dfe",
       "title": "АКРА присвоило статус «под наблюдением» по кредитному рейтингу «Каршеринг Руссия» на уровне BBB+(RU)",
       "url": "https://finam.ru/publications/item/akra-prisvoilo-status-pod-nablyudeniem-po-kreditnomu-reytingu-karshering-russiya-na-urovne-bbbru-20261127-1650?news_to_finamb=new_compaigns",
@@ -110735,6 +110943,90 @@
       "content_type": "news",
       "source_quality": 4.0,
       "publisher_id": "sostav.ru"
+    },
+    {
+      "id": "1bb562bd1c377897c3",
+      "title": "Путин поздравил худрука Театра наций Миронова с 60-летием",
+      "url": "https://kommersant.ru/doc/9145220",
+      "source": "Коммерсантъ — новости",
+      "published_at": "2026-11-29T08:25:46+00:00",
+      "summary": "Президент России Владимир Путин поздравил с 60-летием народного артиста России, художественного руководителя Театра наций Евгения Миронова. Глава государства отметил вклад актера в развитие отечественного кинематографа и театрального искусства.",
+      "categories": [
+        "BanksFintech"
+      ],
+      "primary_category": "BanksFintech",
+      "topics": [
+        "Бизнес-изменения"
+      ],
+      "brands": [],
+      "score": 1.6,
+      "strategic_relevance_score": 32,
+      "relevance_reasons": [],
+      "why_it_matters": "Может менять банковские офферы, финтех-сервисы, клиентское поведение и коммуникационную конкуренцию.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.6,
+      "publisher_id": "kommersant.ru"
+    },
+    {
+      "id": "55ab27f39d463719dc",
+      "title": "Трамп потребовал сделать термин «сверхинтеллект» обязательным к использованию",
+      "url": "https://kommersant.ru/doc/9145155",
+      "source": "Коммерсантъ — новости",
+      "published_at": "2026-11-29T01:48:13+00:00",
+      "summary": "Президент США Дональд Трамп считает, что нейросеть, обученную на огромном массиве текстов и данных, точнее называть «сверхинтеллектом», а не «искусственным интеллектом». В связи с этим он поручил председателю Комиссии по ценным бумагам и биржам (SEC) Полу Аткинсу сделать обязательным использование термина «сверхинтеллект» (Super Intelligence).",
+      "categories": [
+        "TechnologyAI"
+      ],
+      "primary_category": "TechnologyAI",
+      "topics": [
+        "Digital и технологии"
+      ],
+      "brands": [],
+      "score": 1.6,
+      "strategic_relevance_score": 32,
+      "relevance_reasons": [],
+      "why_it_matters": "Материал влияет на рыночный или конкурентный контекст.",
+      "client_matches": {},
+      "market_scope": "Global",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.6,
+      "publisher_id": "kommersant.ru"
+    },
+    {
+      "id": "23f6a6b8f518c259da",
+      "title": "В РПЦ рассказали об интересе патриарха Кирилла к ИИ",
+      "url": "https://kommersant.ru/doc/9145153",
+      "source": "Коммерсантъ — новости",
+      "published_at": "2026-11-29T00:29:20+00:00",
+      "summary": "Патриарх Московский и всея Руси Кирилл хорошо разбирается в современной информационно-технологической повестке, включая развитие искусственного интеллекта. Об этом в интервью ТАСС сообщил председатель синодального отдела по взаимоотношениям Церкви с обществом и СМИ Владимир Легойда.",
+      "categories": [
+        "TechnologyAI"
+      ],
+      "primary_category": "TechnologyAI",
+      "topics": [
+        "Digital и технологии"
+      ],
+      "brands": [],
+      "score": 1.6,
+      "strategic_relevance_score": 32,
+      "relevance_reasons": [],
+      "why_it_matters": "Материал влияет на рыночный или конкурентный контекст.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.6,
+      "publisher_id": "kommersant.ru"
     },
     {
       "id": "7551ec4406fcd12a84",
