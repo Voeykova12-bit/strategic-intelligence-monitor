@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-03T05:09:54.224314+00:00",
+  "updated_at": "2026-12-03T06:12:36.881365+00:00",
   "source_count": 43,
-  "item_count": 4030,
+  "item_count": 4037,
   "retention_days": 365,
   "categories": [
     {
@@ -74,7 +74,7 @@
   "source_stats": [
     {
       "source": "Retail.ru — новости",
-      "added": 2
+      "added": 0
     },
     {
       "source": "Retail.ru — статьи",
@@ -86,31 +86,31 @@
     },
     {
       "source": "РБК — бизнес и экономика",
-      "added": 0
-    },
-    {
-      "source": "Коммерсантъ — новости",
-      "added": 6
-    },
-    {
-      "source": "Ведомости — новости",
       "added": 1
     },
     {
+      "source": "Коммерсантъ — новости",
+      "added": 0
+    },
+    {
+      "source": "Ведомости — новости",
+      "added": 0
+    },
+    {
       "source": "Sostav — маркетинг и бренды",
-      "added": 5
+      "added": 0
     },
     {
       "source": "CNews — бизнес и технологии",
-      "added": 14
+      "added": 1
     },
     {
       "source": "ТАСС — экономика и компании",
-      "added": 3
+      "added": 2
     },
     {
       "source": "Finam — компании и рынки",
-      "added": 10
+      "added": 1
     },
     {
       "source": "АВТОСТАТ — авторынок",
@@ -118,7 +118,7 @@
     },
     {
       "source": "РБК Недвижимость — рынок недвижимости",
-      "added": 2
+      "added": 1
     },
     {
       "source": "Банк России — новости",
@@ -262,8 +262,8 @@
     },
     {
       "source": "PROfashion",
-      "added": 3,
-      "status": "ok"
+      "added": 0,
+      "status": "error"
     },
     {
       "source": "Fashion Consulting Group — Telegram",
@@ -279,7 +279,7 @@
   "errors": [
     {
       "source": "АВТОСТАТ — авторынок",
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "Росстат — новости статистики",
@@ -296,6 +296,10 @@
     {
       "source": "ВЦИОМ",
       "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "PROfashion",
+      "error": "<urlopen error timed out>"
     },
     {
       "source": "Банк России — исследования",
@@ -44109,6 +44113,65 @@
       "publisher_id": "rbc.ru"
     },
     {
+      "id": "5c7ba83ccebba0c03f",
+      "title": "МТС Ads создал новый рекламный формат для Telegram Ads",
+      "url": "https://adindex.ru/news/digital/2026/12/3/351865.phtml",
+      "source": "AdIndex — реклама и медиа",
+      "published_at": "2026-12-03T05:46:12+00:00",
+      "summary": "Новости Бизнес СМИ AdIndex из рубрики Диджитал — МТС Ads создал новый рекламный формат для Telegram Ads — Новости рекламы, кейсы продвижения, видеоинтервью, экспертиза, рейтинги, аналитика и тренды промо; весь деловой мир маркетинга в одном медиа.",
+      "categories": [
+        "MediaAdvertising",
+        "Telecom"
+      ],
+      "primary_category": "MediaAdvertising",
+      "topics": [
+        "Маркетинг и медиа"
+      ],
+      "brands": [],
+      "score": 3.3,
+      "strategic_relevance_score": 66,
+      "why_it_matters": "Сигнал влияет на рыночный, потребительский или коммуникационный контекст и может быть полезен для стратегической работы.",
+      "market_scope": "Russia",
+      "metrics": [],
+      "image_url": "",
+      "source_quality": 4.5,
+      "content_type": "news",
+      "future_signal": false,
+      "future_horizon": [],
+      "pdf_urls": [],
+      "research_primary": false,
+      "publisher_id": "adindex.ru"
+    },
+    {
+      "id": "b083092ed4e152b0dc",
+      "title": "Instagram* будет ограничивать охваты ИИ-контента без маркировки",
+      "url": "https://adindex.ru/news/digital/2026/12/3/351863.phtml",
+      "source": "AdIndex — реклама и медиа",
+      "published_at": "2026-12-03T05:10:08+00:00",
+      "summary": "Новости Бизнес СМИ AdIndex из рубрики Диджитал — Instagram* будет ограничивать охваты ИИ-контента без маркировки — Новости рекламы, кейсы продвижения, видеоинтервью, экспертиза, рейтинги, аналитика и тренды промо; весь деловой мир маркетинга в одном медиа.",
+      "categories": [
+        "MediaAdvertising"
+      ],
+      "primary_category": "MediaAdvertising",
+      "topics": [
+        "Маркетинг и медиа"
+      ],
+      "brands": [],
+      "score": 3.3,
+      "strategic_relevance_score": 66,
+      "why_it_matters": "Сигнал влияет на рыночный, потребительский или коммуникационный контекст и может быть полезен для стратегической работы.",
+      "market_scope": "Russia",
+      "metrics": [],
+      "image_url": "",
+      "source_quality": 4.5,
+      "content_type": "news",
+      "future_signal": false,
+      "future_horizon": [],
+      "pdf_urls": [],
+      "research_primary": false,
+      "publisher_id": "adindex.ru"
+    },
+    {
       "id": "f9f8729d39d7273060",
       "title": "Coca-Cola «увела» у PepsiCo контракт с крупной сетью кинотеатров",
       "url": "https://adindex.ru/news/tendencies/2026/12/3/351862.phtml",
@@ -87381,6 +87444,67 @@
       "publisher_id": "sostav.ru"
     },
     {
+      "id": "3bf836516fe8de27a7",
+      "title": "Володин отметил вклад юристов в совершенствование законодательства РФ",
+      "url": "https://tass.ru/obschestvo/28379405",
+      "source": "ТАСС — экономика и компании",
+      "published_at": "2026-12-03T05:56:52+00:00",
+      "summary": "Председатель Госдумы отметил, что они многое делают для развития правоприменительной практики",
+      "categories": [
+        "BanksFintech"
+      ],
+      "primary_category": "BanksFintech",
+      "topics": [
+        "Регулирование"
+      ],
+      "brands": [],
+      "score": 2.1,
+      "strategic_relevance_score": 42,
+      "relevance_reasons": [
+        "регулирование"
+      ],
+      "why_it_matters": "Может менять банковские офферы, финтех-сервисы, клиентское поведение и коммуникационную конкуренцию. Отобрано как: регулирование.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.5,
+      "publisher_id": "tass.ru"
+    },
+    {
+      "id": "e8d216f6fc03f77515",
+      "title": "Инфляция и другие важные события для инвестора",
+      "url": "https://rbc.ru/quote/03/12/2026/6b10edeb424091f23b326edb",
+      "source": "РБК — бизнес и экономика",
+      "published_at": "2026-12-03T05:33:43+00:00",
+      "summary": "Индекс Мосбиржи завершил основную торговую сессию среды в плюсе. Росстат сообщил о замедлении недельной инфляции. Акции «Циана» выросли на планах совета директоров 7декабря рассмотреть оферту «Т-Инвестиций»",
+      "categories": [
+        "FinanceEconomy"
+      ],
+      "primary_category": "FinanceEconomy",
+      "topics": [
+        "Цены и промо",
+        "M&A и инвестиции"
+      ],
+      "brands": [],
+      "score": 2.1,
+      "strategic_relevance_score": 42,
+      "relevance_reasons": [
+        "инвестиции / M&A"
+      ],
+      "why_it_matters": "Задает макроконтекст для спроса, потребительских расходов и бизнес-планирования. Отобрано как: инвестиции / M&A.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.5,
+      "publisher_id": "rbc.ru"
+    },
+    {
       "id": "a32005550fe4adf907",
       "title": "Аналитики выяснили, какие новогодние блюда россияне сочли самыми трудоемкими",
       "url": "https://tass.ru/obschestvo/28379049",
@@ -107103,10 +107227,10 @@
       "published_at": "2026-12-02T09:00:23+00:00",
       "summary": "В 2026 году заемщики по льготным программам берут кредиты в 2,2 раза больше, чем по рыночным, но платят меньше",
       "categories": [
-        "RealEstate",
-        "BanksFintech"
+        "BanksFintech",
+        "RealEstate"
       ],
-      "primary_category": "RealEstate",
+      "primary_category": "BanksFintech",
       "topics": [
         "Бизнес-изменения"
       ],
@@ -107114,7 +107238,7 @@
       "score": 1.8,
       "strategic_relevance_score": 36,
       "relevance_reasons": [],
-      "why_it_matters": "Отражает динамику спроса, цен, ипотеки, девелопмента и коммерческой недвижимости.",
+      "why_it_matters": "Может менять банковские офферы, финтех-сервисы, клиентское поведение и коммуникационную конкуренцию.",
       "client_matches": {},
       "market_scope": "Russia",
       "future_horizon": [],
@@ -125989,6 +126113,43 @@
       "publisher_id": "cnews.ru"
     },
     {
+      "id": "68580cdc249af80255",
+      "title": "Индекс МосБиржи утром падает почти на 1%, лучше рынка - \"Циан\"",
+      "url": "https://finam.ru/publications/item/indeks-mosbirzhi-utrom-padaet-pochti-na-1-luchshe-rynka-tsian-20261203-0822?news_to_finamb=new_compaigns",
+      "source": "Finam — компании и рынки",
+      "published_at": "2026-12-03T05:17:26+00:00",
+      "summary": "Ближайшая задача для покупателей - возвращение утраченных позиций...",
+      "categories": [
+        "Consumer"
+      ],
+      "primary_category": "Consumer",
+      "topics": [
+        "Потребитель"
+      ],
+      "brands": [],
+      "score": 1.4,
+      "strategic_relevance_score": 28,
+      "relevance_reasons": [
+        "потребитель",
+        "есть данные"
+      ],
+      "why_it_matters": "Материал влияет на рыночный или конкурентный контекст. Отобрано как: потребитель, есть данные.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [
+        {
+          "type": "Спрос",
+          "value": "1%",
+          "context": "Индекс МосБиржи утром падает почти на 1%, лучше рынка - \"Циан\"."
+        }
+      ],
+      "source_quality": 4.0,
+      "publisher_id": "finam.ru"
+    },
+    {
       "id": "fe50f04549b2006861",
       "title": "Годовая инфляция в России ускорилась до 7,26%",
       "url": "https://finam.ru/publications/item/godovaya-inflyatsiya-v-rossii-uskorilas-do-726-20261202-1916?news_to_finamb=new_compaigns",
@@ -132103,6 +132264,39 @@
       "publisher_id": "finam.ru"
     },
     {
+      "id": "94e0a13a709105aa85",
+      "title": "Транспортные и торговые компании Бурятии увеличили потребление облачных сервисов",
+      "url": "https://cnews.ru/news/line/2026-12-03_transportnye_i_torgovye",
+      "source": "CNews — бизнес и технологии",
+      "published_at": "2026-12-03T05:34:00+00:00",
+      "summary": "МТС проанализировала спрос на облачные решения среди компаний Республики Бурятия. По итогам III квартала 2026 г....",
+      "categories": [
+        "Telecom"
+      ],
+      "primary_category": "Telecom",
+      "topics": [
+        "Потребитель"
+      ],
+      "brands": [
+        "МТС"
+      ],
+      "score": 1.3,
+      "strategic_relevance_score": 26,
+      "relevance_reasons": [
+        "потребитель",
+        "крупный игрок"
+      ],
+      "why_it_matters": "Материал влияет на рыночный или конкурентный контекст. В фокусе: МТС. Отобрано как: потребитель, крупный игрок.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.1,
+      "publisher_id": "cnews.ru"
+    },
+    {
       "id": "3792ad8ae81816a172",
       "title": "МТС: спрос на облачные сервисы на Ямале вырос кратно",
       "url": "https://cnews.ru/news/line/2026-12-02_mts_spros_na_oblachnye_servisy",
@@ -137038,6 +137232,40 @@
       "content_type": "news",
       "source_quality": 4.0,
       "publisher_id": "cnews.ru"
+    },
+    {
+      "id": "c9f2347fdde84a79c8",
+      "title": "Wildberries запускает самовывоз товаров в сервисе WB Ресейл",
+      "url": "https://tass.ru/ekonomika/28379433",
+      "source": "ТАСС — экономика и компании",
+      "published_at": "2026-12-03T06:07:56+00:00",
+      "summary": "На этапе тестирования функция доступна для отдельных товаров",
+      "categories": [
+        "DeliveryEcom"
+      ],
+      "primary_category": "DeliveryEcom",
+      "topics": [
+        "Доставка",
+        "Запуск продукта/сервиса"
+      ],
+      "brands": [
+        "Wildberries"
+      ],
+      "score": 1.2,
+      "strategic_relevance_score": 24,
+      "relevance_reasons": [
+        "доставка",
+        "крупный игрок"
+      ],
+      "why_it_matters": "Помогает отслеживать рынок e-commerce и доставки: модели сервиса, игроков, логистику и поведение покупателей. В фокусе: Wildberries. Отобрано как: доставка, крупный игрок.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.5,
+      "publisher_id": "tass.ru"
     },
     {
       "id": "42f48cfade19aa85d2",
