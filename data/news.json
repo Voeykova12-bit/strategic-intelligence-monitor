@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-05T14:29:04.499511+00:00",
+  "updated_at": "2026-12-06T14:31:30.138873+00:00",
   "source_count": 43,
-  "item_count": 4178,
+  "item_count": 4191,
   "retention_days": 365,
   "categories": [
     {
@@ -74,7 +74,7 @@
   "source_stats": [
     {
       "source": "Retail.ru — новости",
-      "added": 6
+      "added": 1
     },
     {
       "source": "Retail.ru — статьи",
@@ -90,7 +90,7 @@
     },
     {
       "source": "Коммерсантъ — новости",
-      "added": 1
+      "added": 4
     },
     {
       "source": "Ведомости — новости",
@@ -98,11 +98,11 @@
     },
     {
       "source": "Sostav — маркетинг и бренды",
-      "added": 5
+      "added": 0
     },
     {
       "source": "CNews — бизнес и технологии",
-      "added": 11
+      "added": 0
     },
     {
       "source": "ТАСС — экономика и компании",
@@ -110,15 +110,15 @@
     },
     {
       "source": "Finam — компании и рынки",
-      "added": 6
+      "added": 1
     },
     {
       "source": "АВТОСТАТ — авторынок",
-      "added": 0
+      "added": 5
     },
     {
       "source": "РБК Недвижимость — рынок недвижимости",
-      "added": 5
+      "added": 4
     },
     {
       "source": "Банк России — новости",
@@ -132,17 +132,17 @@
     },
     {
       "source": "Marketing Dive",
-      "added": 3,
-      "status": "ok"
+      "added": 0,
+      "status": "error"
     },
     {
       "source": "Retail Dive",
-      "added": 3,
-      "status": "ok"
+      "added": 0,
+      "status": "error"
     },
     {
       "source": "TechCrunch",
-      "added": 3,
+      "added": 1,
       "status": "ok"
     },
     {
@@ -197,8 +197,8 @@
     },
     {
       "source": "РБК Тренды",
-      "added": 0,
-      "status": "no_dated_items"
+      "added": 1,
+      "status": "ok"
     },
     {
       "source": "ФармМедПром",
@@ -227,8 +227,8 @@
     },
     {
       "source": "INFOLine",
-      "added": 10,
-      "status": "ok"
+      "added": 0,
+      "status": "error"
     },
     {
       "source": "Frank RG",
@@ -278,8 +278,12 @@
   ],
   "errors": [
     {
-      "source": "АВТОСТАТ — авторынок",
-      "error": "HTTP Error 403: Forbidden"
+      "source": "Marketing Dive",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Retail Dive",
+      "error": "The read operation timed out"
     },
     {
       "source": "Росстат — новости статистики",
@@ -292,6 +296,10 @@
     {
       "source": "ФАС России — новости",
       "error": "<urlopen error timed out>"
+    },
+    {
+      "source": "INFOLine",
+      "error": "The read operation timed out"
     },
     {
       "source": "ВЦИОМ",
@@ -2550,6 +2558,40 @@
       "pdf_urls": [],
       "research_primary": true,
       "publisher_id": "infoline.spb.ru"
+    },
+    {
+      "id": "7ffc78df2c8bd67a57",
+      "title": "Российские инвесторы сохраняют вовлеченность в рынок - Frank RG",
+      "url": "https://frankrg.com/news/rossijskie-investory-sohranyayut-vovlechennost-v-rynok",
+      "source": "Frank RG",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "summary": "Аналитическая и консалтинговая компания Frank RG совместно с «ВТБ Мои Инвестиции» в преддверии Инвестиционного форума ВТБ «РОССИЯ ЗОВЕТ!» провели третье совместное исследование «Отношение розничных инвесторов к фондовому рынку» - Frank RG",
+      "categories": [
+        "BanksFintech",
+        "Retail",
+        "TechnologyAI"
+      ],
+      "primary_category": "BanksFintech",
+      "topics": [
+        "Рынок и продажи",
+        "Digital и технологии",
+        "M&A и инвестиции",
+        "Исследования и прогнозы"
+      ],
+      "brands": [],
+      "score": 4.3,
+      "strategic_relevance_score": 86,
+      "why_it_matters": "Сигнал влияет на рыночный, потребительский или коммуникационный контекст и может быть полезен для стратегической работы. Есть исследовательская или прогнозная база.",
+      "market_scope": "Russia",
+      "metrics": [],
+      "image_url": "",
+      "source_quality": 4.8,
+      "content_type": "research",
+      "future_signal": false,
+      "future_horizon": [],
+      "pdf_urls": [],
+      "research_primary": true,
+      "publisher_id": "frankrg.com"
     },
     {
       "id": "9dad127797a13d6ac4",
@@ -67029,6 +67071,45 @@
       "publisher_id": "sostav.ru"
     },
     {
+      "id": "a2ae9610c9c3afd675",
+      "title": "Фастбэк-кроссовер JELAND C5 будет стоить от 2,2 млн рублей",
+      "url": "https://autostat.ru/news/63622",
+      "source": "АВТОСТАТ — авторынок",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "summary": "Отечественный бренд JELAND анонсировал стоимость фастбэк-кроссовера C5, который готовится к выходу на российский рынок. Новинка будет доступна в четырех комплектациях ...",
+      "categories": [
+        "Automotive"
+      ],
+      "primary_category": "Automotive",
+      "topics": [
+        "Рынок и продажи",
+        "Маркетинг и медиа"
+      ],
+      "brands": [],
+      "score": 2.8,
+      "strategic_relevance_score": 56,
+      "relevance_reasons": [
+        "рынок / бизнес",
+        "маркетинг",
+        "есть данные"
+      ],
+      "why_it_matters": "Важен для понимания продаж, цен, модельного ряда, дилерской сети и конкурентной динамики авторынка. Отобрано как: рынок / бизнес, маркетинг, есть данные.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [
+        {
+          "type": "Рыночная метрика",
+          "value": "2,2 млн рублей",
+          "context": "Фастбэк-кроссовер JELAND C5 будет стоить от 2,2 млн рублей."
+        }
+      ],
+      "source_quality": 4.8,
+      "publisher_id": "autostat.ru"
+    },
+    {
       "id": "b1f53051acab779f9a",
       "title": "ВТБ спрогнозировал рост рынка многоквартирного жилья на 3% в 2026 году",
       "url": "https://vedomosti.ru/business/news/2026/12/03/1417744-vtb-sprognoziroval-rost",
@@ -69209,6 +69290,44 @@
       "content_type": "news",
       "source_quality": 4.0,
       "publisher_id": "rbc.ru"
+    },
+    {
+      "id": "b7f4a7d132d8c265e9",
+      "title": "Дайджест 30.11-06.12: В «Магните» начали продаваться выращенные в России бананы, «М.Видео» запустил сервис экспресс-доставки, Ozon совершил крупнейшую в этом году складскую сделку",
+      "url": "https://retail.ru/news/daydzhest-30-11-06-12--6-dekabrya-2026-285333",
+      "source": "Retail.ru — новости",
+      "published_at": "2026-12-06T07:25:00+00:00",
+      "summary": "",
+      "categories": [
+        "Retail",
+        "DeliveryEcom"
+      ],
+      "primary_category": "Retail",
+      "topics": [
+        "Доставка",
+        "M&A и инвестиции",
+        "Запуск продукта/сервиса"
+      ],
+      "brands": [
+        "Магнит",
+        "Ozon"
+      ],
+      "score": 2.7,
+      "strategic_relevance_score": 54,
+      "relevance_reasons": [
+        "доставка",
+        "инвестиции / M&A",
+        "крупный игрок"
+      ],
+      "why_it_matters": "Показывает изменение в бизнесе ритейла: формате, продажах, ценах, ассортименте или конкурентной динамике. В фокусе: Магнит, Ozon. Отобрано как: доставка, инвестиции / M&A, крупный игрок.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.5,
+      "publisher_id": "retail.ru"
     },
     {
       "id": "6fb081868d4c41e002",
@@ -74030,6 +74149,38 @@
       "publisher_id": "sostav.ru"
     },
     {
+      "id": "88081a8427f91c5ea6",
+      "title": "Верховный суд рассмотрит законность хранения денег должника вне счета",
+      "url": "https://kommersant.ru/doc/9164689",
+      "source": "Коммерсантъ — новости",
+      "published_at": "2026-12-06T13:25:47+00:00",
+      "summary": "Верховный суд РФ (ВС) разберется, вправе ли финансовый управляющий хранить деньги должника вне основного счета, чтобы защитить их от необоснованных требований кредиторов. Управляющий несколько месяцев не вносил вырученные от продажи имущества средства на банкротный счет, используя банковский сейф.",
+      "categories": [
+        "BanksFintech"
+      ],
+      "primary_category": "BanksFintech",
+      "topics": [
+        "Рынок и продажи",
+        "Регулирование"
+      ],
+      "brands": [],
+      "score": 2.5,
+      "strategic_relevance_score": 50,
+      "relevance_reasons": [
+        "рынок / бизнес",
+        "регулирование"
+      ],
+      "why_it_matters": "Может менять банковские офферы, финтех-сервисы, клиентское поведение и коммуникационную конкуренцию. Отобрано как: рынок / бизнес, регулирование.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.6,
+      "publisher_id": "kommersant.ru"
+    },
+    {
       "id": "9bc9f7d11eacc4e256",
       "title": "Реклама в соцсетях и на маркетплейсах станет главным драйвером мирового рынка",
       "url": "https://sostav.ru/publication/reklama-v-sotssetyakh-i-na-marketplejsakh-stanet-glavnym-drajverom-mirovogo-rynka-89190.html",
@@ -77810,6 +77961,45 @@
       "content_type": "news",
       "source_quality": 4.0,
       "publisher_id": "retail.ru"
+    },
+    {
+      "id": "f740a645d55f6c21b6",
+      "title": "Силуанов спрогнозировал дефицит бюджета России по итогам года ниже 3% ВВП",
+      "url": "https://kommersant.ru/doc/9164633",
+      "source": "Коммерсантъ — новости",
+      "published_at": "2026-12-06T10:58:44+00:00",
+      "summary": "Дефицит федерального бюджета России по итогам 2026 года составит менее 3% ВВП, заявил вице-премьер — министр финансов Антон Силуанов. «Будет меньше трех»,— сказал министр журналистам во время съезда «Единой России» в Москве (цитата по «Интерфаксу»).",
+      "categories": [
+        "FinanceEconomy"
+      ],
+      "primary_category": "FinanceEconomy",
+      "topics": [
+        "Исследования и прогнозы"
+      ],
+      "brands": [],
+      "score": 2.4,
+      "strategic_relevance_score": 48,
+      "relevance_reasons": [
+        "будущий горизонт",
+        "есть данные"
+      ],
+      "why_it_matters": "Задает макроконтекст для спроса, потребительских расходов и бизнес-планирования. Горизонт: future. Отобрано как: будущий горизонт, есть данные.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [
+        "future"
+      ],
+      "future_signal": true,
+      "content_type": "forecast",
+      "metrics": [
+        {
+          "type": "Рыночная метрика",
+          "value": "3%",
+          "context": "Силуанов спрогнозировал дефицит бюджета России по итогам года ниже 3% ВВП."
+        }
+      ],
+      "source_quality": 4.6,
+      "publisher_id": "kommersant.ru"
     },
     {
       "id": "4a72a53cd0f772178e",
@@ -95769,6 +95959,75 @@
       "publisher_id": "retail.ru"
     },
     {
+      "id": "64eaa9062b527bc87e",
+      "title": "Военная прокуратура потребовала аннулирования сделки сообщника Тимура Иванова",
+      "url": "https://kommersant.ru/doc/9164711",
+      "source": "Коммерсантъ — новости",
+      "published_at": "2026-12-06T14:19:32+00:00",
+      "summary": "Арбитражный суд Краснодарского края возобновил процесс по иску военной прокуратуры о признании недействительной сделки, заключенной Главным управлением обустройства войск Минобороны и застройщиком «Олимпситистрой» (ОСС). В 2021 году компания получила территорию военно-строительной части в центре Сочи в счет погашения долга военного ведомства на 155 млн руб.",
+      "categories": [
+        "RealEstate"
+      ],
+      "primary_category": "RealEstate",
+      "topics": [
+        "M&A и инвестиции"
+      ],
+      "brands": [],
+      "score": 2.0,
+      "strategic_relevance_score": 40,
+      "relevance_reasons": [
+        "инвестиции / M&A",
+        "есть данные"
+      ],
+      "why_it_matters": "Отражает динамику спроса, цен, ипотеки, девелопмента и коммерческой недвижимости. Отобрано как: инвестиции / M&A, есть данные.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [
+        {
+          "type": "Рыночная метрика",
+          "value": "155 млн руб.",
+          "context": "В 2021 году компания получила территорию военно-строительной части в центре Сочи в счет погашения долга военного ведомства на 155 млн руб."
+        }
+      ],
+      "source_quality": 4.6,
+      "publisher_id": "kommersant.ru"
+    },
+    {
+      "id": "50e9db2061da811c10",
+      "title": "Минпросвещения России предствит нейросеть для школьного образования в сентябре",
+      "url": "https://kommersant.ru/doc/9164647",
+      "source": "Коммерсантъ — новости",
+      "published_at": "2026-12-06T11:42:34+00:00",
+      "summary": "Специализированную модель искусственного интеллекта (ИИ) для школьного образования планируется представить в сентябре 2027 года. Об этом сказал журналистам министр просвещения России Сергей Кравцов.",
+      "categories": [
+        "TechnologyAI"
+      ],
+      "primary_category": "TechnologyAI",
+      "topics": [
+        "Digital и технологии"
+      ],
+      "brands": [],
+      "score": 2.0,
+      "strategic_relevance_score": 40,
+      "relevance_reasons": [
+        "будущий горизонт"
+      ],
+      "why_it_matters": "Материал влияет на рыночный или конкурентный контекст. Горизонт: 2027. Отобрано как: будущий горизонт.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [
+        "2027"
+      ],
+      "future_signal": true,
+      "content_type": "company_plan",
+      "metrics": [],
+      "source_quality": 4.6,
+      "publisher_id": "kommersant.ru"
+    },
+    {
       "id": "a2dd8da05e6337dcf3",
       "title": "«RWB Медиа» добавила жизненные события в таргетинг рекламы на Wildberries",
       "url": "https://sostav.ru/publication/rwb-media-dobavila-chetyre-novykh-segmenta-targetinga-na-wildberries-89166.html",
@@ -95901,6 +96160,147 @@
       "metrics": [],
       "source_quality": 4.5,
       "publisher_id": "tass.ru"
+    },
+    {
+      "id": "41e67aebe21ff1a384",
+      "title": "Продажи новых тяжелых грузовиков в ноябре уменьшились на 7%",
+      "url": "https://autostat.ru/news/63618",
+      "source": "АВТОСТАТ — авторынок",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "summary": "По итогам ноября нынешнего года в РФ было реализовано 3 685 новых крупнотоннажных грузовых автомобилей (HCV), что на 7,6% меньше, чем в октябре 2026-го, и на 7,2% мень...",
+      "categories": [
+        "Automotive"
+      ],
+      "primary_category": "Automotive",
+      "topics": [
+        "Рынок и продажи"
+      ],
+      "brands": [],
+      "score": 2.0,
+      "strategic_relevance_score": 40,
+      "relevance_reasons": [
+        "рынок / бизнес",
+        "есть данные"
+      ],
+      "why_it_matters": "Важен для понимания продаж, цен, модельного ряда, дилерской сети и конкурентной динамики авторынка. Отобрано как: рынок / бизнес, есть данные.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [
+        {
+          "type": "Продажи",
+          "value": "7%",
+          "context": "Продажи новых тяжелых грузовиков в ноябре уменьшились на 7%."
+        },
+        {
+          "type": "Продажи",
+          "value": "7,6%",
+          "context": "По итогам ноября нынешнего года в РФ было реализовано 3 685 новых крупнотоннажных грузовых автомобилей (HCV), что на 7,6% меньше, чем в октябре 2026-го, и на 7,2% мень."
+        },
+        {
+          "type": "Рыночная метрика",
+          "value": "7,2%",
+          "context": "По итогам ноября нынешнего года в РФ было реализовано 3 685 новых крупнотоннажных грузовых автомобилей (HCV), что на 7,6% меньше, чем в октябре 2026-го, и на 7,2% мень."
+        }
+      ],
+      "source_quality": 4.8,
+      "publisher_id": "autostat.ru"
+    },
+    {
+      "id": "0ae36a2e769866ccb3",
+      "title": "Рынок новых среднетоннажных грузовиков в ноябре сократился на 8%",
+      "url": "https://autostat.ru/news/63617",
+      "source": "АВТОСТАТ — авторынок",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "summary": "За октябрь нынешнего года в России было реализовано 886 новых среднетоннажных грузовых автомобилей (MCV), что на 3,5% больше, чем в октябре 2026-го, и на 7,8% меньше, ...",
+      "categories": [
+        "Automotive"
+      ],
+      "primary_category": "Automotive",
+      "topics": [
+        "Рынок и продажи"
+      ],
+      "brands": [],
+      "score": 2.0,
+      "strategic_relevance_score": 40,
+      "relevance_reasons": [
+        "рынок / бизнес",
+        "есть данные"
+      ],
+      "why_it_matters": "Важен для понимания продаж, цен, модельного ряда, дилерской сети и конкурентной динамики авторынка. Отобрано как: рынок / бизнес, есть данные.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [
+        {
+          "type": "Продажи",
+          "value": "8%",
+          "context": "Рынок новых среднетоннажных грузовиков в ноябре сократился на 8%."
+        },
+        {
+          "type": "Продажи",
+          "value": "3,5%",
+          "context": "За октябрь нынешнего года в России было реализовано 886 новых среднетоннажных грузовых автомобилей (MCV), что на 3,5% больше, чем в октябре 2026-го, и на 7,8% меньше, ."
+        },
+        {
+          "type": "Рыночная метрика",
+          "value": "7,8%",
+          "context": "За октябрь нынешнего года в России было реализовано 886 новых среднетоннажных грузовых автомобилей (MCV), что на 3,5% больше, чем в октябре 2026-го, и на 7,8% меньше, ."
+        }
+      ],
+      "source_quality": 4.8,
+      "publisher_id": "autostat.ru"
+    },
+    {
+      "id": "06796b89e53c2a4a09",
+      "title": "Продажи новых LCV в ноябре снизились на 11%",
+      "url": "https://autostat.ru/news/63616",
+      "source": "АВТОСТАТ — авторынок",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "summary": "По итогам ноября 2026 года в России было реализовано 6 461 новый легкий коммерческий автомобиль (LCV), что на 8,8% меньше, чем в октябре нынешнего года, и на 11,3% мен...",
+      "categories": [
+        "Automotive"
+      ],
+      "primary_category": "Automotive",
+      "topics": [
+        "Рынок и продажи"
+      ],
+      "brands": [],
+      "score": 2.0,
+      "strategic_relevance_score": 40,
+      "relevance_reasons": [
+        "рынок / бизнес",
+        "есть данные"
+      ],
+      "why_it_matters": "Важен для понимания продаж, цен, модельного ряда, дилерской сети и конкурентной динамики авторынка. Отобрано как: рынок / бизнес, есть данные.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [
+        {
+          "type": "Продажи",
+          "value": "11%",
+          "context": "Продажи новых LCV в ноябре снизились на 11%."
+        },
+        {
+          "type": "Продажи",
+          "value": "8,8%",
+          "context": "По итогам ноября 2026 года в России было реализовано 6 461 новый легкий коммерческий автомобиль (LCV), что на 8,8% меньше, чем в октябре нынешнего года, и на 11,3% мен."
+        },
+        {
+          "type": "Рыночная метрика",
+          "value": "11,3%",
+          "context": "По итогам ноября 2026 года в России было реализовано 6 461 новый легкий коммерческий автомобиль (LCV), что на 8,8% меньше, чем в октябре нынешнего года, и на 11,3% мен."
+        }
+      ],
+      "source_quality": 4.8,
+      "publisher_id": "autostat.ru"
     },
     {
       "id": "65491a9933aed569b1",
@@ -103943,6 +104343,39 @@
       "metrics": [],
       "source_quality": 4.6,
       "publisher_id": "kommersant.ru"
+    },
+    {
+      "id": "8dfd9aa5efd59d6cf6",
+      "title": "Кроссовер TENET T4L получит механическую коробку передач",
+      "url": "https://autostat.ru/news/63625",
+      "source": "АВТОСТАТ — авторынок",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "summary": "Отечественный бренд TENET дополнит линейку кроссоверов T4L версией с механической коробкой передач. Как сообщает пресс-служба марки, таким образом, внутри одной модели...",
+      "categories": [
+        "Automotive"
+      ],
+      "primary_category": "Automotive",
+      "topics": [
+        "Маркетинг и медиа"
+      ],
+      "brands": [
+        "TENET"
+      ],
+      "score": 1.9,
+      "strategic_relevance_score": 38,
+      "relevance_reasons": [
+        "маркетинг",
+        "крупный игрок"
+      ],
+      "why_it_matters": "Важен для понимания продаж, цен, модельного ряда, дилерской сети и конкурентной динамики авторынка. В фокусе: TENET. Отобрано как: маркетинг, крупный игрок.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.8,
+      "publisher_id": "autostat.ru"
     },
     {
       "id": "37282d958e9d2bf2cb",
@@ -121406,6 +121839,38 @@
       "publisher_id": "sostav.ru"
     },
     {
+      "id": "f3301800e8f827d629",
+      "title": "Кравцов назвал сроки начала внедрения отечественной ИИ-системы для школ",
+      "url": "https://rbc.ru/rbcfreenews/6b135f26f405eb05850229ac",
+      "source": "РБК — бизнес и экономика",
+      "published_at": "2026-12-06T11:27:44+00:00",
+      "summary": "К сентябрю 2027 года в российских школах появится специализированная модель ИИ. Проект могут протестировать в «Сириусе». Минпросвещения уже выпустило правила использования нейросетей в учебе",
+      "categories": [
+        "TechnologyAI"
+      ],
+      "primary_category": "TechnologyAI",
+      "topics": [
+        "Digital и технологии"
+      ],
+      "brands": [],
+      "score": 1.6,
+      "strategic_relevance_score": 32,
+      "relevance_reasons": [
+        "будущий горизонт"
+      ],
+      "why_it_matters": "Материал влияет на рыночный или конкурентный контекст. Горизонт: 2027. Отобрано как: будущий горизонт.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [
+        "2027"
+      ],
+      "future_signal": true,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.5,
+      "publisher_id": "rbc.ru"
+    },
+    {
       "id": "99eabf62d7e212da10",
       "title": "АНБ: ИИ вплотную приблизился ко взлому современных систем шифрования",
       "url": "https://kommersant.ru/doc/9149373",
@@ -130433,6 +130898,50 @@
       "content_type": "news",
       "source_quality": 4.0,
       "publisher_id": "cnews.ru"
+    },
+    {
+      "id": "e55d36682ae323a71f",
+      "title": "Силуанов заявил, что дефицит бюджета России в 2026 году составит менее 3% ВВП",
+      "url": "https://finam.ru/publications/item/siluanov-zayavil-chto-defitsit-byudzheta-rossii-v-2026-godu-sostavit-menee-3-vvp-20261206-1450?news_to_finamb=new_compaigns",
+      "source": "Finam — компании и рынки",
+      "published_at": "2026-12-06T11:47:20+00:00",
+      "summary": "При этом в действующей редакции закона о бюджете дефицит на текущий год ожидается на уровне 3,2% ВВП...",
+      "categories": [
+        "FinanceEconomy"
+      ],
+      "primary_category": "FinanceEconomy",
+      "topics": [
+        "Регулирование"
+      ],
+      "brands": [],
+      "score": 1.4,
+      "strategic_relevance_score": 28,
+      "relevance_reasons": [
+        "регулирование",
+        "есть данные"
+      ],
+      "why_it_matters": "Задает макроконтекст для спроса, потребительских расходов и бизнес-планирования. Отобрано как: регулирование, есть данные.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [
+        "future"
+      ],
+      "future_signal": true,
+      "content_type": "forecast",
+      "metrics": [
+        {
+          "type": "Рыночная метрика",
+          "value": "3%",
+          "context": "Силуанов заявил, что дефицит бюджета России в 2026 году составит менее 3% ВВП."
+        },
+        {
+          "type": "Рыночная метрика",
+          "value": "3,2%",
+          "context": "При этом в действующей редакции закона о бюджете дефицит на текущий год ожидается на уровне 3,2% ВВП."
+        }
+      ],
+      "source_quality": 4.0,
+      "publisher_id": "finam.ru"
     },
     {
       "id": "eddb14c8c43c1c9fbf",
