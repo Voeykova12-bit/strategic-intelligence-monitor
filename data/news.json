@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-09T19:03:17.286854+00:00",
+  "updated_at": "2026-12-09T19:58:59.028922+00:00",
   "source_count": 43,
-  "item_count": 4408,
+  "item_count": 4407,
   "retention_days": 365,
   "categories": [
     {
@@ -74,7 +74,7 @@
   "source_stats": [
     {
       "source": "Retail.ru — новости",
-      "added": 4
+      "added": 0
     },
     {
       "source": "Retail.ru — статьи",
@@ -86,31 +86,31 @@
     },
     {
       "source": "РБК — бизнес и экономика",
-      "added": 3
+      "added": 0
     },
     {
       "source": "Коммерсантъ — новости",
-      "added": 5
+      "added": 0
     },
     {
       "source": "Ведомости — новости",
-      "added": 3
+      "added": 0
     },
     {
       "source": "Sostav — маркетинг и бренды",
-      "added": 7
+      "added": 0
     },
     {
       "source": "CNews — бизнес и технологии",
-      "added": 15
+      "added": 0
     },
     {
       "source": "ТАСС — экономика и компании",
-      "added": 1
+      "added": 0
     },
     {
       "source": "Finam — компании и рынки",
-      "added": 10
+      "added": 0
     },
     {
       "source": "АВТОСТАТ — авторынок",
@@ -118,7 +118,7 @@
     },
     {
       "source": "РБК Недвижимость — рынок недвижимости",
-      "added": 5
+      "added": 0
     },
     {
       "source": "Банк России — новости",
@@ -132,7 +132,7 @@
     },
     {
       "source": "Marketing Dive",
-      "added": 5,
+      "added": 6,
       "status": "ok"
     },
     {
@@ -193,12 +193,12 @@
     {
       "source": "Mediascope — исследования",
       "added": 0,
-      "status": "no_dated_items"
+      "status": "error"
     },
     {
       "source": "РБК Тренды",
       "added": 0,
-      "status": "no_dated_items"
+      "status": "error"
     },
     {
       "source": "ФармМедПром",
@@ -217,8 +217,8 @@
     },
     {
       "source": "РБК Исследования рынков",
-      "added": 6,
-      "status": "ok"
+      "added": 0,
+      "status": "error"
     },
     {
       "source": "Retailer.ru",
@@ -227,8 +227,8 @@
     },
     {
       "source": "INFOLine",
-      "added": 0,
-      "status": "error"
+      "added": 10,
+      "status": "ok"
     },
     {
       "source": "Frank RG",
@@ -263,7 +263,7 @@
     {
       "source": "PROfashion",
       "added": 0,
-      "status": "error"
+      "status": "no_dated_items"
     },
     {
       "source": "Fashion Consulting Group — Telegram",
@@ -278,8 +278,16 @@
   ],
   "errors": [
     {
+      "source": "РБК — бизнес и экономика",
+      "error": "The read operation timed out"
+    },
+    {
       "source": "АВТОСТАТ — авторынок",
-      "error": "HTTP Error 403: Forbidden"
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    {
+      "source": "РБК Недвижимость — рынок недвижимости",
+      "error": "The read operation timed out"
     },
     {
       "source": "Росстат — новости статистики",
@@ -294,16 +302,20 @@
       "error": "<urlopen error timed out>"
     },
     {
-      "source": "INFOLine",
+      "source": "Mediascope — исследования",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "РБК Тренды",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "РБК Исследования рынков",
       "error": "The read operation timed out"
     },
     {
       "source": "ВЦИОМ",
       "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "PROfashion",
-      "error": "<urlopen error timed out>"
     }
   ],
   "items": [
@@ -4930,6 +4942,38 @@
       "pdf_urls": [],
       "research_primary": true,
       "publisher_id": "dsm.ru"
+    },
+    {
+      "id": "a883ffe7fadfd221b8",
+      "title": "Какие FMCG-бренды подорожали в магазинах Алматы за июль–декабрь 2026 года, посчитали в INFOLine",
+      "url": "https://infoline.spb.ru/news?news=310334",
+      "source": "INFOLine",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "summary": "Эксперты INFOLine провели анализ регулярных цен на продукты питания и товары повседневного спроса 70 популярных FMCG-брендов в торговых сетях Алматы. Мониторинг цен охватил период с июля по декабрь 2026 года, акции и промо в расчет не принимались.",
+      "categories": [
+        "Retail",
+        "FMCG",
+        "TechnologyAI"
+      ],
+      "primary_category": "Retail",
+      "topics": [
+        "Потребитель",
+        "Digital и технологии"
+      ],
+      "brands": [],
+      "score": 4.1,
+      "strategic_relevance_score": 82,
+      "why_it_matters": "Сигнал влияет на рыночный, потребительский или коммуникационный контекст и может быть полезен для стратегической работы.",
+      "market_scope": "Russia",
+      "metrics": [],
+      "image_url": "",
+      "source_quality": 4.8,
+      "content_type": "news",
+      "future_signal": false,
+      "future_horizon": [],
+      "pdf_urls": [],
+      "research_primary": true,
+      "publisher_id": "infoline.spb.ru"
     },
     {
       "id": "0e004ae67f8e28214d",
@@ -11083,6 +11127,36 @@
       "pdf_urls": [],
       "research_primary": false,
       "publisher_id": "romir.ru"
+    },
+    {
+      "id": "aa470c392f04f61e31",
+      "title": "How Lowe’s is uniting loyalty, retail media and more to spur growth",
+      "url": "https://marketingdive.com/news/how-lowes-is-uniting-loyalty-retail-media-and-more-to-spur-growth/876848",
+      "source": "Marketing Dive",
+      "published_at": "2026-12-09T19:40:00+00:00",
+      "summary": "Functions overseen by the CMO are part of the retailer’s efforts to grow share of the $1 trillion U.S. home improvement market.",
+      "categories": [
+        "MediaAdvertising",
+        "Retail"
+      ],
+      "primary_category": "MediaAdvertising",
+      "topics": [
+        "Рынок и продажи",
+        "Маркетинг и медиа",
+        "Лояльность и CRM"
+      ],
+      "brands": [],
+      "score": 3.8,
+      "strategic_relevance_score": 76,
+      "why_it_matters": "Международный сигнал, который может повлиять на маркетинг, потребление или бизнес-модели и быть релевантен российскому рынку.",
+      "market_scope": "Global",
+      "metrics": [],
+      "image_url": "https://imgproxy.divecdn.com/60FP33pdVcrIP-xSTuYvULjVhhqTpE0bfJUaeaOcDlU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjc3MzQyNTk1LmpwZw==.webp",
+      "source_quality": 4.5,
+      "content_type": "news",
+      "future_signal": false,
+      "future_horizon": [],
+      "publisher_id": "marketingdive.com"
     },
     {
       "id": "9903fbcb8b4eff8391",
@@ -48174,6 +48248,34 @@
       "publisher_id": "adindex.ru"
     },
     {
+      "id": "527b49cef29675717f",
+      "title": "The Farmer’s Dog doubles down on sports marketing with WNBA’s A’ja Wilson",
+      "url": "https://marketingdive.com/news/the-farmers-dog-doubles-down-on-sports-marketing-with-wnbas-aja-wilson/876766",
+      "source": "Marketing Dive",
+      "published_at": "2026-12-08T22:02:20+00:00",
+      "summary": "The Las Vegas Aces superstar appeared on the brand’s content series “Dog Person Bingo” to promote the partnership.",
+      "categories": [
+        "MediaAdvertising"
+      ],
+      "primary_category": "MediaAdvertising",
+      "topics": [
+        "Рынок и продажи",
+        "Маркетинг и медиа"
+      ],
+      "brands": [],
+      "score": 3.3,
+      "strategic_relevance_score": 66,
+      "why_it_matters": "Международный сигнал, который может повлиять на маркетинг, потребление или бизнес-модели и быть релевантен российскому рынку.",
+      "market_scope": "Global",
+      "metrics": [],
+      "image_url": "https://imgproxy.divecdn.com/Drev0L5nrxelUfp1ulqpFvrDhmXH-8qk8OVXDVCF2jg/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9hc3NldHNfTVMyMDQ5NDQyXzAwMDAwMV9URkRfQWphV2lsc29uX0xhdW5jaF8xMC0yLmpwZw==.webp",
+      "source_quality": 4.5,
+      "content_type": "news",
+      "future_signal": false,
+      "future_horizon": [],
+      "publisher_id": "marketingdive.com"
+    },
+    {
       "id": "4b4ab8146cef6506c9",
       "title": "Lamoda зафиксировала рекорд интенсивности заказов на распродажах | New Retail",
       "url": "https://new-retail.ru/novosti/retail/lamoda_zafiksirovala_rekord_intensivnosti_zakazov_na_rasprodazhakh",
@@ -81601,10 +81703,10 @@
       "published_at": "2026-12-09T10:33:21+00:00",
       "summary": "После ужесточения условий по семейной ипотеке банки стали чаще отказывать в ипотеке россиянам. Кроме того, они стали жестче оценивать их доходы. В результате девяти из десяти заемщиков с низким кредитным рейтингом было отказано в ипотеке",
       "categories": [
-        "RealEstate",
-        "BanksFintech"
+        "BanksFintech",
+        "RealEstate"
       ],
-      "primary_category": "RealEstate",
+      "primary_category": "BanksFintech",
       "topics": [
         "Бизнес-изменения"
       ],
@@ -81614,7 +81716,7 @@
       "relevance_reasons": [
         "есть данные"
       ],
-      "why_it_matters": "Отражает динамику спроса, цен, ипотеки, девелопмента и коммерческой недвижимости. Отобрано как: есть данные.",
+      "why_it_matters": "Может менять банковские офферы, финтех-сервисы, клиентское поведение и коммуникационную конкуренцию. Отобрано как: есть данные.",
       "client_matches": {},
       "market_scope": "Russia",
       "future_horizon": [],
@@ -81627,39 +81729,6 @@
           "context": "Доля отказов по ипотеке в России выросла до 55% Эксклюзив."
         }
       ],
-      "source_quality": 4.5,
-      "publisher_id": "rbc.ru"
-    },
-    {
-      "id": "f3d715454ee4767002",
-      "title": "Москва стала первой среди миллионников по росту цен на вторичное жилье Эксклюзив",
-      "url": "https://realty.rbc.ru/news/6b11f1ec0888f41f0ce9824e",
-      "source": "РБК Недвижимость — рынок недвижимости",
-      "published_at": "2026-12-09T06:45:00+00:00",
-      "summary": "За месяц вторичное жилье в мегаполисах сильнее всего подорожало в Москве. Это связано с перетеканием спроса с рынка новостроек на рынок готового жилья",
-      "categories": [
-        "RealEstate"
-      ],
-      "primary_category": "RealEstate",
-      "topics": [
-        "Рынок и продажи",
-        "Потребитель",
-        "Цены и промо"
-      ],
-      "brands": [],
-      "score": 2.4,
-      "strategic_relevance_score": 48,
-      "relevance_reasons": [
-        "рынок / бизнес",
-        "потребитель"
-      ],
-      "why_it_matters": "Отражает динамику спроса, цен, ипотеки, девелопмента и коммерческой недвижимости. Отобрано как: рынок / бизнес, потребитель.",
-      "client_matches": {},
-      "market_scope": "Russia",
-      "future_horizon": [],
-      "future_signal": false,
-      "content_type": "news",
-      "metrics": [],
       "source_quality": 4.5,
       "publisher_id": "rbc.ru"
     },
@@ -100598,42 +100667,6 @@
       "publisher_id": "rbc.ru"
     },
     {
-      "id": "9bff136b3f699b7657",
-      "title": "В Москве в ноябре выросло число округов с дешевеющим жильем Эксклюзив",
-      "url": "https://realty.rbc.ru/news/6b166a1645e291515c265c55",
-      "source": "РБК Недвижимость — рынок недвижимости",
-      "published_at": "2026-12-07T09:00:17+00:00",
-      "summary": "Лидером снижения цен на вторичное жилье в Москве в ноябре стал Западный административный округ — там средняя цена квадратного метра снизилась на 1,5%",
-      "categories": [
-        "RealEstate"
-      ],
-      "primary_category": "RealEstate",
-      "topics": [
-        "Цены и промо"
-      ],
-      "brands": [],
-      "score": 2.0,
-      "strategic_relevance_score": 40,
-      "relevance_reasons": [
-        "есть данные"
-      ],
-      "why_it_matters": "Отражает динамику спроса, цен, ипотеки, девелопмента и коммерческой недвижимости. Отобрано как: есть данные.",
-      "client_matches": {},
-      "market_scope": "Russia",
-      "future_horizon": [],
-      "future_signal": false,
-      "content_type": "news",
-      "metrics": [
-        {
-          "type": "Цены",
-          "value": "1,5%",
-          "context": "Лидером снижения цен на вторичное жилье в Москве в ноябре стал Западный административный округ — там средняя цена квадратного метра снизилась на 1,5%"
-        }
-      ],
-      "source_quality": 4.5,
-      "publisher_id": "rbc.ru"
-    },
-    {
       "id": "f39a5adf9136ce866f",
       "title": "На 49-й неделе российский авторынок установил сразу три рекорда",
       "url": "https://autostat.ru/news/63632",
@@ -109866,39 +109899,6 @@
       "metrics": [],
       "source_quality": 4.0,
       "publisher_id": "finam.ru"
-    },
-    {
-      "id": "d850b0d063267ac172",
-      "title": "Путин подписал закон об эксперименте с ИЖС в Подмосковье",
-      "url": "https://realty.rbc.ru/news/6b103b9e7df811237efabe72",
-      "source": "РБК Недвижимость — рынок недвижимости",
-      "published_at": "2026-12-02T16:12:10+00:00",
-      "summary": "Цель закона — добиться, чтобы в Подмосковье строились лишь разрешенные законодательством частные дома, которые не нарушают права владельцев соседних земельных участков. Коснется нововведение тех, кто приобретет земельный участок с марта 2027 года",
-      "categories": [
-        "RealEstate"
-      ],
-      "primary_category": "RealEstate",
-      "topics": [
-        "Регулирование"
-      ],
-      "brands": [],
-      "score": 1.9,
-      "strategic_relevance_score": 38,
-      "relevance_reasons": [
-        "регулирование",
-        "будущий горизонт"
-      ],
-      "why_it_matters": "Отражает динамику спроса, цен, ипотеки, девелопмента и коммерческой недвижимости. Горизонт: 2027. Отобрано как: регулирование, будущий горизонт.",
-      "client_matches": {},
-      "market_scope": "Russia",
-      "future_horizon": [
-        "2027"
-      ],
-      "future_signal": true,
-      "content_type": "news",
-      "metrics": [],
-      "source_quality": 4.5,
-      "publisher_id": "rbc.ru"
     },
     {
       "id": "f648b7199fa5bf8a17",
@@ -124092,37 +124092,6 @@
       "metrics": [],
       "source_quality": 4.1,
       "publisher_id": "cnews.ru"
-    },
-    {
-      "id": "d6b6cd5352f20a4da5",
-      "title": "Без распродаж: почему под Новый год скидки на вторичное жилье снижаются Эксклюзив",
-      "url": "https://realty.rbc.ru/news/6b1014363e778ea3e0f20f35",
-      "source": "РБК Недвижимость — рынок недвижимости",
-      "published_at": "2026-12-03T06:06:38+00:00",
-      "summary": "За последние десять лет лишь дважды скидки на вторичное жилье перед Новым годом не уменьшались. Но в этом году ситуация типичная, а сами дисконты будут даже меньше, чем год назад",
-      "categories": [
-        "RealEstate"
-      ],
-      "primary_category": "RealEstate",
-      "topics": [
-        "Рынок и продажи",
-        "Цены и промо"
-      ],
-      "brands": [],
-      "score": 1.7,
-      "strategic_relevance_score": 34,
-      "relevance_reasons": [
-        "рынок / бизнес"
-      ],
-      "why_it_matters": "Отражает динамику спроса, цен, ипотеки, девелопмента и коммерческой недвижимости. Отобрано как: рынок / бизнес.",
-      "client_matches": {},
-      "market_scope": "Russia",
-      "future_horizon": [],
-      "future_signal": false,
-      "content_type": "news",
-      "metrics": [],
-      "source_quality": 4.5,
-      "publisher_id": "rbc.ru"
     },
     {
       "id": "4f64c35dc40d4bb70c",
