@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-11T22:04:27.678905+00:00",
+  "updated_at": "2026-12-12T20:50:37.485325+00:00",
   "source_count": 43,
-  "item_count": 4554,
+  "item_count": 4565,
   "retention_days": 365,
   "categories": [
     {
@@ -86,39 +86,39 @@
     },
     {
       "source": "РБК — бизнес и экономика",
-      "added": 1
+      "added": 2
     },
     {
       "source": "Коммерсантъ — новости",
-      "added": 8
-    },
-    {
-      "source": "Ведомости — новости",
-      "added": 2
-    },
-    {
-      "source": "Sostav — маркетинг и бренды",
-      "added": 8
-    },
-    {
-      "source": "CNews — бизнес и технологии",
-      "added": 15
-    },
-    {
-      "source": "ТАСС — экономика и компании",
-      "added": 2
-    },
-    {
-      "source": "Finam — компании и рынки",
-      "added": 4
-    },
-    {
-      "source": "АВТОСТАТ — авторынок",
       "added": 3
     },
     {
+      "source": "Ведомости — новости",
+      "added": 0
+    },
+    {
+      "source": "Sostav — маркетинг и бренды",
+      "added": 0
+    },
+    {
+      "source": "CNews — бизнес и технологии",
+      "added": 0
+    },
+    {
+      "source": "ТАСС — экономика и компании",
+      "added": 0
+    },
+    {
+      "source": "Finam — компании и рынки",
+      "added": 2
+    },
+    {
+      "source": "АВТОСТАТ — авторынок",
+      "added": 0
+    },
+    {
       "source": "РБК Недвижимость — рынок недвижимости",
-      "added": 8
+      "added": 4
     },
     {
       "source": "Банк России — новости",
@@ -142,7 +142,7 @@
     },
     {
       "source": "TechCrunch",
-      "added": 1,
+      "added": 2,
       "status": "ok"
     },
     {
@@ -177,7 +177,7 @@
     },
     {
       "source": "New Retail — отраслевые новости",
-      "added": 7,
+      "added": 8,
       "status": "ok"
     },
     {
@@ -197,8 +197,8 @@
     },
     {
       "source": "РБК Тренды",
-      "added": 0,
-      "status": "no_dated_items"
+      "added": 1,
+      "status": "ok"
     },
     {
       "source": "ФармМедПром",
@@ -277,6 +277,10 @@
     }
   ],
   "errors": [
+    {
+      "source": "АВТОСТАТ — авторынок",
+      "error": "HTTP Error 403: Forbidden"
+    },
     {
       "source": "Росстат — новости статистики",
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1011)>"
@@ -23510,6 +23514,41 @@
       "pdf_urls": [],
       "research_primary": false,
       "publisher_id": "romir.ru"
+    },
+    {
+      "id": "c4167e9e979dbcfe1f",
+      "title": "Использование ИИ в науке: что изменилось, прогноз на 10 лет, проекты AIRI | РБК Тренды",
+      "url": "https://trends.rbc.ru/trends/innovation/cmrm/6b117f6a257d22cc100d4f24",
+      "source": "РБК Тренды",
+      "published_at": "2026-12-12T10:15:00+00:00",
+      "summary": "ИИ помогает решать задачи, которые раньше были недоступны: смоделировать тысячи лекарственных молекул или протестировать миллион дорожных сценариев, не выезжая на трассу. Рассказываем, как ИИ меняет наш мир и науку",
+      "categories": [
+        "Consumer",
+        "Pharma",
+        "TechnologyAI"
+      ],
+      "primary_category": "Consumer",
+      "topics": [
+        "Цены и промо",
+        "Digital и технологии",
+        "Исследования и прогнозы"
+      ],
+      "brands": [],
+      "score": 3.6,
+      "strategic_relevance_score": 72,
+      "why_it_matters": "Сигнал влияет на рыночный, потребительский или коммуникационный контекст и может быть полезен для стратегической работы. Есть исследовательская или прогнозная база.",
+      "market_scope": "Russia",
+      "metrics": [],
+      "image_url": "",
+      "source_quality": 4.5,
+      "content_type": "forecast",
+      "future_signal": true,
+      "future_horizon": [
+        "future"
+      ],
+      "pdf_urls": [],
+      "research_primary": false,
+      "publisher_id": "rbc.ru"
     },
     {
       "id": "7fdb7d111a83bb08f4",
@@ -49821,6 +49860,64 @@
       "publisher_id": "rbc.ru"
     },
     {
+      "id": "e54b283604eb7cc4ca",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
+      "source": "TechCrunch",
+      "published_at": "2026-12-12T17:27:55+00:00",
+      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+      "categories": [
+        "TechnologyAI"
+      ],
+      "primary_category": "TechnologyAI",
+      "topics": [
+        "Рынок и продажи",
+        "Digital и технологии",
+        "Исследования и прогнозы"
+      ],
+      "brands": [],
+      "score": 3.3,
+      "strategic_relevance_score": 66,
+      "why_it_matters": "Международный сигнал, который может повлиять на маркетинг, потребление или бизнес-модели и быть релевантен российскому рынку. Есть исследовательская или прогнозная база.",
+      "market_scope": "Global",
+      "metrics": [],
+      "image_url": "",
+      "source_quality": 4.3,
+      "content_type": "research",
+      "future_signal": false,
+      "future_horizon": [],
+      "publisher_id": "techcrunch.com"
+    },
+    {
+      "id": "aaf16e8e3c27af1033",
+      "title": "Главное за неделю: группа «Черкизово» купила «Останкино», названы главные слова 2026 года, «М.Видео» возвращает «Эльдорадо» в онлайн под другим именем | New Retail",
+      "url": "https://new-retail.ru/novosti/retail/lavnoe_za_nedelyu_gruppa_cherkizovo_kupila_ostankino_nazvany_glavnye_slova_2026_goda_m_video_vozvras3895",
+      "source": "New Retail — отраслевые новости",
+      "published_at": "2026-12-12T07:30:00+00:00",
+      "summary": "Ретроспектива минувшей недели в обзоре самых важных и интересных новостей российского рынка.",
+      "categories": [
+        "Retail"
+      ],
+      "primary_category": "Retail",
+      "topics": [
+        "Бизнес-изменения"
+      ],
+      "brands": [],
+      "score": 3.3,
+      "strategic_relevance_score": 66,
+      "why_it_matters": "Сигнал влияет на рыночный, потребительский или коммуникационный контекст и может быть полезен для стратегической работы.",
+      "market_scope": "Russia",
+      "metrics": [],
+      "image_url": "",
+      "source_quality": 4.2,
+      "content_type": "news",
+      "future_signal": false,
+      "future_horizon": [],
+      "pdf_urls": [],
+      "research_primary": false,
+      "publisher_id": "new-retail.ru"
+    },
+    {
       "id": "0fff417181801c59d6",
       "title": "Beauty, apparel set to win with last-minute holiday shoppers",
       "url": "https://retaildive.com/news/beauty-apparel-set-to-win-with-last-minute-holiday-shoppers/876897",
@@ -69206,6 +69303,39 @@
       "publisher_id": "sostav.ru"
     },
     {
+      "id": "d3cb21ba53a2f7a7dd",
+      "title": "Глава Anthropic оценил идею слияния ИИ-компаний в одну",
+      "url": "https://rbc.ru/technology_and_media/10/12/2026/6b1a0914baac49e359682867",
+      "source": "РБК — бизнес и экономика",
+      "published_at": "2026-12-12T16:12:02+00:00",
+      "summary": "Дарио Амодеи уверен, что вскоре, по мере развития технологий искусственного интеллекта, для регулирования и надзора за ней придется обсуждать «довольно безумные и нестандартные идеи»",
+      "categories": [
+        "TechnologyAI"
+      ],
+      "primary_category": "TechnologyAI",
+      "topics": [
+        "Digital и технологии",
+        "Регулирование",
+        "M&A и инвестиции"
+      ],
+      "brands": [],
+      "score": 3.0,
+      "strategic_relevance_score": 60,
+      "relevance_reasons": [
+        "регулирование",
+        "инвестиции / M&A"
+      ],
+      "why_it_matters": "Материал влияет на рыночный или конкурентный контекст. Отобрано как: регулирование, инвестиции / M&A.",
+      "client_matches": {},
+      "market_scope": "Global",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.5,
+      "publisher_id": "rbc.ru"
+    },
+    {
       "id": "29ed4990807771c13f",
       "title": "Пересобрать, а не стереть: как «Лента» перезапустила 74 точки «О’КЕЙ»",
       "url": "https://sostav.ru/publication/peresobrat-a-ne-steret-kak-lenta-perezapustila-74-tochki-o-kej-89339.html",
@@ -80555,10 +80685,10 @@
       "published_at": "2026-12-11T00:00:00+00:00",
       "summary": "Возобновление программы льготного автокредитования с 1 декабря поддержит рынок, но взрывного роста продаж не даст. Такое мнение агентству «АВТОСТАТ» высказ...",
       "categories": [
-        "Automotive",
-        "BanksFintech"
+        "BanksFintech",
+        "Automotive"
       ],
-      "primary_category": "Automotive",
+      "primary_category": "BanksFintech",
       "topics": [
         "Рынок и продажи"
       ],
@@ -80568,7 +80698,7 @@
       "relevance_reasons": [
         "рынок / бизнес"
       ],
-      "why_it_matters": "Важен для понимания продаж, цен, модельного ряда, дилерской сети и конкурентной динамики авторынка. Отобрано как: рынок / бизнес.",
+      "why_it_matters": "Может менять банковские офферы, финтех-сервисы, клиентское поведение и коммуникационную конкуренцию. Отобрано как: рынок / бизнес.",
       "client_matches": {},
       "market_scope": "Russia",
       "future_horizon": [],
@@ -84613,6 +84743,50 @@
       "publisher_id": "retail.ru"
     },
     {
+      "id": "bf9a8ac39016d1a7e0",
+      "title": "ЕС приготовился впервые оштрафовать страну за дефицит бюджета",
+      "url": "https://rbc.ru/rbcfreenews/6aeed74ad40277571ee8da7d",
+      "source": "РБК — бизнес и экономика",
+      "published_at": "2026-12-12T19:00:16+00:00",
+      "summary": "Дефицит бюджета Болгарии, по прогнозу Еврокомиссии, достигнет 5% ВВП при допустимом уровне в 3%. Стране грозят штрафы в размере около €25 млн каждые полгода и приостановка финансирования из фондов ЕС",
+      "categories": [
+        "FinanceEconomy"
+      ],
+      "primary_category": "FinanceEconomy",
+      "topics": [
+        "Исследования и прогнозы"
+      ],
+      "brands": [],
+      "score": 2.4,
+      "strategic_relevance_score": 48,
+      "relevance_reasons": [
+        "будущий горизонт",
+        "есть данные"
+      ],
+      "why_it_matters": "Задает макроконтекст для спроса, потребительских расходов и бизнес-планирования. Горизонт: future. Отобрано как: будущий горизонт, есть данные.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [
+        "future"
+      ],
+      "future_signal": true,
+      "content_type": "forecast",
+      "metrics": [
+        {
+          "type": "Рыночная метрика",
+          "value": "5%",
+          "context": "Дефицит бюджета Болгарии, по прогнозу Еврокомиссии, достигнет 5% ВВП при допустимом уровне в 3%."
+        },
+        {
+          "type": "Рыночная метрика",
+          "value": "3%",
+          "context": "Дефицит бюджета Болгарии, по прогнозу Еврокомиссии, достигнет 5% ВВП при допустимом уровне в 3%."
+        }
+      ],
+      "source_quality": 4.5,
+      "publisher_id": "rbc.ru"
+    },
+    {
       "id": "99362a1e39b05710a3",
       "title": "Вложения в коммерческую недвижимость России упадут до ₽400 млрд в 2027-м",
       "url": "https://realty.rbc.ru/news/6b1bb5a70a52e5a893015687",
@@ -84654,10 +84828,9 @@
       "published_at": "2026-12-11T06:45:00+00:00",
       "summary": "В процессе поиска покупателя продавцы вторичного жилья стали чаще снижать цены в объявлениях, однако средний размер такой скидки за год сократился и сейчас составляет 3,7%",
       "categories": [
-        "RealEstate",
         "Consumer"
       ],
-      "primary_category": "RealEstate",
+      "primary_category": "Consumer",
       "topics": [
         "Потребитель",
         "Цены и промо"
@@ -84669,7 +84842,7 @@
         "потребитель",
         "есть данные"
       ],
-      "why_it_matters": "Отражает динамику спроса, цен, ипотеки, девелопмента и коммерческой недвижимости. Отобрано как: потребитель, есть данные.",
+      "why_it_matters": "Материал влияет на рыночный или конкурентный контекст. Отобрано как: потребитель, есть данные.",
       "client_matches": {},
       "market_scope": "Russia",
       "future_horizon": [],
@@ -92042,6 +92215,41 @@
       "publisher_id": "tass.ru"
     },
     {
+      "id": "64aa21976c03e8b31f",
+      "title": "Собянин предупредил москвичей о сильном снегопаде",
+      "url": "https://kommersant.ru/doc/9183398",
+      "source": "Коммерсантъ — новости",
+      "published_at": "2026-12-12T08:34:27+00:00",
+      "summary": "В столице ожидается интенсивный снегопад, который с небольшими перерывами продлится до среды, 16 декабря. По прогнозам синоптиков, в отдельных районах высота выпавшего снега может достигнуть 30 см — это более двух третей месячной нормы осадков.",
+      "categories": [
+        "Automotive"
+      ],
+      "primary_category": "Automotive",
+      "topics": [
+        "Исследования и прогнозы"
+      ],
+      "brands": [
+        "Москвич"
+      ],
+      "score": 2.2,
+      "strategic_relevance_score": 44,
+      "relevance_reasons": [
+        "крупный игрок",
+        "будущий горизонт"
+      ],
+      "why_it_matters": "Важен для понимания продаж, цен, модельного ряда, дилерской сети и конкурентной динамики авторынка. В фокусе: Москвич. Горизонт: future. Отобрано как: крупный игрок, будущий горизонт.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [
+        "future"
+      ],
+      "future_signal": true,
+      "content_type": "forecast",
+      "metrics": [],
+      "source_quality": 4.6,
+      "publisher_id": "kommersant.ru"
+    },
+    {
       "id": "8f9d0e7dcec09cb83c",
       "title": "Лукашенко подписал закон о бюджете на 2027 год с дефицитом 0,5% ВВП",
       "url": "https://tass.ru/mezhdunarodnaya-panorama/28410033",
@@ -98080,6 +98288,34 @@
       "publisher_id": "sostav.ru"
     },
     {
+      "id": "4b18d1ca8ad628766b",
+      "title": "Путин поздравил Федора Конюхова с 75-летием",
+      "url": "https://kommersant.ru/doc/9183484",
+      "source": "Коммерсантъ — новости",
+      "published_at": "2026-12-12T12:56:51+00:00",
+      "summary": "Президент России Владимир Путин направил поздравление путешественнику Федору Конюхову по случаю его 75-летия. Глава государства отметил вклад юбиляра в развитие отечественной традиции географических открытий, а также его многочисленные достижения и мировые рекорды.",
+      "categories": [
+        "BanksFintech"
+      ],
+      "primary_category": "BanksFintech",
+      "topics": [
+        "Бизнес-изменения"
+      ],
+      "brands": [],
+      "score": 2.1,
+      "strategic_relevance_score": 42,
+      "relevance_reasons": [],
+      "why_it_matters": "Может менять банковские офферы, финтех-сервисы, клиентское поведение и коммуникационную конкуренцию.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.6,
+      "publisher_id": "kommersant.ru"
+    },
+    {
       "id": "47203dd98613ca632f",
       "title": "НКР снизило кредитный рейтинг «Самолета» с BBB.ru до CCC.ru",
       "url": "https://finam.ru/publications/item/nkr-snizilo-kreditnyy-reyting-samoleta-s-bbbru-do-cccru-20261211-1551?news_to_finamb=new_compaigns",
@@ -103817,6 +104053,43 @@
       "future_signal": false,
       "content_type": "news",
       "source_quality": 4.0,
+      "publisher_id": "retail.ru"
+    },
+    {
+      "id": "ace7c4eb4f031870de",
+      "title": "Продажи люксовых автомобилей упали в ноябре на 46%",
+      "url": "https://retail.ru/news/prodazhi-lyuksovykh-avtomobiley-upali-v-noyabre-na-46--12-dekabrya-2026-285578",
+      "source": "Retail.ru — новости",
+      "published_at": "2026-12-12T08:00:00+00:00",
+      "summary": "",
+      "categories": [
+        "Automotive"
+      ],
+      "primary_category": "Automotive",
+      "topics": [
+        "Рынок и продажи"
+      ],
+      "brands": [],
+      "score": 2.0,
+      "strategic_relevance_score": 40,
+      "relevance_reasons": [
+        "рынок / бизнес",
+        "есть данные"
+      ],
+      "why_it_matters": "Важен для понимания продаж, цен, модельного ряда, дилерской сети и конкурентной динамики авторынка. Отобрано как: рынок / бизнес, есть данные.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [
+        {
+          "type": "Продажи",
+          "value": "46%",
+          "context": "Продажи люксовых автомобилей упали в ноябре на 46%."
+        }
+      ],
+      "source_quality": 4.5,
       "publisher_id": "retail.ru"
     },
     {
@@ -112629,6 +112902,37 @@
       "metrics": [],
       "source_quality": 4.3,
       "publisher_id": "retail.ru"
+    },
+    {
+      "id": "65e7bdf095e3e9caeb",
+      "title": "Глава Anthropic предложил рассмотреть объединение всех ИИ-компаний",
+      "url": "https://kommersant.ru/doc/9183529",
+      "source": "Коммерсантъ — новости",
+      "published_at": "2026-12-12T15:14:54+00:00",
+      "summary": "Гендиректор Anthropic Дарио Амодеи предложил рассмотреть возможность объединить в одну структуру все компании, работающие с искусственным интеллектом (ИИ). При этом он не уверен в пользе такого подхода для рынка и потребителей.",
+      "categories": [
+        "Consumer"
+      ],
+      "primary_category": "Consumer",
+      "topics": [
+        "Потребитель",
+        "Digital и технологии"
+      ],
+      "brands": [],
+      "score": 1.9,
+      "strategic_relevance_score": 38,
+      "relevance_reasons": [
+        "потребитель"
+      ],
+      "why_it_matters": "Материал влияет на рыночный или конкурентный контекст. Отобрано как: потребитель.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.6,
+      "publisher_id": "kommersant.ru"
     },
     {
       "id": "265d0ad9a7da86cfc3",
@@ -132092,6 +132396,40 @@
       "publisher_id": "cnews.ru"
     },
     {
+      "id": "f58d24598a10427e52",
+      "title": "Что будет с акциями, облигациями и рублем после 18 декабря",
+      "url": "https://finam.ru/publications/item/chto-budet-s-aktsiyami-obligatsiyami-i-rublem-posle-18-dekabrya-20261212-1330?news_to_finamb=new_compaigns",
+      "source": "Finam — компании и рынки",
+      "published_at": "2026-12-10T15:10:27+00:00",
+      "summary": "В случае ужесточения прогноза ЦБ возможен негатив для акций...",
+      "categories": [
+        "FinanceEconomy"
+      ],
+      "primary_category": "FinanceEconomy",
+      "topics": [
+        "Регулирование",
+        "Исследования и прогнозы"
+      ],
+      "brands": [],
+      "score": 1.6,
+      "strategic_relevance_score": 32,
+      "relevance_reasons": [
+        "регулирование",
+        "будущий горизонт"
+      ],
+      "why_it_matters": "Задает макроконтекст для спроса, потребительских расходов и бизнес-планирования. Горизонт: future. Отобрано как: регулирование, будущий горизонт.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [
+        "future"
+      ],
+      "future_signal": true,
+      "content_type": "forecast",
+      "metrics": [],
+      "source_quality": 4.0,
+      "publisher_id": "finam.ru"
+    },
+    {
       "id": "03853651466c5aa91c",
       "title": "Продажи SSD-накопителей рухнули. По заоблачной цене они никому не нужны",
       "url": "https://cnews.ru/news/top/2026-12-10_prodazhi_ssd-nakopitelej_ruhnuli",
@@ -141970,6 +142308,39 @@
       "content_type": "news",
       "source_quality": 4.0,
       "publisher_id": "cnews.ru"
+    },
+    {
+      "id": "23bcf1b23a56c8e719",
+      "title": "Проект ЦБ пояснил, как будет рассчитываться налог по вкладам в 2027 году",
+      "url": "https://finam.ru/publications/item/proekt-tsb-poyasnil-kak-budet-rasschityvatsya-nalog-po-vkladam-v-2027-godu-20261212-1047?news_to_finamb=new_compaigns",
+      "source": "Finam — компании и рынки",
+      "published_at": "2026-12-12T07:47:20+00:00",
+      "summary": "Налог на доход, полученный на вкладах в 2027 году, будет начисляться в несколько этапов...",
+      "categories": [
+        "BanksFintech"
+      ],
+      "primary_category": "BanksFintech",
+      "topics": [
+        "Регулирование"
+      ],
+      "brands": [],
+      "score": 1.4,
+      "strategic_relevance_score": 28,
+      "relevance_reasons": [
+        "регулирование",
+        "будущий горизонт"
+      ],
+      "why_it_matters": "Может менять банковские офферы, финтех-сервисы, клиентское поведение и коммуникационную конкуренцию. Горизонт: 2027. Отобрано как: регулирование, будущий горизонт.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [
+        "2027"
+      ],
+      "future_signal": true,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.0,
+      "publisher_id": "finam.ru"
     },
     {
       "id": "a6012d60adb7265fd4",
