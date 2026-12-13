@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-12T20:50:37.485325+00:00",
+  "updated_at": "2026-12-13T20:03:20.986699+00:00",
   "source_count": 43,
-  "item_count": 4565,
+  "item_count": 4570,
   "retention_days": 365,
   "categories": [
     {
@@ -74,7 +74,7 @@
   "source_stats": [
     {
       "source": "Retail.ru — новости",
-      "added": 1
+      "added": 2
     },
     {
       "source": "Retail.ru — статьи",
@@ -86,11 +86,11 @@
     },
     {
       "source": "РБК — бизнес и экономика",
-      "added": 2
+      "added": 0
     },
     {
       "source": "Коммерсантъ — новости",
-      "added": 3
+      "added": 2
     },
     {
       "source": "Ведомости — новости",
@@ -106,11 +106,11 @@
     },
     {
       "source": "ТАСС — экономика и компании",
-      "added": 0
+      "added": 1
     },
     {
       "source": "Finam — компании и рынки",
-      "added": 2
+      "added": 0
     },
     {
       "source": "АВТОСТАТ — авторынок",
@@ -127,7 +127,7 @@
     },
     {
       "source": "Банк России — пресс-релизы",
-      "added": 12,
+      "added": 11,
       "status": "ok"
     },
     {
@@ -142,7 +142,7 @@
     },
     {
       "source": "TechCrunch",
-      "added": 2,
+      "added": 1,
       "status": "ok"
     },
     {
@@ -263,7 +263,7 @@
     {
       "source": "PROfashion",
       "added": 0,
-      "status": "no_dated_items"
+      "status": "error"
     },
     {
       "source": "Fashion Consulting Group — Telegram",
@@ -279,7 +279,7 @@
   "errors": [
     {
       "source": "АВТОСТАТ — авторынок",
-      "error": "HTTP Error 403: Forbidden"
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
       "source": "Росстат — новости статистики",
@@ -296,6 +296,10 @@
     {
       "source": "ВЦИОМ",
       "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "PROfashion",
+      "error": "<urlopen error timed out>"
     },
     {
       "source": "Банк России — исследования",
@@ -49860,6 +49864,54 @@
       "publisher_id": "rbc.ru"
     },
     {
+      "id": "1e7aaa659c085c4951",
+      "title": "Ozon и Wildberries увеличили обороты за счет повышения цен",
+      "url": "https://kommersant.ru/doc/9183887",
+      "source": "Коммерсантъ — новости",
+      "published_at": "2026-12-13T16:08:37+00:00",
+      "summary": "По данным сервиса «МойСклад», в сентябре—ноябре обороты селлеров Wildberries выросли на 28% год к году, Ozon — на 27%. Но динамика по месяцам значительно отличается.",
+      "categories": [
+        "DeliveryEcom"
+      ],
+      "primary_category": "DeliveryEcom",
+      "topics": [
+        "Рынок и продажи",
+        "Финрезультаты",
+        "Исследования и прогнозы"
+      ],
+      "brands": [
+        "Ozon",
+        "Wildberries"
+      ],
+      "score": 3.3,
+      "strategic_relevance_score": 66,
+      "relevance_reasons": [
+        "рынок / бизнес",
+        "крупный игрок",
+        "есть данные"
+      ],
+      "why_it_matters": "Помогает отслеживать рынок e-commerce и доставки: модели сервиса, игроков, логистику и поведение покупателей. В фокусе: Ozon, Wildberries. Отобрано как: рынок / бизнес, крупный игрок, есть данные.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [
+        {
+          "type": "Выручка / оборот",
+          "value": "28%",
+          "context": "По данным сервиса «МойСклад», в сентябре—ноябре обороты селлеров Wildberries выросли на 28% год к году, Ozon — на 27%."
+        },
+        {
+          "type": "Выручка / оборот",
+          "value": "27%",
+          "context": "По данным сервиса «МойСклад», в сентябре—ноябре обороты селлеров Wildberries выросли на 28% год к году, Ozon — на 27%."
+        }
+      ],
+      "source_quality": 4.6,
+      "publisher_id": "kommersant.ru"
+    },
+    {
       "id": "e54b283604eb7cc4ca",
       "title": "OpenAI reportedly sees major revenue slowdown",
       "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
@@ -72787,6 +72839,38 @@
       "publisher_id": "sostav.ru"
     },
     {
+      "id": "6d3a6981d57607c719",
+      "title": "Венесуэла подписала соглашение с CAF для возобновления кредитования",
+      "url": "https://tass.ru/ekonomika/28413219",
+      "source": "ТАСС — экономика и компании",
+      "published_at": "2026-12-13T19:48:49+00:00",
+      "summary": "Эта сделка является частью более масштабного процесса урегулирования финансовых обязательств страны перед Банком развития Латинской Америки и Карибского бассейна",
+      "categories": [
+        "BanksFintech"
+      ],
+      "primary_category": "BanksFintech",
+      "topics": [
+        "Регулирование",
+        "M&A и инвестиции"
+      ],
+      "brands": [],
+      "score": 2.8,
+      "strategic_relevance_score": 56,
+      "relevance_reasons": [
+        "регулирование",
+        "инвестиции / M&A"
+      ],
+      "why_it_matters": "Может менять банковские офферы, финтех-сервисы, клиентское поведение и коммуникационную конкуренцию. Отобрано как: регулирование, инвестиции / M&A.",
+      "client_matches": {},
+      "market_scope": "Global",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.5,
+      "publisher_id": "tass.ru"
+    },
+    {
       "id": "6ec2513ea1d8afd133",
       "title": "Группа «Черкизово» выкупила 100% акций «Останкино»",
       "url": "https://kommersant.ru/doc/9182819",
@@ -92215,6 +92299,45 @@
       "publisher_id": "tass.ru"
     },
     {
+      "id": "92f5dd14d70060b945",
+      "title": "71% покупателей новых машин готовы доплачивать за технологические опции",
+      "url": "https://retail.ru/news/71-pokupateley-novykh-mashin-gotovy-doplachivat-za-tekhnologicheskie-optsii-13-dekabrya-2026-285586",
+      "source": "Retail.ru — новости",
+      "published_at": "2026-12-13T09:28:00+00:00",
+      "summary": "",
+      "categories": [
+        "TechnologyAI",
+        "Consumer"
+      ],
+      "primary_category": "TechnologyAI",
+      "topics": [
+        "Потребитель",
+        "Digital и технологии"
+      ],
+      "brands": [],
+      "score": 2.2,
+      "strategic_relevance_score": 44,
+      "relevance_reasons": [
+        "потребитель",
+        "есть данные"
+      ],
+      "why_it_matters": "Материал влияет на рыночный или конкурентный контекст. Отобрано как: потребитель, есть данные.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [
+        {
+          "type": "Спрос",
+          "value": "71%",
+          "context": "71% покупателей новых машин готовы доплачивать за технологические опции."
+        }
+      ],
+      "source_quality": 4.5,
+      "publisher_id": "retail.ru"
+    },
+    {
       "id": "64aa21976c03e8b31f",
       "title": "Собянин предупредил москвичей о сильном снегопаде",
       "url": "https://kommersant.ru/doc/9183398",
@@ -104054,6 +104177,53 @@
       "content_type": "news",
       "source_quality": 4.0,
       "publisher_id": "retail.ru"
+    },
+    {
+      "id": "e253814c6cfafec532",
+      "title": "Контроль в зерновом терминале Тамань перешел к «Деметра-Холдинг»",
+      "url": "https://kommersant.ru/doc/9183889",
+      "source": "Коммерсантъ — новости",
+      "published_at": "2026-12-13T16:11:26+00:00",
+      "summary": "«Деметра-Холдинг» 10 декабря увеличил долю в МКООО «Тамань Грейн Терминал Холдингс», которое владеет ЗТКТ, с 50% до 51%, следует из ЕГРЮЛ. Пакет структуры холдинга «Доставка морем» (ранее Daylesford Merchant) ООО «Терминал ДМ» сократился до 49%.",
+      "categories": [
+        "DeliveryEcom"
+      ],
+      "primary_category": "DeliveryEcom",
+      "topics": [
+        "Доставка"
+      ],
+      "brands": [],
+      "score": 2.0,
+      "strategic_relevance_score": 40,
+      "relevance_reasons": [
+        "доставка",
+        "есть данные"
+      ],
+      "why_it_matters": "Помогает отслеживать рынок e-commerce и доставки: модели сервиса, игроков, логистику и поведение покупателей. Отобрано как: доставка, есть данные.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [
+        {
+          "type": "Рыночная метрика",
+          "value": "50%",
+          "context": "«Деметра-Холдинг» 10 декабря увеличил долю в МКООО «Тамань Грейн Терминал Холдингс», которое владеет ЗТКТ, с 50% до 51%, следует из ЕГРЮЛ."
+        },
+        {
+          "type": "Рыночная метрика",
+          "value": "51%",
+          "context": "«Деметра-Холдинг» 10 декабря увеличил долю в МКООО «Тамань Грейн Терминал Холдингс», которое владеет ЗТКТ, с 50% до 51%, следует из ЕГРЮЛ."
+        },
+        {
+          "type": "Рыночная метрика",
+          "value": "49%",
+          "context": "Пакет структуры холдинга «Доставка морем» (ранее Daylesford Merchant) ООО «Терминал ДМ» сократился до 49%."
+        }
+      ],
+      "source_quality": 4.6,
+      "publisher_id": "kommersant.ru"
     },
     {
       "id": "ace7c4eb4f031870de",
@@ -132263,6 +132433,40 @@
       "content_type": "news",
       "source_quality": 4.0,
       "publisher_id": "sostav.ru"
+    },
+    {
+      "id": "daefd740f59b827d4f",
+      "title": "Дайджест 07.12-13.12: Ритейлеры столкнулись с нехваткой робототехники, «Теремок» открыл первые кондитерские, На Wildberries появится раздел уцененных товаров",
+      "url": "https://retail.ru/news/daydzhest-07-12-13-12--13-dekabrya-2026-285577",
+      "source": "Retail.ru — новости",
+      "published_at": "2026-12-13T07:25:00+00:00",
+      "summary": "",
+      "categories": [
+        "Retail",
+        "DeliveryEcom",
+        "FMCG"
+      ],
+      "primary_category": "Retail",
+      "topics": [
+        "Форматы и экспансия"
+      ],
+      "brands": [
+        "Wildberries"
+      ],
+      "score": 1.6,
+      "strategic_relevance_score": 32,
+      "relevance_reasons": [
+        "крупный игрок"
+      ],
+      "why_it_matters": "Показывает изменение в бизнесе ритейла: формате, продажах, ценах, ассортименте или конкурентной динамике. В фокусе: Wildberries. Отобрано как: крупный игрок.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.5,
+      "publisher_id": "retail.ru"
     },
     {
       "id": "de340a7ecddccb31e9",
