@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-16T16:03:43.567249+00:00",
+  "updated_at": "2026-12-16T16:44:39.013791+00:00",
   "source_count": 43,
-  "item_count": 4751,
+  "item_count": 4771,
   "retention_days": 365,
   "categories": [
     {
@@ -74,11 +74,11 @@
   "source_stats": [
     {
       "source": "Retail.ru — новости",
-      "added": 2
+      "added": 0
     },
     {
       "source": "Retail.ru — статьи",
-      "added": 1
+      "added": 0
     },
     {
       "source": "Банки.ру — новости",
@@ -86,31 +86,31 @@
     },
     {
       "source": "РБК — бизнес и экономика",
-      "added": 0
+      "added": 3
     },
     {
       "source": "Коммерсантъ — новости",
-      "added": 6
-    },
-    {
-      "source": "Ведомости — новости",
-      "added": 3
-    },
-    {
-      "source": "Sostav — маркетинг и бренды",
-      "added": 6
-    },
-    {
-      "source": "CNews — бизнес и технологии",
-      "added": 13
-    },
-    {
-      "source": "ТАСС — экономика и компании",
       "added": 1
     },
     {
+      "source": "Ведомости — новости",
+      "added": 0
+    },
+    {
+      "source": "Sostav — маркетинг и бренды",
+      "added": 0
+    },
+    {
+      "source": "CNews — бизнес и технологии",
+      "added": 0
+    },
+    {
+      "source": "ТАСС — экономика и компании",
+      "added": 4
+    },
+    {
       "source": "Finam — компании и рынки",
-      "added": 3
+      "added": 2
     },
     {
       "source": "АВТОСТАТ — авторынок",
@@ -118,7 +118,7 @@
     },
     {
       "source": "РБК Недвижимость — рынок недвижимости",
-      "added": 0
+      "added": 6
     },
     {
       "source": "Банк России — новости",
@@ -142,7 +142,7 @@
     },
     {
       "source": "TechCrunch",
-      "added": 2,
+      "added": 1,
       "status": "ok"
     },
     {
@@ -177,7 +177,7 @@
     },
     {
       "source": "New Retail — отраслевые новости",
-      "added": 4,
+      "added": 5,
       "status": "ok"
     },
     {
@@ -193,12 +193,12 @@
     {
       "source": "Mediascope — исследования",
       "added": 0,
-      "status": "error"
+      "status": "no_dated_items"
     },
     {
       "source": "РБК Тренды",
       "added": 0,
-      "status": "error"
+      "status": "no_dated_items"
     },
     {
       "source": "ФармМедПром",
@@ -207,8 +207,8 @@
     },
     {
       "source": "Фармацевтический вестник",
-      "added": 0,
-      "status": "error"
+      "added": 4,
+      "status": "ok"
     },
     {
       "source": "DSM Group",
@@ -217,8 +217,8 @@
     },
     {
       "source": "РБК Исследования рынков",
-      "added": 0,
-      "status": "error"
+      "added": 6,
+      "status": "ok"
     },
     {
       "source": "Retailer.ru",
@@ -262,8 +262,8 @@
     },
     {
       "source": "PROfashion",
-      "added": 3,
-      "status": "ok"
+      "added": 0,
+      "status": "error"
     },
     {
       "source": "Fashion Consulting Group — Telegram",
@@ -278,16 +278,8 @@
   ],
   "errors": [
     {
-      "source": "РБК — бизнес и экономика",
-      "error": "The read operation timed out"
-    },
-    {
       "source": "АВТОСТАТ — авторынок",
       "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "РБК Недвижимость — рынок недвижимости",
-      "error": "The read operation timed out"
     },
     {
       "source": "Росстат — новости статистики",
@@ -302,24 +294,12 @@
       "error": "<urlopen error timed out>"
     },
     {
-      "source": "Mediascope — исследования",
-      "error": "The read operation timed out"
-    },
-    {
-      "source": "РБК Тренды",
-      "error": "The read operation timed out"
-    },
-    {
-      "source": "Фармацевтический вестник",
-      "error": "The read operation timed out"
-    },
-    {
-      "source": "РБК Исследования рынков",
-      "error": "The read operation timed out"
-    },
-    {
       "source": "ВЦИОМ",
       "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "PROfashion",
+      "error": "<urlopen error timed out>"
     }
   ],
   "items": [
@@ -12141,6 +12121,43 @@
       "pdf_urls": [],
       "research_primary": false,
       "publisher_id": "romir.ru"
+    },
+    {
+      "id": "75c59c4389c84ec545",
+      "title": "ФАС России возбудила дело против компании «Эвалар»",
+      "url": "https://pharmvestnik.ru/content/news/fas-rossii-vozbudila-delo-protiv-kompanii-evalar.html",
+      "source": "Фармацевтический вестник",
+      "published_at": "2026-12-16T13:48:31+00:00",
+      "summary": "ФАС возбудила дело против «Эвалар» из-за рекламы с утверждением «марка №1 в России». Сноску потребители не замечали.",
+      "categories": [
+        "Pharma",
+        "TechnologyAI",
+        "Consumer",
+        "MediaAdvertising"
+      ],
+      "primary_category": "Pharma",
+      "topics": [
+        "Потребитель",
+        "Маркетинг и медиа",
+        "Digital и технологии"
+      ],
+      "brands": [],
+      "score": 3.8,
+      "strategic_relevance_score": 76,
+      "why_it_matters": "Сигнал влияет на рыночный, потребительский или коммуникационный контекст и может быть полезен для стратегической работы.",
+      "market_scope": "Russia",
+      "metrics": [],
+      "image_url": "",
+      "source_quality": 4.5,
+      "content_type": "news",
+      "future_signal": false,
+      "future_horizon": [],
+      "pdf_urls": [
+        "https://pharmvestnik.ru/apps/fv/assets/uploads/subs/redaktsionnaya_politika/rp2024new.pdf",
+        "https://pharmvestnik.ru/apps/fv/assets/uploads/mediakit/fv_mediakit_2027_gazeta.pdf"
+      ],
+      "research_primary": false,
+      "publisher_id": "pharmvestnik.ru"
     },
     {
       "id": "69d04da6fee3f9beba",
@@ -24829,6 +24846,85 @@
       "pdf_urls": [],
       "research_primary": false,
       "publisher_id": "romir.ru"
+    },
+    {
+      "id": "6d600202cbef37ed82",
+      "title": "ICMR: оборот FMCG‑рынка в России достиг 18,161 трлн рублей | New Retail",
+      "url": "https://new-retail.ru/novosti/retail/icmr_oborot_fmcg_rynka_v_rossii_dostig_18_161_trln_rubley",
+      "source": "New Retail — отраслевые новости",
+      "published_at": "2026-12-16T16:30:00+00:00",
+      "summary": "По данным аналитической компании ICMR, объём FMCG-рынка России продолжает расти.",
+      "categories": [
+        "Retail",
+        "FMCG",
+        "TechnologyAI"
+      ],
+      "primary_category": "Retail",
+      "topics": [
+        "Рынок и продажи",
+        "Digital и технологии"
+      ],
+      "brands": [],
+      "score": 3.6,
+      "strategic_relevance_score": 72,
+      "why_it_matters": "Сигнал влияет на рыночный, потребительский или коммуникационный контекст и может быть полезен для стратегической работы.",
+      "market_scope": "Russia",
+      "metrics": [
+        {
+          "type": "Выручка / оборот",
+          "value": "18,161 трлн рублей",
+          "context": "ICMR: оборот FMCG‑рынка в России достиг 18,161 трлн рублей | New Retail. По данным аналитической компании ICMR, объём FMCG-рынка России продолжает расти."
+        }
+      ],
+      "image_url": "",
+      "source_quality": 4.2,
+      "content_type": "news",
+      "future_signal": false,
+      "future_horizon": [],
+      "pdf_urls": [],
+      "research_primary": false,
+      "publisher_id": "new-retail.ru"
+    },
+    {
+      "id": "a90573aa63550d08c7",
+      "title": "Верховный суд вернул «Фармсинтезу» акции эстонской компании «Кевельт»",
+      "url": "https://pharmvestnik.ru/content/news/verhovnyi-sud-vernul-farmsintezu-akcii-estonskoi-kompanii-kevelt.html",
+      "source": "Фармацевтический вестник",
+      "published_at": "2026-12-16T15:15:01+00:00",
+      "summary": "Верховный суд отменил продажу 100% акций «Кевельта»: Дмитрий Генкин обязан вернуть бумаги «Фармсинтезу». Почему сделку признали недействительной?",
+      "categories": [
+        "Pharma",
+        "TechnologyAI"
+      ],
+      "primary_category": "Pharma",
+      "topics": [
+        "Рынок и продажи",
+        "Digital и технологии",
+        "M&A и инвестиции"
+      ],
+      "brands": [],
+      "score": 3.6,
+      "strategic_relevance_score": 72,
+      "why_it_matters": "Сигнал влияет на рыночный, потребительский или коммуникационный контекст и может быть полезен для стратегической работы.",
+      "market_scope": "Russia",
+      "metrics": [
+        {
+          "type": "Продажи",
+          "value": "100%",
+          "context": "уд вернул «Фармсинтезу» акции эстонской компании «Кевельт». Верховный суд отменил продажу 100% акций «Кевельта»: Дмитрий Генкин обязан вернуть бумаги «Фармсинтезу». Почему сделку признали не"
+        }
+      ],
+      "image_url": "",
+      "source_quality": 4.5,
+      "content_type": "news",
+      "future_signal": false,
+      "future_horizon": [],
+      "pdf_urls": [
+        "https://pharmvestnik.ru/apps/fv/assets/uploads/subs/redaktsionnaya_politika/rp2024new.pdf",
+        "https://pharmvestnik.ru/apps/fv/assets/uploads/mediakit/fv_mediakit_2027_gazeta.pdf"
+      ],
+      "research_primary": false,
+      "publisher_id": "pharmvestnik.ru"
     },
     {
       "id": "da4b9b2d43714c9c9a",
@@ -37520,6 +37616,33 @@
       "publisher_id": "romir.ru"
     },
     {
+      "id": "214b4d410b8f732f8f",
+      "title": "Walmart completes over 25 rapid store remodels",
+      "url": "https://retaildive.com/news/walmart-completes-twenty-five-rapid-store-remodels-2026/886026",
+      "source": "Retail Dive",
+      "published_at": "2026-12-16T16:37:00+00:00",
+      "summary": "The company's quick-turn remodel pilot for Neighborhood Markets, which features LED lighting and expanded aisles, was first announced in March.",
+      "categories": [
+        "Retail"
+      ],
+      "primary_category": "Retail",
+      "topics": [
+        "Рынок и продажи"
+      ],
+      "brands": [],
+      "score": 3.4,
+      "strategic_relevance_score": 68,
+      "why_it_matters": "Международный сигнал, который может повлиять на маркетинг, потребление или бизнес-модели и быть релевантен российскому рынку.",
+      "market_scope": "Global",
+      "metrics": [],
+      "image_url": "https://imgproxy.divecdn.com/qwItD34Qt87eIJCdtIxOlZWNNIhAx0qKksGJO5r4RJs/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9XYWxtYXJ0X3N0b3JlX2Zyb250X2R1cmluZ19hX3N0b3JlX3JlbW9kZWwuanBn.webp",
+      "source_quality": 4.5,
+      "content_type": "news",
+      "future_signal": false,
+      "future_horizon": [],
+      "publisher_id": "retaildive.com"
+    },
+    {
       "id": "0b45e7f28c76df96f3",
       "title": "Inditex впервые с 2017 года обошел LVMH по рыночной стоимости - новости PROfashion/журнал PROfashion",
       "url": "https://profashion.ru/business/finance/inditex-vpervye-s-2017-goda-oboshla-lvmh-po-rynochnoy-stoimosti",
@@ -37553,6 +37676,41 @@
       "pdf_urls": [],
       "research_primary": false,
       "publisher_id": "profashion.ru"
+    },
+    {
+      "id": "8f3a7d0fb9e554dba3",
+      "title": "К 2030 году в России ожидается кратный рост потребности в терапевтических радиофармпрепаратах",
+      "url": "https://pharmvestnik.ru/content/news/k-2030-godu-v-rossii-ojidaetsya-kratnyi-rost-potrebnosti-v-terapevticheskih-radiofarmpreparatah.html",
+      "source": "Фармацевтический вестник",
+      "published_at": "2026-12-16T11:11:46+00:00",
+      "summary": "Тема развития этого сектора рынка была затронута на конгрессе «Ядерная медицина — 2026»",
+      "categories": [
+        "Pharma",
+        "TechnologyAI"
+      ],
+      "primary_category": "Pharma",
+      "topics": [
+        "Digital и технологии"
+      ],
+      "brands": [],
+      "score": 3.4,
+      "strategic_relevance_score": 68,
+      "why_it_matters": "Сигнал влияет на рыночный, потребительский или коммуникационный контекст и может быть полезен для стратегической работы.",
+      "market_scope": "Russia",
+      "metrics": [],
+      "image_url": "",
+      "source_quality": 4.5,
+      "content_type": "forecast",
+      "future_signal": true,
+      "future_horizon": [
+        "future"
+      ],
+      "pdf_urls": [
+        "https://pharmvestnik.ru/apps/fv/assets/uploads/subs/redaktsionnaya_politika/rp2024new.pdf",
+        "https://pharmvestnik.ru/apps/fv/assets/uploads/mediakit/fv_mediakit_2027_gazeta.pdf"
+      ],
+      "research_primary": false,
+      "publisher_id": "pharmvestnik.ru"
     },
     {
       "id": "534320220cbd5dc5a8",
@@ -76313,6 +76471,36 @@
       "publisher_id": "sostav.ru"
     },
     {
+      "id": "97b0169a2fdd9570d4",
+      "title": "Micron и Apple заключили соглашение о производстве чипов на $8,5 млрд",
+      "url": "https://kommersant.ru/doc/9186796",
+      "source": "Коммерсантъ — новости",
+      "published_at": "2026-12-16T16:27:25+00:00",
+      "summary": "Корпорация Apple объявила о расширении партнерства с американским производителем полупроводников Micron. В соответствии с соглашением он будет производить чипы памяти для 5G-модемов Apple на своем заводе в Виргинии.",
+      "categories": [
+        "Telecom"
+      ],
+      "primary_category": "Telecom",
+      "topics": [
+        "Форматы и экспансия"
+      ],
+      "brands": [],
+      "score": 2.8,
+      "strategic_relevance_score": 56,
+      "relevance_reasons": [
+        "есть данные"
+      ],
+      "why_it_matters": "Материал влияет на рыночный или конкурентный контекст. Отобрано как: есть данные.",
+      "client_matches": {},
+      "market_scope": "Global",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.6,
+      "publisher_id": "kommersant.ru"
+    },
+    {
       "id": "c192465949a3412420",
       "title": "Российский рынок утром растет, акции ЛСР повышаются на 3%",
       "url": "https://finam.ru/publications/item/rossiyskiy-rynok-utrom-rastet-aktsii-lsr-povyshayutsya-na-3-20261216-0815?news_to_finamb=new_compaigns",
@@ -76354,6 +76542,46 @@
       ],
       "source_quality": 4.0,
       "publisher_id": "finam.ru"
+    },
+    {
+      "id": "8c2cf1744ab13d5ea0",
+      "title": "Консультанты оценили объем стрессовых сделок с недвижимостью в 2026 году Эксклюзив",
+      "url": "https://realty.rbc.ru/news/6b2102103cf9af367e0eed7d",
+      "source": "РБК Недвижимость — рынок недвижимости",
+      "published_at": "2026-12-15T21:01:36+00:00",
+      "summary": "В следующем году доля стрессовых сделок останется на уровне 20–25% от суммарного объема инвестиций в коммерческую недвижимость и площадки под девелопмент, что примерно сопоставимо с показателем этого года",
+      "categories": [
+        "RealEstate"
+      ],
+      "primary_category": "RealEstate",
+      "topics": [
+        "M&A и инвестиции"
+      ],
+      "brands": [],
+      "score": 2.8,
+      "strategic_relevance_score": 56,
+      "relevance_reasons": [
+        "инвестиции / M&A",
+        "будущий горизонт",
+        "есть данные"
+      ],
+      "why_it_matters": "Отражает динамику спроса, цен, ипотеки, девелопмента и коммерческой недвижимости. Горизонт: future. Отобрано как: инвестиции / M&A, будущий горизонт, есть данные.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [
+        "future"
+      ],
+      "future_signal": true,
+      "content_type": "news",
+      "metrics": [
+        {
+          "type": "Инвестиции",
+          "value": "25%",
+          "context": "В следующем году доля стрессовых сделок останется на уровне 20–25% от суммарного объема инвестиций в коммерческую недвижимость и площадки под девелопмент, что примерно сопоставимо с показ…"
+        }
+      ],
+      "source_quality": 4.5,
+      "publisher_id": "rbc.ru"
     },
     {
       "id": "3295e9faad86a3c386",
@@ -78983,6 +79211,94 @@
       "content_type": "news",
       "source_quality": 4.0,
       "publisher_id": "rbc.ru"
+    },
+    {
+      "id": "702ad25116f2403411",
+      "title": "В России инфляция с 8 по 14 декабря составила 0,25%",
+      "url": "https://tass.ru/ekonomika/28424689",
+      "source": "ТАСС — экономика и компании",
+      "published_at": "2026-12-16T16:01:15+00:00",
+      "summary": "С начала декабря потребительские цены в стране выросли на 0,56%",
+      "categories": [
+        "FinanceEconomy",
+        "Consumer"
+      ],
+      "primary_category": "FinanceEconomy",
+      "topics": [
+        "Потребитель",
+        "Цены и промо"
+      ],
+      "brands": [],
+      "score": 2.7,
+      "strategic_relevance_score": 54,
+      "relevance_reasons": [
+        "потребитель",
+        "есть данные"
+      ],
+      "why_it_matters": "Задает макроконтекст для спроса, потребительских расходов и бизнес-планирования. Отобрано как: потребитель, есть данные.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [
+        {
+          "type": "Спрос",
+          "value": "0,25%",
+          "context": "В России инфляция с 8 по 14 декабря составила 0,25%."
+        },
+        {
+          "type": "Спрос",
+          "value": "0,56%",
+          "context": "С начала декабря потребительские цены в стране выросли на 0,56%"
+        }
+      ],
+      "source_quality": 4.5,
+      "publisher_id": "tass.ru"
+    },
+    {
+      "id": "fa1a79072dffaa36a1",
+      "title": "В России годовая инфляция в ноябре составила 7,29%",
+      "url": "https://tass.ru/ekonomika/28424683",
+      "source": "ТАСС — экономика и компании",
+      "published_at": "2026-12-16T16:00:32+00:00",
+      "summary": "В месячном выражении потребительские цены выросли на 0,81%",
+      "categories": [
+        "FinanceEconomy",
+        "Consumer"
+      ],
+      "primary_category": "FinanceEconomy",
+      "topics": [
+        "Потребитель",
+        "Цены и промо"
+      ],
+      "brands": [],
+      "score": 2.7,
+      "strategic_relevance_score": 54,
+      "relevance_reasons": [
+        "потребитель",
+        "есть данные"
+      ],
+      "why_it_matters": "Задает макроконтекст для спроса, потребительских расходов и бизнес-планирования. Отобрано как: потребитель, есть данные.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [
+        {
+          "type": "Спрос",
+          "value": "7,29%",
+          "context": "В России годовая инфляция в ноябре составила 7,29%."
+        },
+        {
+          "type": "Спрос",
+          "value": "0,81%",
+          "context": "В месячном выражении потребительские цены выросли на 0,81%"
+        }
+      ],
+      "source_quality": 4.5,
+      "publisher_id": "tass.ru"
     },
     {
       "id": "893271dce0bdcae0f1",
@@ -88727,6 +89043,53 @@
       "publisher_id": "retail.ru"
     },
     {
+      "id": "8fa7241c61cd471e2c",
+      "title": "«Домклик» зафискировал рост выдач ипотеки на новостройки в ноябре",
+      "url": "https://realty.rbc.ru/news/6b2262316c8a98bed8864a9f",
+      "source": "РБК Недвижимость — рынок недвижимости",
+      "published_at": "2026-12-16T12:10:47+00:00",
+      "summary": "В ноябре объем кредитов «Сбера» на покупку первичного жилья увеличился на 1,5%, до 88 млрд руб. Выдачи на строительство частных домов сократились на 43,2%",
+      "categories": [
+        "RealEstate",
+        "BanksFintech"
+      ],
+      "primary_category": "RealEstate",
+      "topics": [
+        "Бизнес-изменения"
+      ],
+      "brands": [],
+      "score": 2.4,
+      "strategic_relevance_score": 48,
+      "relevance_reasons": [
+        "есть данные"
+      ],
+      "why_it_matters": "Отражает динамику спроса, цен, ипотеки, девелопмента и коммерческой недвижимости. Отобрано как: есть данные.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [
+        {
+          "type": "Кредитование",
+          "value": "1,5%",
+          "context": "В ноябре объем кредитов «Сбера» на покупку первичного жилья увеличился на 1,5%, до 88 млрд руб."
+        },
+        {
+          "type": "Кредитование",
+          "value": "43,2%",
+          "context": "Выдачи на строительство частных домов сократились на 43,2%"
+        },
+        {
+          "type": "Кредитование",
+          "value": "88 млрд руб.",
+          "context": "В ноябре объем кредитов «Сбера» на покупку первичного жилья увеличился на 1,5%, до 88 млрд руб. Выдачи на строительство частных домов сократились на 43,2%"
+        }
+      ],
+      "source_quality": 4.5,
+      "publisher_id": "rbc.ru"
+    },
+    {
       "id": "a36d3cb03ee84a2a95",
       "title": "Ozon: курьеры маркетплейса проехали 460 млн км за 2026 год",
       "url": "https://retail.ru/news/ozon-kurery-marketpleysa-proekhali-460-mln-km-za-2026-god-15-dekabrya-2026-285657",
@@ -89189,6 +89552,39 @@
           "context": "Доля отказов по ипотеке в России выросла до 55% Эксклюзив."
         }
       ],
+      "source_quality": 4.5,
+      "publisher_id": "rbc.ru"
+    },
+    {
+      "id": "f3d715454ee4767002",
+      "title": "Москва стала первой среди миллионников по росту цен на вторичное жилье Эксклюзив",
+      "url": "https://realty.rbc.ru/news/6b11f1ec0888f41f0ce9824e",
+      "source": "РБК Недвижимость — рынок недвижимости",
+      "published_at": "2026-12-09T06:45:00+00:00",
+      "summary": "За месяц вторичное жилье в мегаполисах сильнее всего подорожало в Москве. Это связано с перетеканием спроса с рынка новостроек на рынок готового жилья",
+      "categories": [
+        "RealEstate"
+      ],
+      "primary_category": "RealEstate",
+      "topics": [
+        "Рынок и продажи",
+        "Потребитель",
+        "Цены и промо"
+      ],
+      "brands": [],
+      "score": 2.4,
+      "strategic_relevance_score": 48,
+      "relevance_reasons": [
+        "рынок / бизнес",
+        "потребитель"
+      ],
+      "why_it_matters": "Отражает динамику спроса, цен, ипотеки, девелопмента и коммерческой недвижимости. Отобрано как: рынок / бизнес, потребитель.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
       "source_quality": 4.5,
       "publisher_id": "rbc.ru"
     },
@@ -94180,6 +94576,38 @@
       "publisher_id": "sostav.ru"
     },
     {
+      "id": "1ef842a96bb6489324",
+      "title": "ОТП Банк вновь вынес вопрос о выплате дивидендов",
+      "url": "https://rbc.ru/business/01/06/2026/6a1d27169a79470561f6a60a",
+      "source": "РБК — бизнес и экономика",
+      "published_at": "2026-12-16T15:57:16+00:00",
+      "summary": "ОТП Банк включил в повестку нового внеочередного собрания акционеров вопрос о выплате дивидендов. Ранее венгерская группа допускала возможный уход из России в том числе из-за проблем с репатриацией прибыли от «дочки»",
+      "categories": [
+        "BanksFintech",
+        "FinanceEconomy"
+      ],
+      "primary_category": "BanksFintech",
+      "topics": [
+        "Финрезультаты",
+        "Исследования и прогнозы"
+      ],
+      "brands": [],
+      "score": 2.3,
+      "strategic_relevance_score": 46,
+      "relevance_reasons": [
+        "рынок / бизнес"
+      ],
+      "why_it_matters": "Может менять банковские офферы, финтех-сервисы, клиентское поведение и коммуникационную конкуренцию. Отобрано как: рынок / бизнес.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.5,
+      "publisher_id": "rbc.ru"
+    },
+    {
       "id": "6ceeccacf22108a45b",
       "title": "Путин продлил кредитные каникулы участникам СВО на 2027 год",
       "url": "https://kommersant.ru/doc/9186481",
@@ -94211,6 +94639,39 @@
       "metrics": [],
       "source_quality": 4.6,
       "publisher_id": "kommersant.ru"
+    },
+    {
+      "id": "f7aa648f66ba7ff6a1",
+      "title": "ГК «А101» открывает продажи в «Доме на Кавказском бульваре»",
+      "url": "https://realty.rbc.ru/news/6b1fcb9493d2251ba0a6778b",
+      "source": "РБК Недвижимость — рынок недвижимости",
+      "published_at": "2026-12-15T13:05:00+00:00",
+      "summary": "Группа компаний «А101» выводит на рынок новый проект бизнес-класса — «Дом на Кавказском бульваре» в одном из самых зеленых уголков Южного административного округа столицы",
+      "categories": [
+        "RealEstate"
+      ],
+      "primary_category": "RealEstate",
+      "topics": [
+        "Рынок и продажи"
+      ],
+      "brands": [
+        "А101"
+      ],
+      "score": 2.3,
+      "strategic_relevance_score": 46,
+      "relevance_reasons": [
+        "рынок / бизнес",
+        "крупный игрок"
+      ],
+      "why_it_matters": "Отражает динамику спроса, цен, ипотеки, девелопмента и коммерческой недвижимости. В фокусе: А101. Отобрано как: рынок / бизнес, крупный игрок.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.5,
+      "publisher_id": "rbc.ru"
     },
     {
       "id": "a12921be3fb904eff1",
@@ -102741,6 +103202,38 @@
       "publisher_id": "sostav.ru"
     },
     {
+      "id": "4687f8992879eb0ef3",
+      "title": "В АКОРТ поддержали маркировку товаров трансграничной интернет-торговли",
+      "url": "https://rbc.ru/rbcfreenews/6afd8a6752ca4bd8a0f2fdd9",
+      "source": "РБК — бизнес и экономика",
+      "published_at": "2026-12-16T15:41:56+00:00",
+      "summary": "Ассоциация компаний розничной торговли (АКОРТ) поддержала предложение Минпромторга России о распространении обязательной маркировки на товары трансграничной интернет-торговли, говорится в поступившем в РБК заявлении сопредседателя комитета по цифровым инициативам АКОРТ Анны Орловой.",
+      "categories": [
+        "Retail"
+      ],
+      "primary_category": "Retail",
+      "topics": [
+        "Потребитель",
+        "Регулирование"
+      ],
+      "brands": [],
+      "score": 2.1,
+      "strategic_relevance_score": 42,
+      "relevance_reasons": [
+        "потребитель",
+        "регулирование"
+      ],
+      "why_it_matters": "Показывает изменение в бизнесе ритейла: формате, продажах, ценах, ассортименте или конкурентной динамике. Отобрано как: потребитель, регулирование.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.5,
+      "publisher_id": "rbc.ru"
+    },
+    {
       "id": "10a0786dee5e763bbe",
       "title": "Покупателям подержанных машин открыли новый инструмент с подсказками для проверки авто",
       "url": "https://cnews.ru/news/top/2026-12-16_u_pokupatelej_mashin_s_probegom",
@@ -108640,6 +109133,38 @@
       "publisher_id": "retail.ru"
     },
     {
+      "id": "45c02bc84b6573d0c9",
+      "title": "В России бензин за неделю подорожал в среднем на 72 копейки",
+      "url": "https://tass.ru/ekonomika/28424685",
+      "source": "ТАСС — экономика и компании",
+      "published_at": "2026-12-16T16:00:50+00:00",
+      "summary": "Средние потребительские цены на него достигли 76,4 рубля за 1 л",
+      "categories": [
+        "Consumer"
+      ],
+      "primary_category": "Consumer",
+      "topics": [
+        "Потребитель",
+        "Цены и промо"
+      ],
+      "brands": [],
+      "score": 2.0,
+      "strategic_relevance_score": 40,
+      "relevance_reasons": [
+        "потребитель",
+        "есть данные"
+      ],
+      "why_it_matters": "Материал влияет на рыночный или конкурентный контекст. Отобрано как: потребитель, есть данные.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.5,
+      "publisher_id": "tass.ru"
+    },
+    {
       "id": "71f032c8f37002b37e",
       "title": "Верховный суд обязал вернуть «Фармсинтезу» эстонскую компанию «Кевельт»",
       "url": "https://kommersant.ru/doc/9186625",
@@ -109450,6 +109975,42 @@
       "future_signal": false,
       "content_type": "news",
       "metrics": [],
+      "source_quality": 4.5,
+      "publisher_id": "rbc.ru"
+    },
+    {
+      "id": "9bff136b3f699b7657",
+      "title": "В Москве в ноябре выросло число округов с дешевеющим жильем Эксклюзив",
+      "url": "https://realty.rbc.ru/news/6b166a1645e291515c265c55",
+      "source": "РБК Недвижимость — рынок недвижимости",
+      "published_at": "2026-12-07T09:00:17+00:00",
+      "summary": "Лидером снижения цен на вторичное жилье в Москве в ноябре стал Западный административный округ — там средняя цена квадратного метра снизилась на 1,5%",
+      "categories": [
+        "RealEstate"
+      ],
+      "primary_category": "RealEstate",
+      "topics": [
+        "Цены и промо"
+      ],
+      "brands": [],
+      "score": 2.0,
+      "strategic_relevance_score": 40,
+      "relevance_reasons": [
+        "есть данные"
+      ],
+      "why_it_matters": "Отражает динамику спроса, цен, ипотеки, девелопмента и коммерческой недвижимости. Отобрано как: есть данные.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [
+        {
+          "type": "Цены",
+          "value": "1,5%",
+          "context": "Лидером снижения цен на вторичное жилье в Москве в ноябре стал Западный административный округ — там средняя цена квадратного метра снизилась на 1,5%"
+        }
+      ],
       "source_quality": 4.5,
       "publisher_id": "rbc.ru"
     },
@@ -117624,6 +118185,37 @@
       "publisher_id": "retail.ru"
     },
     {
+      "id": "883da89f2c88159342",
+      "title": "Эксперты рассказали, как ИИ может раскрыть пароль по движениям пальцев",
+      "url": "https://rbc.ru/rbcfreenews/6b22b5e2ae2449f9d9beaf9f",
+      "source": "РБК — бизнес и экономика",
+      "published_at": "2026-12-16T16:29:07+00:00",
+      "summary": "Нейросеть не читает пароль напрямую, а учится распознавать закономерности в движениях человека, заявил РБК Антон Аверьянов, генеральный директор группы компаний ST IT.",
+      "categories": [
+        "TechnologyAI"
+      ],
+      "primary_category": "TechnologyAI",
+      "topics": [
+        "Digital и технологии",
+        "Регулирование"
+      ],
+      "brands": [],
+      "score": 1.9,
+      "strategic_relevance_score": 38,
+      "relevance_reasons": [
+        "регулирование"
+      ],
+      "why_it_matters": "Материал влияет на рыночный или конкурентный контекст. Отобрано как: регулирование.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.5,
+      "publisher_id": "rbc.ru"
+    },
+    {
       "id": "29594a17d958e56024",
       "title": "Центр женского предпринимательства поддержал маркировку товаров электронной торговли",
       "url": "https://tass.ru/ekonomika/28424557",
@@ -125791,6 +126383,47 @@
       "content_type": "forecast",
       "source_quality": 4.0,
       "publisher_id": "finam.ru"
+    },
+    {
+      "id": "e2d2af6175f5a5bd6f",
+      "title": "Годовая инфляция в РФ на 14 декабря составила 7,74%",
+      "url": "https://tass.ru/ekonomika/28424703",
+      "source": "ТАСС — экономика и компании",
+      "published_at": "2026-12-16T16:01:25+00:00",
+      "summary": "За неделю с 8 по 14 декабря 2026 года инфляция замедлилась до 0,25%",
+      "categories": [
+        "FinanceEconomy"
+      ],
+      "primary_category": "FinanceEconomy",
+      "topics": [
+        "Цены и промо"
+      ],
+      "brands": [],
+      "score": 1.8,
+      "strategic_relevance_score": 36,
+      "relevance_reasons": [
+        "есть данные"
+      ],
+      "why_it_matters": "Задает макроконтекст для спроса, потребительских расходов и бизнес-планирования. Отобрано как: есть данные.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [
+        {
+          "type": "Цены",
+          "value": "7,74%",
+          "context": "Годовая инфляция в РФ на 14 декабря составила 7,74%."
+        },
+        {
+          "type": "Цены",
+          "value": "0,25%",
+          "context": "За неделю с 8 по 14 декабря 2026 года инфляция замедлилась до 0,25%"
+        }
+      ],
+      "source_quality": 4.5,
+      "publisher_id": "tass.ru"
     },
     {
       "id": "a37b4749b44efe5c36",
@@ -148067,6 +148700,88 @@
       "content_type": "news",
       "source_quality": 4.0,
       "publisher_id": "cnews.ru"
+    },
+    {
+      "id": "fd9a8807b777f48926",
+      "title": "Годовая инфляция в России на 14 декабря ускорилась до 7,78%",
+      "url": "https://finam.ru/publications/item/godovaya-inflyatsiya-v-rf-na-14-dekabrya-uskorilas-do-778-20261216-1920?news_to_finamb=new_compaigns",
+      "source": "Finam — компании и рынки",
+      "published_at": "2026-12-16T16:20:47+00:00",
+      "summary": "В ноябре месячная замедлилась до 0,81%...",
+      "categories": [
+        "FinanceEconomy"
+      ],
+      "primary_category": "FinanceEconomy",
+      "topics": [
+        "Цены и промо"
+      ],
+      "brands": [],
+      "score": 1.4,
+      "strategic_relevance_score": 28,
+      "relevance_reasons": [
+        "есть данные"
+      ],
+      "why_it_matters": "Задает макроконтекст для спроса, потребительских расходов и бизнес-планирования. Отобрано как: есть данные.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [
+        {
+          "type": "Цены",
+          "value": "7,78%",
+          "context": "Годовая инфляция в России на 14 декабря ускорилась до 7,78%."
+        },
+        {
+          "type": "Цены",
+          "value": "0,81%",
+          "context": "В ноябре месячная замедлилась до 0,81%."
+        }
+      ],
+      "source_quality": 4.0,
+      "publisher_id": "finam.ru"
+    },
+    {
+      "id": "3ecc1eacbd3fa7edd2",
+      "title": "Инфляция в России с 8 по 14 декабря составила 0,25%",
+      "url": "https://finam.ru/publications/item/inflyatsiya-v-rossii-s-8-po-14-dekabrya-sostavila-025-20261216-1903?news_to_finamb=new_compaigns",
+      "source": "Finam — компании и рынки",
+      "published_at": "2026-12-16T16:03:04+00:00",
+      "summary": "С начала года цены выросли на 7,54%...",
+      "categories": [
+        "FinanceEconomy"
+      ],
+      "primary_category": "FinanceEconomy",
+      "topics": [
+        "Цены и промо"
+      ],
+      "brands": [],
+      "score": 1.4,
+      "strategic_relevance_score": 28,
+      "relevance_reasons": [
+        "есть данные"
+      ],
+      "why_it_matters": "Задает макроконтекст для спроса, потребительских расходов и бизнес-планирования. Отобрано как: есть данные.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [
+        {
+          "type": "Цены",
+          "value": "0,25%",
+          "context": "Инфляция в России с 8 по 14 декабря составила 0,25%."
+        },
+        {
+          "type": "Цены",
+          "value": "7,54%",
+          "context": "С начала года цены выросли на 7,54%."
+        }
+      ],
+      "source_quality": 4.0,
+      "publisher_id": "finam.ru"
     },
     {
       "id": "ed7da0e96a5d811aba",
