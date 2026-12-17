@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-16T16:44:39.013791+00:00",
+  "updated_at": "2026-12-17T11:46:50.898581+00:00",
   "source_count": 43,
-  "item_count": 4771,
+  "item_count": 4813,
   "retention_days": 365,
   "categories": [
     {
@@ -74,7 +74,7 @@
   "source_stats": [
     {
       "source": "Retail.ru — новости",
-      "added": 0
+      "added": 3
     },
     {
       "source": "Retail.ru — статьи",
@@ -86,27 +86,27 @@
     },
     {
       "source": "РБК — бизнес и экономика",
-      "added": 3
+      "added": 0
     },
     {
       "source": "Коммерсантъ — новости",
-      "added": 1
+      "added": 6
     },
     {
       "source": "Ведомости — новости",
-      "added": 0
+      "added": 2
     },
     {
       "source": "Sostav — маркетинг и бренды",
-      "added": 0
+      "added": 4
     },
     {
       "source": "CNews — бизнес и технологии",
-      "added": 0
+      "added": 10
     },
     {
       "source": "ТАСС — экономика и компании",
-      "added": 4
+      "added": 0
     },
     {
       "source": "Finam — компании и рынки",
@@ -118,7 +118,7 @@
     },
     {
       "source": "РБК Недвижимость — рынок недвижимости",
-      "added": 6
+      "added": 0
     },
     {
       "source": "Банк России — новости",
@@ -137,17 +137,17 @@
     },
     {
       "source": "Retail Dive",
-      "added": 3,
+      "added": 2,
       "status": "ok"
     },
     {
       "source": "TechCrunch",
-      "added": 1,
-      "status": "ok"
+      "added": 0,
+      "status": "no_dated_items"
     },
     {
       "source": "Modern Retail",
-      "added": 5,
+      "added": 4,
       "status": "ok"
     },
     {
@@ -177,7 +177,7 @@
     },
     {
       "source": "New Retail — отраслевые новости",
-      "added": 5,
+      "added": 4,
       "status": "ok"
     },
     {
@@ -193,12 +193,12 @@
     {
       "source": "Mediascope — исследования",
       "added": 0,
-      "status": "no_dated_items"
+      "status": "error"
     },
     {
       "source": "РБК Тренды",
       "added": 0,
-      "status": "no_dated_items"
+      "status": "error"
     },
     {
       "source": "ФармМедПром",
@@ -207,8 +207,8 @@
     },
     {
       "source": "Фармацевтический вестник",
-      "added": 4,
-      "status": "ok"
+      "added": 0,
+      "status": "error"
     },
     {
       "source": "DSM Group",
@@ -217,8 +217,8 @@
     },
     {
       "source": "РБК Исследования рынков",
-      "added": 6,
-      "status": "ok"
+      "added": 0,
+      "status": "error"
     },
     {
       "source": "Retailer.ru",
@@ -262,8 +262,8 @@
     },
     {
       "source": "PROfashion",
-      "added": 0,
-      "status": "error"
+      "added": 1,
+      "status": "ok"
     },
     {
       "source": "Fashion Consulting Group — Telegram",
@@ -278,8 +278,16 @@
   ],
   "errors": [
     {
+      "source": "РБК — бизнес и экономика",
+      "error": "The read operation timed out"
+    },
+    {
       "source": "АВТОСТАТ — авторынок",
       "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "РБК Недвижимость — рынок недвижимости",
+      "error": "The read operation timed out"
     },
     {
       "source": "Росстат — новости статистики",
@@ -294,12 +302,24 @@
       "error": "<urlopen error timed out>"
     },
     {
-      "source": "ВЦИОМ",
-      "error": "HTTP Error 403: Forbidden"
+      "source": "Mediascope — исследования",
+      "error": "The read operation timed out"
     },
     {
-      "source": "PROfashion",
-      "error": "<urlopen error timed out>"
+      "source": "РБК Тренды",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Фармацевтический вестник",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "РБК Исследования рынков",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "ВЦИОМ",
+      "error": "HTTP Error 403: Forbidden"
     }
   ],
   "items": [
@@ -2094,6 +2114,65 @@
       ],
       "curated_backfill": true,
       "publisher_id": "retail.ru"
+    },
+    {
+      "id": "e37d301b512291702c",
+      "title": "Специалисты INFOLine выпустили базу производителей готовой охлажденной и замороженной еды",
+      "url": "https://infoline.spb.ru/news?news=310465",
+      "source": "INFOLine",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "summary": "Рынок готовой еды в России в I полугодии 2026 года достиг 0,6 трлн руб., прибавив 14%, а по итогам года вырастет примерно на 15% — до 1,29 трлн руб. с НДС; доля категории в продуктовой рознице увеличится с 3,8% до 4,1%. Развитие сегмента сдерживают нехватка производственных мощностей, низкая автоматизация и географическая концентрация производств, но драйвером становится замороженная готовая еда: в неё инвестируют ка",
+      "categories": [
+        "Retail",
+        "FMCG",
+        "TechnologyAI"
+      ],
+      "primary_category": "Retail",
+      "topics": [
+        "Рынок и продажи",
+        "Digital и технологии",
+        "M&A и инвестиции"
+      ],
+      "brands": [],
+      "score": 4.4,
+      "strategic_relevance_score": 88,
+      "why_it_matters": "Сигнал влияет на рыночный, потребительский или коммуникационный контекст и может быть полезен для стратегической работы.",
+      "market_scope": "Russia",
+      "metrics": [
+        {
+          "type": "Рыночная метрика",
+          "value": "14%",
+          "context": "ой еды. Рынок готовой еды в России в I полугодии 2026 года достиг 0,6 трлн руб., прибавив 14%, а по итогам года вырастет примерно на 15% — до 1,29 трлн руб. с НДС; доля категории в продуктов"
+        },
+        {
+          "type": "Рыночная метрика",
+          "value": "15%",
+          "context": "годии 2026 года достиг 0,6 трлн руб., прибавив 14%, а по итогам года вырастет примерно на 15% — до 1,29 трлн руб. с НДС; доля категории в продуктовой рознице увеличится с 3,8% до 4,1%. Разви"
+        },
+        {
+          "type": "Рыночная метрика",
+          "value": "3,8%",
+          "context": "мерно на 15% — до 1,29 трлн руб. с НДС; доля категории в продуктовой рознице увеличится с 3,8% до 4,1%. Развитие сегмента сдерживают нехватка производственных мощностей, низкая автоматизация"
+        },
+        {
+          "type": "Рыночная метрика",
+          "value": "4,1%",
+          "context": "15% — до 1,29 трлн руб. с НДС; доля категории в продуктовой рознице увеличится с 3,8% до 4,1%. Развитие сегмента сдерживают нехватка производственных мощностей, низкая автоматизация и геогра"
+        },
+        {
+          "type": "Рыночная метрика",
+          "value": "0,6 трлн руб.",
+          "context": "охлажденной и замороженной еды. Рынок готовой еды в России в I полугодии 2026 года достиг 0,6 трлн руб., прибавив 14%, а по итогам года вырастет примерно на 15% — до 1,29 трлн руб. с НДС; до"
+        }
+      ],
+      "image_url": "",
+      "source_quality": 4.8,
+      "content_type": "news",
+      "future_signal": false,
+      "future_horizon": [],
+      "pdf_urls": [],
+      "research_primary": true,
+      "publisher_id": "infoline.spb.ru"
     },
     {
       "id": "d0d3abd89bd5cad232",
@@ -4849,6 +4928,36 @@
       "publisher_id": "dsm.ru"
     },
     {
+      "id": "ecf4ba8d0259243167",
+      "title": "Куда направят бюджеты бренды в 2027 году: анализ рынка инфлюенс-маркетинга",
+      "url": "https://adindex.ru/news/researches/2026/12/17/352226.phtml",
+      "source": "AdIndex — реклама и медиа",
+      "published_at": "2026-12-17T10:45:34+00:00",
+      "summary": "Новости Бизнес СМИ AdIndex из рубрики Исследования — Куда направят бюджеты бренды в 2027 году: анализ рынка инфлюенс-маркетинга — Рекламодателям придется искать новые площадки, оценивать емкость инвентаря, которого может не хватить, и пересматривать подходы к закупке интеграций. Какие…",
+      "categories": [
+        "MediaAdvertising"
+      ],
+      "primary_category": "MediaAdvertising",
+      "topics": [
+        "Маркетинг и медиа",
+        "Исследования и прогнозы"
+      ],
+      "brands": [],
+      "score": 4.2,
+      "strategic_relevance_score": 84,
+      "why_it_matters": "Сигнал влияет на рыночный, потребительский или коммуникационный контекст и может быть полезен для стратегической работы. Есть исследовательская или прогнозная база.",
+      "market_scope": "Russia",
+      "metrics": [],
+      "image_url": "",
+      "source_quality": 4.5,
+      "content_type": "research",
+      "future_signal": false,
+      "future_horizon": [],
+      "pdf_urls": [],
+      "research_primary": false,
+      "publisher_id": "adindex.ru"
+    },
+    {
       "id": "b3e499066c100193ef",
       "title": "Bloomingdale’s and Bluemercury lead the way at Macy’s, Inc. as higher-income consumers drive sales growth",
       "url": "https://modernretail.co/operations/bloomingdales-and-bluemercury-lead-the-way-at-macys-inc-as-higher-income-consumers-drive-sales-growth",
@@ -5214,6 +5323,76 @@
       "pdf_urls": [],
       "research_primary": true,
       "publisher_id": "dsm.ru"
+    },
+    {
+      "id": "6fdc734278af5a900a",
+      "title": "Продажи безалкогольных напитков в России выросли на 18%",
+      "url": "https://adindex.ru/news/tendencies/2026/12/17/352218.phtml",
+      "source": "AdIndex — реклама и медиа",
+      "published_at": "2026-12-17T06:51:31+00:00",
+      "summary": "Новости Бизнес СМИ AdIndex из рубрики Тенденции — Продажи безалкогольных напитков в России выросли на 18% — Новости рекламы, кейсы продвижения, видеоинтервью, экспертиза, рейтинги, аналитика и тренды промо; весь деловой мир маркетинга в одном медиа.",
+      "categories": [
+        "MediaAdvertising",
+        "FMCG",
+        "TechnologyAI"
+      ],
+      "primary_category": "MediaAdvertising",
+      "topics": [
+        "Рынок и продажи",
+        "Маркетинг и медиа",
+        "Digital и технологии"
+      ],
+      "brands": [],
+      "score": 4.1,
+      "strategic_relevance_score": 82,
+      "why_it_matters": "Сигнал влияет на рыночный, потребительский или коммуникационный контекст и может быть полезен для стратегической работы.",
+      "market_scope": "Russia",
+      "metrics": [
+        {
+          "type": "Продажи",
+          "value": "18%",
+          "context": "Продажи безалкогольных напитков в России выросли на 18%. Новости Бизнес СМИ AdIndex из рубрики Тенденции — Продажи безалкогольных напитков в России выросли на 18% —"
+        }
+      ],
+      "image_url": "",
+      "source_quality": 4.5,
+      "content_type": "news",
+      "future_signal": false,
+      "future_horizon": [],
+      "pdf_urls": [],
+      "research_primary": false,
+      "publisher_id": "adindex.ru"
+    },
+    {
+      "id": "6d87770ec0359b8ba4",
+      "title": "«Дикси» и «Винлаб» поделили третье место в рейтинге программ лояльности среднего охвата, составленном INFOLine",
+      "url": "https://infoline.spb.ru/news?news=310468",
+      "source": "INFOLine",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "summary": "Эксперты INFOLine представили рейтинг программ лояльности торговых сетей FMCG-сегмента со средним уровнем регионального покрытия. Ранжирование проведено в ходе исследования, охватившего итоги января–сентября 2026 года.",
+      "categories": [
+        "Retail",
+        "FMCG"
+      ],
+      "primary_category": "Retail",
+      "topics": [
+        "Лояльность и CRM",
+        "Исследования и прогнозы"
+      ],
+      "brands": [],
+      "score": 4.1,
+      "strategic_relevance_score": 82,
+      "why_it_matters": "Сигнал влияет на рыночный, потребительский или коммуникационный контекст и может быть полезен для стратегической работы. Есть исследовательская или прогнозная база.",
+      "market_scope": "Russia",
+      "metrics": [],
+      "image_url": "",
+      "source_quality": 4.8,
+      "content_type": "research",
+      "future_signal": false,
+      "future_horizon": [],
+      "pdf_urls": [],
+      "research_primary": true,
+      "publisher_id": "infoline.spb.ru"
     },
     {
       "id": "aeb42e6e00afb5a309",
@@ -15518,6 +15697,140 @@
       "publisher_id": "akarussia.ru"
     },
     {
+      "id": "e75469484327b27f90",
+      "title": "В «Ашане» вырос спрос на безалкогольные аналоги виски, джина и рома | New Retail",
+      "url": "https://new-retail.ru/novosti/retail/v_ashane_vyros_spros_na_bezalkogolnye_analogi_viski_dzhina_i_roma",
+      "source": "New Retail — отраслевые новости",
+      "published_at": "2026-12-17T09:50:00+00:00",
+      "summary": "Спрос на безалкогольные напитки продолжает расти. В 2026 году продажи этой продукции в сети «Ашан» увеличились на 15% по сравнению с предыдущим годом.",
+      "categories": [
+        "Retail",
+        "FMCG",
+        "TechnologyAI"
+      ],
+      "primary_category": "Retail",
+      "topics": [
+        "Рынок и продажи",
+        "Потребитель",
+        "Digital и технологии"
+      ],
+      "brands": [],
+      "score": 3.7,
+      "strategic_relevance_score": 74,
+      "why_it_matters": "Сигнал влияет на рыночный, потребительский или коммуникационный контекст и может быть полезен для стратегической работы.",
+      "market_scope": "Russia",
+      "metrics": [
+        {
+          "type": "Продажи",
+          "value": "15%",
+          "context": "напитки продолжает расти. В 2026 году продажи этой продукции в сети «Ашан» увеличились на 15% по сравнению с предыдущим годом."
+        }
+      ],
+      "image_url": "",
+      "source_quality": 4.2,
+      "content_type": "news",
+      "future_signal": false,
+      "future_horizon": [],
+      "pdf_urls": [],
+      "research_primary": false,
+      "publisher_id": "new-retail.ru"
+    },
+    {
+      "id": "24078e3640b0b8c01a",
+      "title": "Почти 100 лучших работ «Проксимы» уже доступны для изучения в новой кейсотеке проекта",
+      "url": "https://adindex.ru/news/marketing/2026/12/17/352222.phtml",
+      "source": "AdIndex — реклама и медиа",
+      "published_at": "2026-12-17T09:22:17+00:00",
+      "summary": "Новости Бизнес СМИ AdIndex из рубрики Маркетинг — Почти 100 лучших работ «Проксимы» уже доступны для изучения в новой кейсотеке проекта — В архиве можно изучить стратегии, креативные решения и результаты проектов, оцененных представителями компаний-рекламодателей",
+      "categories": [
+        "MediaAdvertising"
+      ],
+      "primary_category": "MediaAdvertising",
+      "topics": [
+        "Маркетинг и медиа"
+      ],
+      "brands": [],
+      "score": 3.7,
+      "strategic_relevance_score": 74,
+      "why_it_matters": "Сигнал влияет на рыночный, потребительский или коммуникационный контекст и может быть полезен для стратегической работы.",
+      "market_scope": "Russia",
+      "metrics": [],
+      "image_url": "",
+      "source_quality": 4.5,
+      "content_type": "news",
+      "future_signal": false,
+      "future_horizon": [],
+      "pdf_urls": [],
+      "research_primary": false,
+      "publisher_id": "adindex.ru"
+    },
+    {
+      "id": "a06355eb57cd21ef5e",
+      "title": "Российская компания взыскала 8,6 млрд рублей с датской Rockwool",
+      "url": "https://adindex.ru/news/right/2026/12/17/352219.phtml",
+      "source": "AdIndex — реклама и медиа",
+      "published_at": "2026-12-17T07:31:41+00:00",
+      "summary": "Новости Бизнес СМИ AdIndex из рубрики Право — Российская компания взыскала 8,6 млрд рублей с датской Rockwool — Новости рекламы, кейсы продвижения, видеоинтервью, экспертиза, рейтинги, аналитика и тренды промо; весь деловой мир маркетинга в одном медиа.",
+      "categories": [
+        "MediaAdvertising"
+      ],
+      "primary_category": "MediaAdvertising",
+      "topics": [
+        "Маркетинг и медиа"
+      ],
+      "brands": [],
+      "score": 3.7,
+      "strategic_relevance_score": 74,
+      "why_it_matters": "Сигнал влияет на рыночный, потребительский или коммуникационный контекст и может быть полезен для стратегической работы.",
+      "market_scope": "Russia",
+      "metrics": [
+        {
+          "type": "Рыночная метрика",
+          "value": "8,6 млрд рублей",
+          "context": "Российская компания взыскала 8,6 млрд рублей с датской Rockwool. Новости Бизнес СМИ AdIndex из рубрики Право — Российская компания взыскала 8,6 млрд рубле"
+        }
+      ],
+      "image_url": "",
+      "source_quality": 4.5,
+      "content_type": "news",
+      "future_signal": false,
+      "future_horizon": [],
+      "pdf_urls": [],
+      "research_primary": false,
+      "publisher_id": "adindex.ru"
+    },
+    {
+      "id": "78d3431edfa8e5d332",
+      "title": "Google заплатит $1 млрд за сбор информации о детях при использовании ИИ",
+      "url": "https://adindex.ru/news/right/2026/12/17/352217.phtml",
+      "source": "AdIndex — реклама и медиа",
+      "published_at": "2026-12-17T06:36:09+00:00",
+      "summary": "Новости Бизнес СМИ AdIndex из рубрики Право — Google заплатит $1 млрд за сбор информации о детях при использовании ИИ — Новости рекламы, кейсы продвижения, видеоинтервью, экспертиза, рейтинги, аналитика и тренды промо; весь деловой мир маркетинга в одном медиа.",
+      "categories": [
+        "MediaAdvertising",
+        "TechnologyAI"
+      ],
+      "primary_category": "MediaAdvertising",
+      "topics": [
+        "Маркетинг и медиа",
+        "Digital и технологии"
+      ],
+      "brands": [],
+      "score": 3.7,
+      "strategic_relevance_score": 74,
+      "why_it_matters": "Сигнал влияет на рыночный, потребительский или коммуникационный контекст и может быть полезен для стратегической работы.",
+      "market_scope": "Russia",
+      "metrics": [],
+      "image_url": "",
+      "source_quality": 4.5,
+      "content_type": "news",
+      "future_signal": false,
+      "future_horizon": [],
+      "pdf_urls": [],
+      "research_primary": false,
+      "publisher_id": "adindex.ru"
+    },
+    {
       "id": "9d3298d8cdb90cbc88",
       "title": "Why Rocket created a podcast to meet the needs of consumers and LLMs",
       "url": "https://marketingdive.com/news/why-rocket-created-a-podcast-to-meet-the-needs-of-consumers-and-llms/885931",
@@ -24848,6 +25161,44 @@
       "publisher_id": "romir.ru"
     },
     {
+      "id": "3eb0467a3f83e69e4b",
+      "title": "В ноябре продажи новостроек в Москве рухнули на 65% в годовой динамике",
+      "url": "https://irn.ru/news/160951-v-noyabre-prodazhi-novostroek-v-moskve-ruhnuli-na.html",
+      "source": "ИРН",
+      "published_at": "2026-12-17T07:53:00+00:00",
+      "summary": "В ноябре 2026 года Управлением Росреестра по Москве зарегистрировано 4 769 договоров участия в долевом строительстве, в том числе 2 893 сделки с жильем и 1 876 ДДУ в отношении нежилых помещений. За...",
+      "categories": [
+        "RealEstate",
+        "TechnologyAI"
+      ],
+      "primary_category": "RealEstate",
+      "topics": [
+        "Рынок и продажи",
+        "Digital и технологии",
+        "M&A и инвестиции"
+      ],
+      "brands": [],
+      "score": 3.6,
+      "strategic_relevance_score": 72,
+      "why_it_matters": "Сигнал влияет на рыночный, потребительский или коммуникационный контекст и может быть полезен для стратегической работы.",
+      "market_scope": "Russia",
+      "metrics": [
+        {
+          "type": "Продажи",
+          "value": "65%",
+          "context": "В ноябре продажи новостроек в Москве рухнули на 65% в годовой динамике. В ноябре 2026 года Управлением Росреестра по Москве зарегистрировано 4 769 договоров учас"
+        }
+      ],
+      "image_url": "",
+      "source_quality": 4.5,
+      "content_type": "news",
+      "future_signal": false,
+      "future_horizon": [],
+      "pdf_urls": [],
+      "research_primary": false,
+      "publisher_id": "irn.ru"
+    },
+    {
       "id": "6d600202cbef37ed82",
       "title": "ICMR: оборот FMCG‑рынка в России достиг 18,161 трлн рублей | New Retail",
       "url": "https://new-retail.ru/novosti/retail/icmr_oborot_fmcg_rynka_v_rossii_dostig_18_161_trln_rubley",
@@ -29717,6 +30068,83 @@
       "pdf_urls": [],
       "research_primary": false,
       "publisher_id": "romir.ru"
+    },
+    {
+      "id": "918257240b1c4c2d80",
+      "title": "Продажи новых автомобилей в 2027 году могут снизиться на 5–7%",
+      "url": "https://kommersant.ru/doc/9186981",
+      "source": "Коммерсантъ — новости",
+      "published_at": "2026-12-17T04:07:20+00:00",
+      "summary": "Продажи новых легковых автомобилей России в 2027 году могут сократиться на 5–7%, в лучшем случае — остаться на уровне 2026 года, прогнозируют опрошенные “Ъ” дилеры и эксперты. Базовая оценка гендиректора «Автостата» Сергея Целикова на 2027 год — падение на 5% относительно результатов 2026 года.",
+      "categories": [
+        "Automotive"
+      ],
+      "primary_category": "Automotive",
+      "topics": [
+        "Рынок и продажи",
+        "Исследования и прогнозы"
+      ],
+      "brands": [],
+      "score": 3.5,
+      "strategic_relevance_score": 70,
+      "relevance_reasons": [
+        "рынок / бизнес",
+        "будущий горизонт",
+        "есть данные"
+      ],
+      "why_it_matters": "Важен для понимания продаж, цен, модельного ряда, дилерской сети и конкурентной динамики авторынка. Горизонт: 2027. Отобрано как: рынок / бизнес, будущий горизонт, есть данные.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [
+        "2027"
+      ],
+      "future_signal": true,
+      "content_type": "forecast",
+      "metrics": [
+        {
+          "type": "Продажи",
+          "value": "7%",
+          "context": "Продажи новых автомобилей в 2027 году могут снизиться на 5–7%."
+        },
+        {
+          "type": "Рыночная метрика",
+          "value": "5%",
+          "context": "Базовая оценка гендиректора «Автостата» Сергея Целикова на 2027 год — падение на 5% относительно результатов 2026 года."
+        }
+      ],
+      "source_quality": 4.6,
+      "publisher_id": "kommersant.ru"
+    },
+    {
+      "id": "0636688be42d8429af",
+      "title": "PR-специалисты стали чаще ориентироваться на лиды и конверсию",
+      "url": "https://adindex.ru/news/researches/2026/12/17/352227.phtml",
+      "source": "AdIndex — реклама и медиа",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "summary": "Новости Бизнес СМИ AdIndex из рубрики Исследования — PR-специалисты стали чаще ориентироваться на лиды и конверсию — Интерес пиарщиков к показателям отклика аудитории вырос в 4,5 раза за три года, к количеству публикаций — снизился вдвое",
+      "categories": [
+        "MediaAdvertising",
+        "TechnologyAI"
+      ],
+      "primary_category": "MediaAdvertising",
+      "topics": [
+        "Digital и технологии",
+        "Исследования и прогнозы"
+      ],
+      "brands": [],
+      "score": 3.5,
+      "strategic_relevance_score": 70,
+      "why_it_matters": "Сигнал влияет на рыночный, потребительский или коммуникационный контекст и может быть полезен для стратегической работы. Есть исследовательская или прогнозная база.",
+      "market_scope": "Russia",
+      "metrics": [],
+      "image_url": "",
+      "source_quality": 4.5,
+      "content_type": "research",
+      "future_signal": false,
+      "future_horizon": [],
+      "pdf_urls": [],
+      "research_primary": false,
+      "publisher_id": "adindex.ru"
     },
     {
       "id": "2cea75f0cef9ad1fcf",
@@ -37614,6 +38042,126 @@
       "pdf_urls": [],
       "research_primary": false,
       "publisher_id": "romir.ru"
+    },
+    {
+      "id": "c9abfb2c86425adefd",
+      "title": "VK выбрала лучшие рекламные и бизнес-проекты года",
+      "url": "https://adindex.ru/news/releases/2026/12/17/352220.phtml",
+      "source": "AdIndex — реклама и медиа",
+      "published_at": "2026-12-17T07:46:18+00:00",
+      "summary": "Новости Бизнес СМИ AdIndex из рубрики Пресс-релизы — VK выбрала лучшие рекламные и бизнес-проекты года — Награды получили 22 проекта в 13 номинациях. Среди лауреатов — Ozon fresh, Т-Банк, «Авито», Совкомбанк и другие компании, а также рекламные агентства.…",
+      "categories": [
+        "MediaAdvertising",
+        "BanksFintech"
+      ],
+      "primary_category": "MediaAdvertising",
+      "topics": [
+        "Маркетинг и медиа"
+      ],
+      "brands": [],
+      "score": 3.4,
+      "strategic_relevance_score": 68,
+      "why_it_matters": "Сигнал влияет на рыночный, потребительский или коммуникационный контекст и может быть полезен для стратегической работы.",
+      "market_scope": "Russia",
+      "metrics": [],
+      "image_url": "",
+      "source_quality": 4.5,
+      "content_type": "news",
+      "future_signal": false,
+      "future_horizon": [],
+      "pdf_urls": [],
+      "research_primary": false,
+      "publisher_id": "adindex.ru"
+    },
+    {
+      "id": "197266b4400756327b",
+      "title": "Алтайский край запретит розничную продажу вейпов с сентября 2027 года | New Retail",
+      "url": "https://new-retail.ru/novosti/retail/altayskiy_kray_zapretit_roznichnuyu_prodazhu_veypov_s_sentyabrya_2027_goda",
+      "source": "New Retail — отраслевые новости",
+      "published_at": "2026-12-17T06:30:00+00:00",
+      "summary": "Законодательное собрание Алтайского края приняло закон о запрете розничной продажи никотинсодержащей продукции и электронных систем доставки никотина.",
+      "categories": [
+        "Retail",
+        "TechnologyAI"
+      ],
+      "primary_category": "Retail",
+      "topics": [
+        "Рынок и продажи",
+        "Digital и технологии"
+      ],
+      "brands": [],
+      "score": 3.4,
+      "strategic_relevance_score": 68,
+      "why_it_matters": "Сигнал влияет на рыночный, потребительский или коммуникационный контекст и может быть полезен для стратегической работы.",
+      "market_scope": "Russia",
+      "metrics": [],
+      "image_url": "",
+      "source_quality": 4.2,
+      "content_type": "news",
+      "future_signal": false,
+      "future_horizon": [],
+      "pdf_urls": [],
+      "research_primary": false,
+      "publisher_id": "new-retail.ru"
+    },
+    {
+      "id": "77d72a7feccb49be2a",
+      "title": "Продажи готовой еды замедлили рост",
+      "url": "https://retailer.ru/prodazhi-gotovoj-edy-zamedlili-rost",
+      "source": "Retailer.ru",
+      "published_at": "2026-12-17T06:21:35+00:00",
+      "summary": "Развитие рынка ограничивают недостаток производственных мощностей, дефицит поставщиков и высокая себестоимость продукции. Сообщение Продажи готовой еды замедлили рост появились сначала на RETAILER.ru .",
+      "categories": [
+        "Retail"
+      ],
+      "primary_category": "Retail",
+      "topics": [
+        "Рынок и продажи"
+      ],
+      "brands": [],
+      "score": 3.4,
+      "strategic_relevance_score": 68,
+      "why_it_matters": "Сигнал влияет на рыночный, потребительский или коммуникационный контекст и может быть полезен для стратегической работы.",
+      "market_scope": "Russia",
+      "metrics": [],
+      "image_url": "",
+      "source_quality": 4.3,
+      "content_type": "news",
+      "future_signal": false,
+      "future_horizon": [],
+      "publisher_id": "retailer.ru"
+    },
+    {
+      "id": "7730b377d529175aba",
+      "title": "«Яндекс» добавил в «Алису AI» для бизнеса режим маркетолога",
+      "url": "https://adindex.ru/news/digital/2026/12/17/352223.phtml",
+      "source": "AdIndex — реклама и медиа",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "summary": "Новости Бизнес СМИ AdIndex из рубрики Диджитал — «Яндекс» добавил в «Алису AI» для бизнеса режим маркетолога — Нейросеть сможет анализировать спрос, создавать рекламные креативы и работать с данными профильных сервисов",
+      "categories": [
+        "MediaAdvertising",
+        "TechnologyAI"
+      ],
+      "primary_category": "MediaAdvertising",
+      "topics": [
+        "Потребитель",
+        "Маркетинг и медиа",
+        "Digital и технологии"
+      ],
+      "brands": [],
+      "score": 3.4,
+      "strategic_relevance_score": 68,
+      "why_it_matters": "Сигнал влияет на рыночный, потребительский или коммуникационный контекст и может быть полезен для стратегической работы.",
+      "market_scope": "Russia",
+      "metrics": [],
+      "image_url": "",
+      "source_quality": 4.5,
+      "content_type": "news",
+      "future_signal": false,
+      "future_horizon": [],
+      "pdf_urls": [],
+      "research_primary": false,
+      "publisher_id": "adindex.ru"
     },
     {
       "id": "214b4d410b8f732f8f",
@@ -52727,6 +53275,131 @@
       "pdf_urls": [],
       "research_primary": false,
       "publisher_id": "rbc.ru"
+    },
+    {
+      "id": "7ea5cf4dc0d6327589",
+      "title": "Число ликвидаций производителей чая и кофе выросло более чем наполовину | New Retail",
+      "url": "https://new-retail.ru/novosti/retail/chislo_likvidatsiy_proizvoditeley_chaya_i_kofe_vyroslo_bolee_chem_napolovinu",
+      "source": "New Retail — отраслевые новости",
+      "published_at": "2026-12-17T06:55:00+00:00",
+      "summary": "За январь—ноябрь 2026 года в России ликвидировали 140 компаний и индивидуальных предпринимателей, специализирующихся на производстве чая и кофе.",
+      "categories": [
+        "Retail",
+        "TechnologyAI"
+      ],
+      "primary_category": "Retail",
+      "topics": [
+        "Digital и технологии"
+      ],
+      "brands": [],
+      "score": 3.3,
+      "strategic_relevance_score": 66,
+      "why_it_matters": "Сигнал влияет на рыночный, потребительский или коммуникационный контекст и может быть полезен для стратегической работы.",
+      "market_scope": "Russia",
+      "metrics": [],
+      "image_url": "",
+      "source_quality": 4.2,
+      "content_type": "news",
+      "future_signal": false,
+      "future_horizon": [],
+      "pdf_urls": [],
+      "research_primary": false,
+      "publisher_id": "new-retail.ru"
+    },
+    {
+      "id": "26fa2edf85d6c0a6b8",
+      "title": "Snickers и Mentos выступили против запрета Индии на торговлю и рекламу у школ",
+      "url": "https://adindex.ru/news/right/2026/12/17/352216.phtml",
+      "source": "AdIndex — реклама и медиа",
+      "published_at": "2026-12-17T05:57:07+00:00",
+      "summary": "Новости Бизнес СМИ AdIndex из рубрики Право — Snickers и Mentos выступили против запрета Индии на торговлю и рекламу у школ — Новости рекламы, кейсы продвижения, видеоинтервью, экспертиза, рейтинги, аналитика и тренды промо; весь деловой мир маркетинга в одном медиа.",
+      "categories": [
+        "MediaAdvertising",
+        "TechnologyAI"
+      ],
+      "primary_category": "MediaAdvertising",
+      "topics": [
+        "Маркетинг и медиа",
+        "Digital и технологии"
+      ],
+      "brands": [],
+      "score": 3.3,
+      "strategic_relevance_score": 66,
+      "why_it_matters": "Сигнал влияет на рыночный, потребительский или коммуникационный контекст и может быть полезен для стратегической работы.",
+      "market_scope": "Russia",
+      "metrics": [],
+      "image_url": "",
+      "source_quality": 4.5,
+      "content_type": "news",
+      "future_signal": false,
+      "future_horizon": [],
+      "pdf_urls": [],
+      "research_primary": false,
+      "publisher_id": "adindex.ru"
+    },
+    {
+      "id": "dd59a0381de0aa1a01",
+      "title": "Владелец Zara и Bershka обошел по капитализации LVMH",
+      "url": "https://adindex.ru/news/tendencies/2026/12/17/352212.phtml",
+      "source": "AdIndex — реклама и медиа",
+      "published_at": "2026-12-17T05:09:50+00:00",
+      "summary": "Новости Бизнес СМИ AdIndex из рубрики Тенденции — Владелец Zara и Bershka обошел по капитализации LVMH — Новости рекламы, кейсы продвижения, видеоинтервью, экспертиза, рейтинги, аналитика и тренды промо; весь деловой мир маркетинга в одном медиа.",
+      "categories": [
+        "MediaAdvertising",
+        "TechnologyAI"
+      ],
+      "primary_category": "MediaAdvertising",
+      "topics": [
+        "Маркетинг и медиа",
+        "Digital и технологии"
+      ],
+      "brands": [],
+      "score": 3.3,
+      "strategic_relevance_score": 66,
+      "why_it_matters": "Сигнал влияет на рыночный, потребительский или коммуникационный контекст и может быть полезен для стратегической работы.",
+      "market_scope": "Russia",
+      "metrics": [],
+      "image_url": "",
+      "source_quality": 4.5,
+      "content_type": "news",
+      "future_signal": false,
+      "future_horizon": [],
+      "pdf_urls": [],
+      "research_primary": false,
+      "publisher_id": "adindex.ru"
+    },
+    {
+      "id": "ce7805ec735bdefdf2",
+      "title": "Российский рынок вендинга замедлил рост",
+      "url": "https://retailer.ru/rossijskij-rynok-vendinga-zamedlil-rost",
+      "source": "Retailer.ru",
+      "published_at": "2026-12-16T17:34:25+00:00",
+      "summary": "Количество участников российского рынка вендинга за январь — октябрь 2026 года увеличилось на 8,1%, до 19,2 тыс. Сообщение Российский рынок вендинга замедлил рост появились сначала на RETAILER.ru .",
+      "categories": [
+        "Retail"
+      ],
+      "primary_category": "Retail",
+      "topics": [
+        "Рынок и продажи"
+      ],
+      "brands": [],
+      "score": 3.3,
+      "strategic_relevance_score": 66,
+      "why_it_matters": "Сигнал влияет на рыночный, потребительский или коммуникационный контекст и может быть полезен для стратегической работы.",
+      "market_scope": "Russia",
+      "metrics": [
+        {
+          "type": "Рыночная метрика",
+          "value": "8,1%",
+          "context": "чество участников российского рынка вендинга за январь — октябрь 2026 года увеличилось на 8,1%, до 19,2 тыс. Сообщение Российский рынок вендинга замедлил рост появились сначала на RETAILER.r"
+        }
+      ],
+      "image_url": "",
+      "source_quality": 4.3,
+      "content_type": "news",
+      "future_signal": false,
+      "future_horizon": [],
+      "publisher_id": "retailer.ru"
     },
     {
       "id": "c65cad3122dfb6501b",
@@ -70151,6 +70824,54 @@
       "publisher_id": "cbr.ru"
     },
     {
+      "id": "54799f86bb6949caab",
+      "title": "Компания X5 вложит около 6 млрд рублей в закупку серверов Nvidia для развития ИИ",
+      "url": "https://retail.ru/news/kompaniya-x5-vlozhit-okolo-6-mlrd-rubley-v-zakupku-serverov-nvidia-dlya-razvitiya-17-dekabrya-2026-285736",
+      "source": "Retail.ru — новости",
+      "published_at": "2026-12-17T04:20:00+00:00",
+      "summary": "",
+      "categories": [
+        "Retail"
+      ],
+      "primary_category": "Retail",
+      "topics": [
+        "Бизнес-изменения"
+      ],
+      "brands": [
+        "X5"
+      ],
+      "score": 3.2,
+      "strategic_relevance_score": 64,
+      "relevance_reasons": [
+        "клиент",
+        "крупный игрок",
+        "есть данные"
+      ],
+      "why_it_matters": "Показывает изменение в бизнесе ритейла: формате, продажах, ценах, ассортименте или конкурентной динамике. В фокусе: X5. Отобрано как: клиент, крупный игрок, есть данные.",
+      "client_matches": {
+        "x5": {
+          "name": "X5",
+          "score": 3.4,
+          "matches": [
+            "X5"
+          ]
+        }
+      },
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [
+        {
+          "type": "Инвестиции",
+          "value": "6 млрд рублей",
+          "context": "Компания X5 вложит около 6 млрд рублей в закупку серверов Nvidia для развития ИИ."
+        }
+      ],
+      "source_quality": 4.5,
+      "publisher_id": "retail.ru"
+    },
+    {
       "id": "090e3dc4b0fdc0c871",
       "title": "МТС Ads: рекламу бьюти-продуктов лучше всего заметно на маркетплейсах и в социальных сетях",
       "url": "https://cnews.ru/news/line/2026-12-03_mts_ads_reklamu_byuti-produktov",
@@ -74406,6 +75127,151 @@
       "metrics": [],
       "source_quality": 4.5,
       "publisher_id": "rbc.ru"
+    },
+    {
+      "id": "e4f609261b67777f3e",
+      "title": "Гигантская российский торговая сеть купит почти 100 серверов Nvidia. Это одна из самых крупных ИИ-закупок года",
+      "url": "https://cnews.ru/news/top/2026-12-17_gigantskij_rossijskij_ritejler",
+      "source": "CNews — бизнес и технологии",
+      "published_at": "2026-12-17T08:10:00+00:00",
+      "summary": "X5 (управляет торговыми сетями «Пятерочка», «Перекресток» и «Чижик») планирует закупить почти 100 высокопроизводительных серверов с графическими процессорами Nvidia. Новые мощности помогут компании развивать ИИ-сервисы и автоматизировать бизнес-процессы.…",
+      "categories": [
+        "Retail"
+      ],
+      "primary_category": "Retail",
+      "topics": [
+        "Бизнес-изменения"
+      ],
+      "brands": [
+        "X5",
+        "Пятерочка",
+        "Перекресток",
+        "Чижик"
+      ],
+      "score": 2.9,
+      "strategic_relevance_score": 58,
+      "relevance_reasons": [
+        "клиент",
+        "крупный игрок",
+        "будущий горизонт"
+      ],
+      "why_it_matters": "Показывает изменение в бизнесе ритейла: формате, продажах, ценах, ассортименте или конкурентной динамике. В фокусе: X5, Пятерочка, Перекресток. Горизонт: future. Отобрано как: клиент, крупный игрок, будущий горизонт.",
+      "client_matches": {
+        "x5": {
+          "name": "X5",
+          "score": 4.2,
+          "matches": [
+            "X5",
+            "Пятерочка",
+            "Перекресток"
+          ]
+        },
+        "chizhik": {
+          "name": "Чижик",
+          "score": 3.4,
+          "matches": [
+            "Чижик"
+          ]
+        }
+      },
+      "market_scope": "Russia",
+      "future_horizon": [
+        "future"
+      ],
+      "future_signal": true,
+      "content_type": "company_plan",
+      "metrics": [],
+      "source_quality": 4.1,
+      "publisher_id": "cnews.ru"
+    },
+    {
+      "id": "ab7b0e03736cf4d69b",
+      "title": "Более 42% российских компаний планируют увеличить инвестиции до 2030 года",
+      "url": "https://sostav.ru/publication/bolee-42-rossijskikh-kompanij-planiruyut-uvelichit-investitsii-do-2030-goda-89552.html",
+      "source": "Sostav — маркетинг и бренды",
+      "published_at": "2026-12-17T05:00:00+00:00",
+      "summary": "Бизнес намерен направить средства на модернизацию производств, автоматизацию и новые технологии",
+      "categories": [
+        "TechnologyAI"
+      ],
+      "primary_category": "TechnologyAI",
+      "topics": [
+        "Digital и технологии",
+        "M&A и инвестиции"
+      ],
+      "brands": [],
+      "score": 2.9,
+      "strategic_relevance_score": 58,
+      "relevance_reasons": [
+        "инвестиции / M&A",
+        "будущий горизонт",
+        "есть данные"
+      ],
+      "why_it_matters": "Материал влияет на рыночный или конкурентный контекст. Горизонт: 2030. Отобрано как: инвестиции / M&A, будущий горизонт, есть данные.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [
+        "2030"
+      ],
+      "future_signal": true,
+      "content_type": "company_plan",
+      "metrics": [
+        {
+          "type": "Инвестиции",
+          "value": "42%",
+          "context": "Более 42% российских компаний планируют увеличить инвестиции до 2030 года."
+        }
+      ],
+      "source_quality": 4.2,
+      "publisher_id": "sostav.ru"
+    },
+    {
+      "id": "8ed9d91e5a43ade568",
+      "title": "X5 закупит серверы Nvidia для развития ИИ",
+      "url": "https://sostav.ru/publication/x5-zakupit-servery-nvidia-dlya-razvitiya-ii-89547.html",
+      "source": "Sostav — маркетинг и бренды",
+      "published_at": "2026-12-17T02:30:00+00:00",
+      "summary": "Ретейлер может потратить на оборудование от 3 млрд до 6 млрд рублей",
+      "categories": [
+        "Retail"
+      ],
+      "primary_category": "Retail",
+      "topics": [
+        "Бизнес-изменения"
+      ],
+      "brands": [
+        "X5"
+      ],
+      "score": 2.9,
+      "strategic_relevance_score": 58,
+      "relevance_reasons": [
+        "клиент",
+        "крупный игрок",
+        "есть данные"
+      ],
+      "why_it_matters": "Показывает изменение в бизнесе ритейла: формате, продажах, ценах, ассортименте или конкурентной динамике. В фокусе: X5. Отобрано как: клиент, крупный игрок, есть данные.",
+      "client_matches": {
+        "x5": {
+          "name": "X5",
+          "score": 3.4,
+          "matches": [
+            "X5"
+          ]
+        }
+      },
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [
+        {
+          "type": "Рыночная метрика",
+          "value": "6 млрд рублей",
+          "context": "Ретейлер может потратить на оборудование от 3 млрд до 6 млрд рублей"
+        }
+      ],
+      "source_quality": 4.2,
+      "publisher_id": "sostav.ru"
     },
     {
       "id": "63526bba298d9612d6",
@@ -89043,6 +89909,51 @@
       "publisher_id": "retail.ru"
     },
     {
+      "id": "2cab078a9f6c85ad83",
+      "title": "Чукотка готовит второй выпуск «народных облигаций» на 140 млн рублей",
+      "url": "https://kommersant.ru/doc/9186973",
+      "source": "Коммерсантъ — новости",
+      "published_at": "2026-12-17T03:15:17+00:00",
+      "summary": "Департамент финансов и имущественных отношений Чукотской автономии 18 декабря начнет принимать заявки на приобретение второго выпуска «народных облигаций» объемом 140 млн руб. Размещение планируется на маркетплейсе «Финуслуги» Московской биржи, сообщила пресс-служба правительства региона.",
+      "categories": [
+        "DeliveryEcom",
+        "FinanceEconomy"
+      ],
+      "primary_category": "DeliveryEcom",
+      "topics": [
+        "Бизнес-изменения"
+      ],
+      "brands": [],
+      "score": 2.4,
+      "strategic_relevance_score": 48,
+      "relevance_reasons": [
+        "будущий горизонт",
+        "есть данные"
+      ],
+      "why_it_matters": "Помогает отслеживать рынок e-commerce и доставки: модели сервиса, игроков, логистику и поведение покупателей. Горизонт: future. Отобрано как: будущий горизонт, есть данные.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [
+        "future"
+      ],
+      "future_signal": true,
+      "content_type": "company_plan",
+      "metrics": [
+        {
+          "type": "Рыночная метрика",
+          "value": "140 млн рублей",
+          "context": "Чукотка готовит второй выпуск «народных облигаций» на 140 млн рублей."
+        },
+        {
+          "type": "Рыночная метрика",
+          "value": "140 млн руб.",
+          "context": "Департамент финансов и имущественных отношений Чукотской автономии 18 декабря начнет принимать заявки на приобретение второго выпуска «народных облигаций» объемом 140 млн руб. Размещение…"
+        }
+      ],
+      "source_quality": 4.6,
+      "publisher_id": "kommersant.ru"
+    },
+    {
       "id": "8fa7241c61cd471e2c",
       "title": "«Домклик» зафискировал рост выдач ипотеки на новостройки в ноябре",
       "url": "https://realty.rbc.ru/news/6b2262316c8a98bed8864a9f",
@@ -89050,10 +89961,10 @@
       "published_at": "2026-12-16T12:10:47+00:00",
       "summary": "В ноябре объем кредитов «Сбера» на покупку первичного жилья увеличился на 1,5%, до 88 млрд руб. Выдачи на строительство частных домов сократились на 43,2%",
       "categories": [
-        "RealEstate",
-        "BanksFintech"
+        "BanksFintech",
+        "RealEstate"
       ],
-      "primary_category": "RealEstate",
+      "primary_category": "BanksFintech",
       "topics": [
         "Бизнес-изменения"
       ],
@@ -89063,7 +89974,7 @@
       "relevance_reasons": [
         "есть данные"
       ],
-      "why_it_matters": "Отражает динамику спроса, цен, ипотеки, девелопмента и коммерческой недвижимости. Отобрано как: есть данные.",
+      "why_it_matters": "Может менять банковские офферы, финтех-сервисы, клиентское поведение и коммуникационную конкуренцию. Отобрано как: есть данные.",
       "client_matches": {},
       "market_scope": "Russia",
       "future_horizon": [],
@@ -89552,39 +90463,6 @@
           "context": "Доля отказов по ипотеке в России выросла до 55% Эксклюзив."
         }
       ],
-      "source_quality": 4.5,
-      "publisher_id": "rbc.ru"
-    },
-    {
-      "id": "f3d715454ee4767002",
-      "title": "Москва стала первой среди миллионников по росту цен на вторичное жилье Эксклюзив",
-      "url": "https://realty.rbc.ru/news/6b11f1ec0888f41f0ce9824e",
-      "source": "РБК Недвижимость — рынок недвижимости",
-      "published_at": "2026-12-09T06:45:00+00:00",
-      "summary": "За месяц вторичное жилье в мегаполисах сильнее всего подорожало в Москве. Это связано с перетеканием спроса с рынка новостроек на рынок готового жилья",
-      "categories": [
-        "RealEstate"
-      ],
-      "primary_category": "RealEstate",
-      "topics": [
-        "Рынок и продажи",
-        "Потребитель",
-        "Цены и промо"
-      ],
-      "brands": [],
-      "score": 2.4,
-      "strategic_relevance_score": 48,
-      "relevance_reasons": [
-        "рынок / бизнес",
-        "потребитель"
-      ],
-      "why_it_matters": "Отражает динамику спроса, цен, ипотеки, девелопмента и коммерческой недвижимости. Отобрано как: рынок / бизнес, потребитель.",
-      "client_matches": {},
-      "market_scope": "Russia",
-      "future_horizon": [],
-      "future_signal": false,
-      "content_type": "news",
-      "metrics": [],
       "source_quality": 4.5,
       "publisher_id": "rbc.ru"
     },
@@ -94639,39 +95517,6 @@
       "metrics": [],
       "source_quality": 4.6,
       "publisher_id": "kommersant.ru"
-    },
-    {
-      "id": "f7aa648f66ba7ff6a1",
-      "title": "ГК «А101» открывает продажи в «Доме на Кавказском бульваре»",
-      "url": "https://realty.rbc.ru/news/6b1fcb9493d2251ba0a6778b",
-      "source": "РБК Недвижимость — рынок недвижимости",
-      "published_at": "2026-12-15T13:05:00+00:00",
-      "summary": "Группа компаний «А101» выводит на рынок новый проект бизнес-класса — «Дом на Кавказском бульваре» в одном из самых зеленых уголков Южного административного округа столицы",
-      "categories": [
-        "RealEstate"
-      ],
-      "primary_category": "RealEstate",
-      "topics": [
-        "Рынок и продажи"
-      ],
-      "brands": [
-        "А101"
-      ],
-      "score": 2.3,
-      "strategic_relevance_score": 46,
-      "relevance_reasons": [
-        "рынок / бизнес",
-        "крупный игрок"
-      ],
-      "why_it_matters": "Отражает динамику спроса, цен, ипотеки, девелопмента и коммерческой недвижимости. В фокусе: А101. Отобрано как: рынок / бизнес, крупный игрок.",
-      "client_matches": {},
-      "market_scope": "Russia",
-      "future_horizon": [],
-      "future_signal": false,
-      "content_type": "news",
-      "metrics": [],
-      "source_quality": 4.5,
-      "publisher_id": "rbc.ru"
     },
     {
       "id": "a12921be3fb904eff1",
@@ -103202,6 +104047,72 @@
       "publisher_id": "sostav.ru"
     },
     {
+      "id": "97232e91b6e88f72c9",
+      "title": "Изменения в налоге на прибыль организаций с 2027 года: льготная ставка для IT и повышение налога на дивиденды и личные фонды",
+      "url": "https://retail.ru/news/izmeneniya-v-naloge-na-pribyl-organizatsiy-s-2027-goda-lgotnaya-stavka-dlya-it-i-17-dekabrya-2026-285743",
+      "source": "Retail.ru — новости",
+      "published_at": "2026-12-17T09:06:00+00:00",
+      "summary": "",
+      "categories": [
+        "FinanceEconomy"
+      ],
+      "primary_category": "FinanceEconomy",
+      "topics": [
+        "Регулирование",
+        "Финрезультаты"
+      ],
+      "brands": [],
+      "score": 2.1,
+      "strategic_relevance_score": 42,
+      "relevance_reasons": [
+        "рынок / бизнес",
+        "регулирование",
+        "будущий горизонт"
+      ],
+      "why_it_matters": "Задает макроконтекст для спроса, потребительских расходов и бизнес-планирования. Горизонт: 2027. Отобрано как: рынок / бизнес, регулирование, будущий горизонт.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [
+        "2027"
+      ],
+      "future_signal": true,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.5,
+      "publisher_id": "retail.ru"
+    },
+    {
+      "id": "e0266ecd5d28e5f3ae",
+      "title": "Росстат впервые опубликовал оценки вклада в ВВП пяти секторов экономики",
+      "url": "https://kommersant.ru/doc/9186909",
+      "source": "Коммерсантъ — новости",
+      "published_at": "2026-12-16T22:34:32+00:00",
+      "summary": "Росстат впервые опубликовал оценки вклада в ВВП собирательных группировок пяти секторов экономики — агропромышленного, строительного, ЖКХ, информационно-коммуникационных технологий (ИКТ), а также «контента и СМИ». Расширение статистики ведомство объяснило запросами органов власти, бизнеса и экспертного сообщества.",
+      "categories": [
+        "BanksFintech",
+        "FinanceEconomy",
+        "TechnologyAI"
+      ],
+      "primary_category": "BanksFintech",
+      "topics": [
+        "Форматы и экспансия",
+        "Digital и технологии"
+      ],
+      "brands": [],
+      "score": 2.1,
+      "strategic_relevance_score": 42,
+      "relevance_reasons": [],
+      "why_it_matters": "Может менять банковские офферы, финтех-сервисы, клиентское поведение и коммуникационную конкуренцию.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.6,
+      "publisher_id": "kommersant.ru"
+    },
+    {
       "id": "4687f8992879eb0ef3",
       "title": "В АКОРТ поддержали маркировку товаров трансграничной интернет-торговли",
       "url": "https://rbc.ru/rbcfreenews/6afd8a6752ca4bd8a0f2fdd9",
@@ -109133,6 +110044,81 @@
       "publisher_id": "retail.ru"
     },
     {
+      "id": "ddd984a99c8f835354",
+      "title": "Товарооборот на рынке безалкогольных напитков вырос за год на 18%",
+      "url": "https://vedomosti.ru/business/news/2026/12/17/1421611-tovarooborot-viros",
+      "source": "Ведомости — новости",
+      "published_at": "2026-12-17T09:18:49+00:00",
+      "summary": "",
+      "categories": [
+        "FMCG"
+      ],
+      "primary_category": "FMCG",
+      "topics": [
+        "Рынок и продажи",
+        "Финрезультаты"
+      ],
+      "brands": [],
+      "score": 2.0,
+      "strategic_relevance_score": 40,
+      "relevance_reasons": [
+        "рынок / бизнес",
+        "есть данные"
+      ],
+      "why_it_matters": "Показывает сдвиги в спросе, портфелях брендов, ценах, дистрибуции и потребительских привычках. Отобрано как: рынок / бизнес, есть данные.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [
+        {
+          "type": "Выручка / оборот",
+          "value": "18%",
+          "context": "Товарооборот на рынке безалкогольных напитков вырос за год на 18%."
+        }
+      ],
+      "source_quality": 4.5,
+      "publisher_id": "vedomosti.ru"
+    },
+    {
+      "id": "443c06b974c364d56d",
+      "title": "Осенью покупательская активность в сегменте китайских авто с пробегом выросла на 3%",
+      "url": "https://retail.ru/news/osenyu-pokupatelskaya-aktivnost-v-segmente-kitayskikh-avto-s-probegom-vyrosla-na-17-dekabrya-2026-285742",
+      "source": "Retail.ru — новости",
+      "published_at": "2026-12-17T08:02:00+00:00",
+      "summary": "",
+      "categories": [
+        "Consumer"
+      ],
+      "primary_category": "Consumer",
+      "topics": [
+        "Потребитель"
+      ],
+      "brands": [],
+      "score": 2.0,
+      "strategic_relevance_score": 40,
+      "relevance_reasons": [
+        "потребитель",
+        "есть данные"
+      ],
+      "why_it_matters": "Материал влияет на рыночный или конкурентный контекст. Отобрано как: потребитель, есть данные.",
+      "client_matches": {},
+      "market_scope": "Global",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [
+        {
+          "type": "Спрос",
+          "value": "3%",
+          "context": "Осенью покупательская активность в сегменте китайских авто с пробегом выросла на 3%."
+        }
+      ],
+      "source_quality": 4.5,
+      "publisher_id": "retail.ru"
+    },
+    {
       "id": "45c02bc84b6573d0c9",
       "title": "В России бензин за неделю подорожал в среднем на 72 копейки",
       "url": "https://tass.ru/ekonomika/28424685",
@@ -109975,42 +110961,6 @@
       "future_signal": false,
       "content_type": "news",
       "metrics": [],
-      "source_quality": 4.5,
-      "publisher_id": "rbc.ru"
-    },
-    {
-      "id": "9bff136b3f699b7657",
-      "title": "В Москве в ноябре выросло число округов с дешевеющим жильем Эксклюзив",
-      "url": "https://realty.rbc.ru/news/6b166a1645e291515c265c55",
-      "source": "РБК Недвижимость — рынок недвижимости",
-      "published_at": "2026-12-07T09:00:17+00:00",
-      "summary": "Лидером снижения цен на вторичное жилье в Москве в ноябре стал Западный административный округ — там средняя цена квадратного метра снизилась на 1,5%",
-      "categories": [
-        "RealEstate"
-      ],
-      "primary_category": "RealEstate",
-      "topics": [
-        "Цены и промо"
-      ],
-      "brands": [],
-      "score": 2.0,
-      "strategic_relevance_score": 40,
-      "relevance_reasons": [
-        "есть данные"
-      ],
-      "why_it_matters": "Отражает динамику спроса, цен, ипотеки, девелопмента и коммерческой недвижимости. Отобрано как: есть данные.",
-      "client_matches": {},
-      "market_scope": "Russia",
-      "future_horizon": [],
-      "future_signal": false,
-      "content_type": "news",
-      "metrics": [
-        {
-          "type": "Цены",
-          "value": "1,5%",
-          "context": "Лидером снижения цен на вторичное жилье в Москве в ноябре стал Западный административный округ — там средняя цена квадратного метра снизилась на 1,5%"
-        }
-      ],
       "source_quality": 4.5,
       "publisher_id": "rbc.ru"
     },
@@ -118183,6 +119133,36 @@
       "metrics": [],
       "source_quality": 4.3,
       "publisher_id": "retail.ru"
+    },
+    {
+      "id": "3a614d99908735abe6",
+      "title": "Сенат США одобрил запрет на китайские автомобили до 2042 года",
+      "url": "https://kommersant.ru/doc/9186998",
+      "source": "Коммерсантъ — новости",
+      "published_at": "2026-12-17T04:48:42+00:00",
+      "summary": "Сенат США единогласно одобрил законопроект о запрете на ввоз и производство в стране китайских автомобилей как минимум до 2042 года. Палата представителей может проголосовать по документу уже в среду и направить его на подпись президенту Дональду Трампу, сообщает Reuters.",
+      "categories": [
+        "Automotive"
+      ],
+      "primary_category": "Automotive",
+      "topics": [
+        "Регулирование"
+      ],
+      "brands": [],
+      "score": 1.9,
+      "strategic_relevance_score": 38,
+      "relevance_reasons": [
+        "регулирование"
+      ],
+      "why_it_matters": "Важен для понимания продаж, цен, модельного ряда, дилерской сети и конкурентной динамики авторынка. Отобрано как: регулирование.",
+      "client_matches": {},
+      "market_scope": "Global",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.6,
+      "publisher_id": "kommersant.ru"
     },
     {
       "id": "883da89f2c88159342",
@@ -126385,6 +127365,96 @@
       "publisher_id": "finam.ru"
     },
     {
+      "id": "b102b2da3d204f7d11",
+      "title": "«Важно дать игроку причину остаться»: интервью с Еленой Царьковой, RuStore",
+      "url": "https://sostav.ru/publication/intervyu-s-elenoj-tsarkovoj-rustore-89535.html",
+      "source": "Sostav — маркетинг и бренды",
+      "published_at": "2026-12-17T11:00:00+00:00",
+      "summary": "Беседа с директором по маркетингу об изменении потребительских привычек геймеров и границах возможностей маркетинга",
+      "categories": [
+        "Consumer"
+      ],
+      "primary_category": "Consumer",
+      "topics": [
+        "Потребитель",
+        "Маркетинг и медиа"
+      ],
+      "brands": [],
+      "score": 1.8,
+      "strategic_relevance_score": 36,
+      "relevance_reasons": [
+        "потребитель",
+        "маркетинг"
+      ],
+      "why_it_matters": "Материал влияет на рыночный или конкурентный контекст. Отобрано как: потребитель, маркетинг.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.2,
+      "publisher_id": "sostav.ru"
+    },
+    {
+      "id": "647cd1e7673fe68a79",
+      "title": "ELMA365 расширяет возможности автоматизации бизнеса с помощью ИИ-агентов",
+      "url": "https://cnews.ru/news/line/2026-12-17_elma365_rasshiryaet_vozmozhnosti",
+      "source": "CNews — бизнес и технологии",
+      "published_at": "2026-12-17T06:57:00+00:00",
+      "summary": "Компания ELMA выпустила обновление ELMA Cortex — технологии корпоративного искусственного интеллекта, лежащей в основе...",
+      "categories": [
+        "TechnologyAI"
+      ],
+      "primary_category": "TechnologyAI",
+      "topics": [
+        "Форматы и экспансия",
+        "Digital и технологии"
+      ],
+      "brands": [],
+      "score": 1.8,
+      "strategic_relevance_score": 36,
+      "relevance_reasons": [],
+      "why_it_matters": "Материал влияет на рыночный или конкурентный контекст.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.1,
+      "publisher_id": "cnews.ru"
+    },
+    {
+      "id": "4d532433f3eb58d9f6",
+      "title": "Для предприятий радиоэлектроники готовят преференции по льготной ипотеке",
+      "url": "https://kommersant.ru/doc/9186972",
+      "source": "Коммерсантъ — новости",
+      "published_at": "2026-12-17T03:00:35+00:00",
+      "summary": "Минпромторг обсуждает условия льготной ипотеки отдельным категориям работников российских организаций, осуществляющих разработку и производство электронной компонентной базы.…",
+      "categories": [
+        "BanksFintech",
+        "RealEstate"
+      ],
+      "primary_category": "BanksFintech",
+      "topics": [
+        "Бизнес-изменения"
+      ],
+      "brands": [],
+      "score": 1.8,
+      "strategic_relevance_score": 36,
+      "relevance_reasons": [],
+      "why_it_matters": "Может менять банковские офферы, финтех-сервисы, клиентское поведение и коммуникационную конкуренцию.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.6,
+      "publisher_id": "kommersant.ru"
+    },
+    {
       "id": "e2d2af6175f5a5bd6f",
       "title": "Годовая инфляция в РФ на 14 декабря составила 7,74%",
       "url": "https://tass.ru/ekonomika/28424703",
@@ -134199,6 +135269,78 @@
       "publisher_id": "sostav.ru"
     },
     {
+      "id": "46ae6169cd732ae5ce",
+      "title": "45% компаний готовы сменить рекламное агентство в ближайшие два года",
+      "url": "https://sostav.ru/publication/45-kompanij-gotovy-smenit-reklamnoe-agentstvo-v-blizhajshie-dva-goda-89572.html",
+      "source": "Sostav — маркетинг и бренды",
+      "published_at": "2026-12-17T11:10:00+00:00",
+      "summary": "83% готовы платить больше за доказанную эффективность",
+      "categories": [
+        "MediaAdvertising"
+      ],
+      "primary_category": "MediaAdvertising",
+      "topics": [
+        "Маркетинг и медиа"
+      ],
+      "brands": [],
+      "score": 1.7,
+      "strategic_relevance_score": 34,
+      "relevance_reasons": [
+        "маркетинг",
+        "есть данные"
+      ],
+      "why_it_matters": "Помогает видеть изменения рекламного и медиарынка, бюджетов, каналов и рекламных технологий. Отобрано как: маркетинг, есть данные.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [
+        {
+          "type": "Рыночная метрика",
+          "value": "45%",
+          "context": "45% компаний готовы сменить рекламное агентство в ближайшие два года."
+        },
+        {
+          "type": "Рыночная метрика",
+          "value": "83%",
+          "context": "83% готовы платить больше за доказанную эффективность"
+        }
+      ],
+      "source_quality": 4.2,
+      "publisher_id": "sostav.ru"
+    },
+    {
+      "id": "b2628920ac56a4baa8",
+      "title": "Госдума приняла закон об ответственности за незаконные кредиты",
+      "url": "https://vedomosti.ru/politics/news/2026/12/17/1421646-gosduma-prinyala-zakon",
+      "source": "Ведомости — новости",
+      "published_at": "2026-12-17T10:53:11+00:00",
+      "summary": "",
+      "categories": [
+        "BanksFintech"
+      ],
+      "primary_category": "BanksFintech",
+      "topics": [
+        "Регулирование"
+      ],
+      "brands": [],
+      "score": 1.7,
+      "strategic_relevance_score": 34,
+      "relevance_reasons": [
+        "регулирование"
+      ],
+      "why_it_matters": "Может менять банковские офферы, финтех-сервисы, клиентское поведение и коммуникационную конкуренцию. Отобрано как: регулирование.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.5,
+      "publisher_id": "vedomosti.ru"
+    },
+    {
       "id": "dd9ed2de9565f0137e",
       "title": "Ozon и Wildberries в опасности. Продавцы десятками тысяч уходят из-за высоких налогов, комиссий и ударов по складам",
       "url": "https://cnews.ru/news/top/2026-12-16_ozon_i_wildberries_v_opasnostiprodavtsy",
@@ -138228,6 +139370,169 @@
       "content_type": "news",
       "source_quality": 4.0,
       "publisher_id": "sostav.ru"
+    },
+    {
+      "id": "a7e7a55dd610642ba3",
+      "title": "ЕС включил в 22-й пакет санкций 19 поставщиков крипто- и платежных услуг",
+      "url": "https://kommersant.ru/doc/9187427",
+      "source": "Коммерсантъ — новости",
+      "published_at": "2026-12-17T11:23:31+00:00",
+      "summary": "Евросоюз (ЕС) включил в 22-й пакет санкций против России пять кредитных учреждений и 19 поставщиков крипто- и платежных услуг. Им запрещено проводить операции с учреждениями из ЕС.",
+      "categories": [
+        "BanksFintech"
+      ],
+      "primary_category": "BanksFintech",
+      "topics": [
+        "Бизнес-изменения"
+      ],
+      "brands": [],
+      "score": 1.6,
+      "strategic_relevance_score": 32,
+      "relevance_reasons": [],
+      "why_it_matters": "Может менять банковские офферы, финтех-сервисы, клиентское поведение и коммуникационную конкуренцию.",
+      "client_matches": {},
+      "market_scope": "Global",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.6,
+      "publisher_id": "kommersant.ru"
+    },
+    {
+      "id": "476608c43442e1a735",
+      "title": "У программистов отобрали, отдадут электронщикам. Предприятия радиоэлектроники получат федеральную льготную ипотеку вместо ИТ-компаний",
+      "url": "https://cnews.ru/news/top/2026-12-17_u_programmistov_otobrali",
+      "source": "CNews — бизнес и технологии",
+      "published_at": "2026-12-17T10:44:00+00:00",
+      "summary": "Минпромторг готовит программу льготной ипотеки для предприятий радиоэлектроники. Ее условия пока на стадии проработки. Всего за сутки до этого стало известно о закрытии аналогичной федеральной программы для ИТ-специалистов, которая действовала почти пять лет. Ее отдали на откуп региональным властям.",
+      "categories": [
+        "BanksFintech",
+        "RealEstate"
+      ],
+      "primary_category": "BanksFintech",
+      "topics": [
+        "Регулирование"
+      ],
+      "brands": [],
+      "score": 1.6,
+      "strategic_relevance_score": 32,
+      "relevance_reasons": [
+        "регулирование"
+      ],
+      "why_it_matters": "Может менять банковские офферы, финтех-сервисы, клиентское поведение и коммуникационную конкуренцию. Отобрано как: регулирование.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.1,
+      "publisher_id": "cnews.ru"
+    },
+    {
+      "id": "2116b1bda5faef9ff2",
+      "title": "«Магнит» запустил сервис цифровой идентификации через Mах для студентов",
+      "url": "https://cnews.ru/news/line/2026-12-17_magnit_zapustil_servis",
+      "source": "CNews — бизнес и технологии",
+      "published_at": "2026-12-17T09:41:00+00:00",
+      "summary": "«Магнит», российский ритейлер, продолжил интеграцию программы лояльности «Магнит Плюс» с национальным мессенджером...",
+      "categories": [
+        "Retail"
+      ],
+      "primary_category": "Retail",
+      "topics": [
+        "Потребитель",
+        "Лояльность и CRM",
+        "Запуск продукта/сервиса"
+      ],
+      "brands": [
+        "Магнит"
+      ],
+      "score": 1.6,
+      "strategic_relevance_score": 32,
+      "relevance_reasons": [
+        "потребитель",
+        "крупный игрок"
+      ],
+      "why_it_matters": "Показывает изменение в бизнесе ритейла: формате, продажах, ценах, ассортименте или конкурентной динамике. В фокусе: Магнит. Отобрано как: потребитель, крупный игрок.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.1,
+      "publisher_id": "cnews.ru"
+    },
+    {
+      "id": "6950aa65106f847d22",
+      "title": "Количество выданных автокредитов в России в ноябре упало до минимума за 9 месяцев",
+      "url": "https://finam.ru/publications/item/kolichestvo-vydannykh-avtokreditov-v-rossii-v-noyabre-upalo-do-minimuma-za-9-mesyatsev-20261217-1158?news_to_finamb=new_compaigns",
+      "source": "Finam — компании и рынки",
+      "published_at": "2026-12-17T08:55:35+00:00",
+      "summary": "По сравнению с аналогичным периодом прошлого года снижение составило 9%...",
+      "categories": [
+        "BanksFintech",
+        "Automotive"
+      ],
+      "primary_category": "BanksFintech",
+      "topics": [
+        "Регулирование"
+      ],
+      "brands": [],
+      "score": 1.6,
+      "strategic_relevance_score": 32,
+      "relevance_reasons": [
+        "регулирование",
+        "есть данные"
+      ],
+      "why_it_matters": "Может менять банковские офферы, финтех-сервисы, клиентское поведение и коммуникационную конкуренцию. Отобрано как: регулирование, есть данные.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [
+        {
+          "type": "Рыночная метрика",
+          "value": "9%",
+          "context": "По сравнению с аналогичным периодом прошлого года снижение составило 9%."
+        }
+      ],
+      "source_quality": 4.0,
+      "publisher_id": "finam.ru"
+    },
+    {
+      "id": "dfe53c79bbe28ea21d",
+      "title": "Рынок в плюсе вместе с нефтью, в лидерах префы «Сургутнефтегаза» и акции «Татнефти»",
+      "url": "https://finam.ru/publications/item/rynok-v-plyuse-vmeste-s-neftyu-v-liderakh-prefy-surgutneftegaza-i-aktsii-tatnefti-20261216-1939?news_to_finamb=new_compaigns",
+      "source": "Finam — компании и рынки",
+      "published_at": "2026-12-16T16:39:12+00:00",
+      "summary": "Данные по инфляции не оказали существенного влияния на ход торгов...",
+      "categories": [
+        "FinanceEconomy"
+      ],
+      "primary_category": "FinanceEconomy",
+      "topics": [
+        "Рынок и продажи",
+        "Цены и промо"
+      ],
+      "brands": [],
+      "score": 1.6,
+      "strategic_relevance_score": 32,
+      "relevance_reasons": [
+        "рынок / бизнес"
+      ],
+      "why_it_matters": "Задает макроконтекст для спроса, потребительских расходов и бизнес-планирования. Отобрано как: рынок / бизнес.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.0,
+      "publisher_id": "finam.ru"
     },
     {
       "id": "b2d4f8ee90fa50456c",
@@ -144888,6 +146193,44 @@
       "content_type": "news",
       "source_quality": 4.0,
       "publisher_id": "retail.ru"
+    },
+    {
+      "id": "443bc1aefec257390d",
+      "title": "«Кросстех»: рынок кибербезопасности АСУ ТП достигнет 33 млрд рублей по итогам 2026 года",
+      "url": "https://cnews.ru/news/line/2026-12-17_krossteh_rynok_kiberbezopasnosti",
+      "source": "CNews — бизнес и технологии",
+      "published_at": "2026-12-17T10:33:00+00:00",
+      "summary": "Рынок информационной безопасности автоматизированных систем управления технологическими процессов (АСУ ТП)...",
+      "categories": [
+        "TechnologyAI"
+      ],
+      "primary_category": "TechnologyAI",
+      "topics": [
+        "Рынок и продажи",
+        "Digital и технологии"
+      ],
+      "brands": [],
+      "score": 1.5,
+      "strategic_relevance_score": 30,
+      "relevance_reasons": [
+        "рынок / бизнес",
+        "есть данные"
+      ],
+      "why_it_matters": "Материал влияет на рыночный или конкурентный контекст. Отобрано как: рынок / бизнес, есть данные.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [
+        {
+          "type": "Рыночная метрика",
+          "value": "33 млрд рублей",
+          "context": "«Кросстех»: рынок кибербезопасности АСУ ТП достигнет 33 млрд рублей по итогам 2026 года."
+        }
+      ],
+      "source_quality": 4.1,
+      "publisher_id": "cnews.ru"
     },
     {
       "id": "be1b3a10c5af944c65",
@@ -155735,6 +157078,135 @@
       "publisher_id": "finam.ru"
     },
     {
+      "id": "8bf1490a3a327d398b",
+      "title": "МТС ускорила мобильный интернет в шахтерских городах Кузбасса",
+      "url": "https://cnews.ru/news/line/2026-12-17_mts_uskorila_mobilnyj_internet",
+      "source": "CNews — бизнес и технологии",
+      "published_at": "2026-12-17T07:20:00+00:00",
+      "summary": "МТС сообщает о расширении покрытия LTE в Прокопьевске и Киселевске. Запуск нового оборудования позволил повысить...",
+      "categories": [
+        "Telecom"
+      ],
+      "primary_category": "Telecom",
+      "topics": [
+        "Форматы и экспансия",
+        "Запуск продукта/сервиса"
+      ],
+      "brands": [
+        "МТС"
+      ],
+      "score": 1.3,
+      "strategic_relevance_score": 26,
+      "relevance_reasons": [
+        "крупный игрок"
+      ],
+      "why_it_matters": "Материал влияет на рыночный или конкурентный контекст. В фокусе: МТС. Отобрано как: крупный игрок.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.1,
+      "publisher_id": "cnews.ru"
+    },
+    {
+      "id": "a54aaf06c230e2b21a",
+      "title": "«МегаФон» предоставит абонентам усиленную защиту от мошенников на новогодние праздники",
+      "url": "https://cnews.ru/news/line/2026-12-17_megafon_predostavit_abonentam",
+      "source": "CNews — бизнес и технологии",
+      "published_at": "2026-12-17T07:09:00+00:00",
+      "summary": "Бесплатный доступ к расширенной защите от телефонных мошенников и спама на период новогодних праздников получат...",
+      "categories": [
+        "Telecom"
+      ],
+      "primary_category": "Telecom",
+      "topics": [
+        "Форматы и экспансия"
+      ],
+      "brands": [
+        "МегаФон"
+      ],
+      "score": 1.3,
+      "strategic_relevance_score": 26,
+      "relevance_reasons": [
+        "крупный игрок"
+      ],
+      "why_it_matters": "Материал влияет на рыночный или конкурентный контекст. В фокусе: МегаФон. Отобрано как: крупный игрок.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.1,
+      "publisher_id": "cnews.ru"
+    },
+    {
+      "id": "dba4beb73f5d38c5f3",
+      "title": "В преддверии Нового года МТС улучшила связь в самом молодом городе на Ямале",
+      "url": "https://cnews.ru/news/line/2026-12-17_v_preddverii_novogo_goda",
+      "source": "CNews — бизнес и технологии",
+      "published_at": "2026-12-17T05:08:00+00:00",
+      "summary": "МТС расширила покрытие мобильной LTE-сети в городе Губкинском на Крайнем Севере. Благодаря строительству новых...",
+      "categories": [
+        "Telecom"
+      ],
+      "primary_category": "Telecom",
+      "topics": [
+        "Форматы и экспансия"
+      ],
+      "brands": [
+        "МТС"
+      ],
+      "score": 1.3,
+      "strategic_relevance_score": 26,
+      "relevance_reasons": [
+        "крупный игрок"
+      ],
+      "why_it_matters": "Материал влияет на рыночный или конкурентный контекст. В фокусе: МТС. Отобрано как: крупный игрок.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.1,
+      "publisher_id": "cnews.ru"
+    },
+    {
+      "id": "a36a6a3cd829bb3283",
+      "title": "«Ростелеком» расширил цифровую инфраструктуру Хакасии",
+      "url": "https://cnews.ru/news/line/2026-12-17_rostelekom_rasshiril_tsifrovuyu",
+      "source": "CNews — бизнес и технологии",
+      "published_at": "2026-12-17T03:59:00+00:00",
+      "summary": "В 2026 г. «Ростелеком» построил и ввел в эксплуатацию четыре современные базовые станции в отдаленных населенных...",
+      "categories": [
+        "Telecom"
+      ],
+      "primary_category": "Telecom",
+      "topics": [
+        "Форматы и экспансия"
+      ],
+      "brands": [
+        "Ростелеком"
+      ],
+      "score": 1.3,
+      "strategic_relevance_score": 26,
+      "relevance_reasons": [
+        "крупный игрок"
+      ],
+      "why_it_matters": "Материал влияет на рыночный или конкурентный контекст. В фокусе: Ростелеком. Отобрано как: крупный игрок.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.1,
+      "publisher_id": "cnews.ru"
+    },
+    {
       "id": "25ec18c32a9e9342a7",
       "title": "T-Bank Pay запустил оплату по QR-коду в Китае и еще в 7 странах",
       "url": "https://cnews.ru/news/line/2026-12-16_t-bank_pay_zapustil_oplatu_po",
@@ -161574,6 +163046,35 @@
       "future_signal": false,
       "content_type": "news",
       "source_quality": 4.0,
+      "publisher_id": "cnews.ru"
+    },
+    {
+      "id": "c9b9029d70bf8b6528",
+      "title": "MCN Telecom интегрировал «Виртуальную АТС» с CRM-системой «Мегаплан»",
+      "url": "https://cnews.ru/news/line/2026-12-17_mcn_telecom_integriroval_virtualnuyu",
+      "source": "CNews — бизнес и технологии",
+      "published_at": "2026-12-17T09:44:00+00:00",
+      "summary": "Оператор связи и разработчик программных решений MCN Telecom расширил возможности своей телеком-платформы, добавив...",
+      "categories": [
+        "Telecom"
+      ],
+      "primary_category": "Telecom",
+      "topics": [
+        "Форматы и экспансия",
+        "Лояльность и CRM"
+      ],
+      "brands": [],
+      "score": 1.2,
+      "strategic_relevance_score": 24,
+      "relevance_reasons": [],
+      "why_it_matters": "Материал влияет на рыночный или конкурентный контекст.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.1,
       "publisher_id": "cnews.ru"
     },
     {
