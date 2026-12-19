@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-18T11:28:04.251342+00:00",
+  "updated_at": "2026-12-19T10:52:14.293984+00:00",
   "source_count": 43,
-  "item_count": 4920,
+  "item_count": 4947,
   "retention_days": 365,
   "categories": [
     {
@@ -74,7 +74,7 @@
   "source_stats": [
     {
       "source": "Retail.ru — новости",
-      "added": 8
+      "added": 1
     },
     {
       "source": "Retail.ru — статьи",
@@ -86,39 +86,39 @@
     },
     {
       "source": "РБК — бизнес и экономика",
-      "added": 6
+      "added": 1
     },
     {
       "source": "Коммерсантъ — новости",
-      "added": 10
+      "added": 4
     },
     {
       "source": "Ведомости — новости",
-      "added": 2
+      "added": 0
     },
     {
       "source": "Sostav — маркетинг и бренды",
-      "added": 6
+      "added": 3
     },
     {
       "source": "CNews — бизнес и технологии",
-      "added": 10
+      "added": 2
     },
     {
       "source": "ТАСС — экономика и компании",
-      "added": 7
+      "added": 1
     },
     {
       "source": "Finam — компании и рынки",
-      "added": 7
+      "added": 9
     },
     {
       "source": "АВТОСТАТ — авторынок",
-      "added": 5
+      "added": 0
     },
     {
       "source": "РБК Недвижимость — рынок недвижимости",
-      "added": 6
+      "added": 3
     },
     {
       "source": "Банк России — новости",
@@ -137,13 +137,13 @@
     },
     {
       "source": "Retail Dive",
-      "added": 1,
-      "status": "ok"
+      "added": 0,
+      "status": "no_dated_items"
     },
     {
       "source": "TechCrunch",
-      "added": 1,
-      "status": "ok"
+      "added": 0,
+      "status": "no_dated_items"
     },
     {
       "source": "Modern Retail",
@@ -177,7 +177,7 @@
     },
     {
       "source": "New Retail — отраслевые новости",
-      "added": 6,
+      "added": 3,
       "status": "ok"
     },
     {
@@ -242,7 +242,7 @@
     },
     {
       "source": "ИРН",
-      "added": 10,
+      "added": 9,
       "status": "ok"
     },
     {
@@ -273,10 +273,14 @@
     {
       "source": "Банк России — исследования",
       "added": 0,
-      "status": "no_dated_items"
+      "status": "error"
     }
   ],
   "errors": [
+    {
+      "source": "АВТОСТАТ — авторынок",
+      "error": "HTTP Error 403: Forbidden"
+    },
     {
       "source": "Росстат — новости статистики",
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1011)>"
@@ -291,6 +295,10 @@
     },
     {
       "source": "ВЦИОМ",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Банк России — исследования",
       "error": "HTTP Error 403: Forbidden"
     }
   ],
@@ -8922,6 +8930,35 @@
       "pdf_urls": [],
       "research_primary": false,
       "publisher_id": "akarussia.ru"
+    },
+    {
+      "id": "17def38c286d2e92c4",
+      "title": "Половина участников строительного рынка рассчитывает на рост бизнеса в 2027 году, следует из опроса INFOLine",
+      "url": "https://infoline.spb.ru/news?news=310473",
+      "source": "INFOLine",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "summary": "Такие результаты показал опрос, проведенный аналитическим агентством INFOLine в декабре 2026-го.",
+      "categories": [
+        "Retail"
+      ],
+      "primary_category": "Retail",
+      "topics": [
+        "Исследования и прогнозы"
+      ],
+      "brands": [],
+      "score": 4.0,
+      "strategic_relevance_score": 80,
+      "why_it_matters": "Сигнал влияет на рыночный, потребительский или коммуникационный контекст и может быть полезен для стратегической работы. Есть исследовательская или прогнозная база.",
+      "market_scope": "Russia",
+      "metrics": [],
+      "image_url": "",
+      "source_quality": 4.8,
+      "content_type": "news",
+      "future_signal": false,
+      "future_horizon": [],
+      "pdf_urls": [],
+      "research_primary": true,
+      "publisher_id": "infoline.spb.ru"
     },
     {
       "id": "6016d91c971169dff3",
@@ -31014,6 +31051,37 @@
       "publisher_id": "romir.ru"
     },
     {
+      "id": "418e14b666e1f2605c",
+      "title": "Marketing salaries reflect AI premium: What the numbers say",
+      "url": "https://marketingdive.com/news/marketing-salaries-reflect-ai-premium-what-the-numbers-say/886288",
+      "source": "Marketing Dive",
+      "published_at": "2026-12-18T14:56:00+00:00",
+      "summary": "AI, smaller talent pools and specialized skills are making offers for marketing jobs more competitive, per research from Robert Half.",
+      "categories": [
+        "MediaAdvertising",
+        "TechnologyAI"
+      ],
+      "primary_category": "MediaAdvertising",
+      "topics": [
+        "Рынок и продажи",
+        "Маркетинг и медиа",
+        "Digital и технологии",
+        "Исследования и прогнозы"
+      ],
+      "brands": [],
+      "score": 3.5,
+      "strategic_relevance_score": 70,
+      "why_it_matters": "Международный сигнал, который может повлиять на маркетинг, потребление или бизнес-модели и быть релевантен российскому рынку. Есть исследовательская или прогнозная база.",
+      "market_scope": "Global",
+      "metrics": [],
+      "image_url": "https://imgproxy.divecdn.com/zXZSjT-qqEYVUkqwOpkgmvw9_cRK50Og9E3RKZkVbWU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTcwMTQ2NDY0X1ZFZE5lVVcuanBn.webp",
+      "source_quality": 4.5,
+      "content_type": "research",
+      "future_signal": false,
+      "future_horizon": [],
+      "publisher_id": "marketingdive.com"
+    },
+    {
       "id": "d3998cdc9227c39b6f",
       "title": "Nike finds a win in ‘Grand Theft Auto’ merch, even as it reports revenue miss",
       "url": "https://modernretail.co/operations/nike-finds-a-win-in-grand-theft-auto-merch-even-as-it-reports-revenue-miss",
@@ -39016,6 +39084,39 @@
       "publisher_id": "romir.ru"
     },
     {
+      "id": "973a4817749a896bbf",
+      "title": "СИП поддержал аннулирование одного из патентов на препарат от муковисцидоза «Трикафта»",
+      "url": "https://pharmvestnik.ru/content/news/sip-podderjal-annulirovanie-odnogo-iz-patentov-na-preparat-ot-mukoviscidoza-trikafta.html",
+      "source": "Фармацевтический вестник",
+      "published_at": "2026-12-18T12:22:41+00:00",
+      "summary": "СИП отказал Vertex в отмене решения Роспатента об аннулировании евразийского патента № 39280 на элексакафтор. Что это значит для рынка дженериков «Трикафты»?",
+      "categories": [
+        "Pharma",
+        "TechnologyAI"
+      ],
+      "primary_category": "Pharma",
+      "topics": [
+        "Digital и технологии"
+      ],
+      "brands": [],
+      "score": 3.4,
+      "strategic_relevance_score": 68,
+      "why_it_matters": "Сигнал влияет на рыночный, потребительский или коммуникационный контекст и может быть полезен для стратегической работы.",
+      "market_scope": "Russia",
+      "metrics": [],
+      "image_url": "",
+      "source_quality": 4.5,
+      "content_type": "news",
+      "future_signal": false,
+      "future_horizon": [],
+      "pdf_urls": [
+        "https://pharmvestnik.ru/apps/fv/assets/uploads/subs/redaktsionnaya_politika/rp2024new.pdf",
+        "https://pharmvestnik.ru/apps/fv/assets/uploads/mediakit/fv_mediakit_2027_gazeta.pdf"
+      ],
+      "research_primary": false,
+      "publisher_id": "pharmvestnik.ru"
+    },
+    {
       "id": "d8e226b710ae92176c",
       "title": "Выручка Nike упала на 11%",
       "url": "https://profashion.ru/business/finance/vyruchka-nike-upala-na-11",
@@ -39154,6 +39255,46 @@
       "future_signal": false,
       "future_horizon": [],
       "publisher_id": "retailer.ru"
+    },
+    {
+      "id": "2a0b83fbb2aef616bd",
+      "title": "Более половины крупнейших транспортных и логистических брендов подешевели за год",
+      "url": "https://adindex.ru/news/researches/2026/12/18/352259.phtml",
+      "source": "AdIndex — реклама и медиа",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "summary": "Новости Бизнес СМИ AdIndex из рубрики Исследования — Более половины крупнейших транспортных и логистических брендов подешевели за год — Бренды наземного пассажирского транспорта выросли в цене почти на 23%, а транспортно-логистических холдингов — снизилась на 29,5%",
+      "categories": [
+        "MediaAdvertising"
+      ],
+      "primary_category": "MediaAdvertising",
+      "topics": [
+        "Исследования и прогнозы"
+      ],
+      "brands": [],
+      "score": 3.4,
+      "strategic_relevance_score": 68,
+      "why_it_matters": "Сигнал влияет на рыночный, потребительский или коммуникационный контекст и может быть полезен для стратегической работы. Есть исследовательская или прогнозная база.",
+      "market_scope": "Russia",
+      "metrics": [
+        {
+          "type": "Рыночная метрика",
+          "value": "23%",
+          "context": "дов подешевели за год — Бренды наземного пассажирского транспорта выросли в цене почти на 23%, а транспортно-логистических холдингов — снизилась на 29,5%"
+        },
+        {
+          "type": "Рыночная метрика",
+          "value": "29,5%",
+          "context": "нспорта выросли в цене почти на 23%, а транспортно-логистических холдингов — снизилась на 29,5%"
+        }
+      ],
+      "image_url": "",
+      "source_quality": 4.5,
+      "content_type": "research",
+      "future_signal": false,
+      "future_horizon": [],
+      "pdf_urls": [],
+      "research_primary": false,
+      "publisher_id": "adindex.ru"
     },
     {
       "id": "0e1d629d5a53c45356",
@@ -72385,6 +72526,39 @@
       "publisher_id": "cbr.ru"
     },
     {
+      "id": "19756cbc1b8867683e",
+      "title": "Главное за неделю: «Вкусно — и точка» вышла за пределы РФ, Wildberries расширит присутствие в Африке, реклама в Telegram и YouTube окажется под запретом | New Retail",
+      "url": "https://new-retail.ru/novosti/retail/glavnoe_za_nedelyu_vkusno_i_tochka_vyshla_za_predely_rf_wildberries_rasshirit_prisutstvie_v_afrike_r",
+      "source": "New Retail — отраслевые новости",
+      "published_at": "2026-12-19T07:30:00+00:00",
+      "summary": "Ретроспектива минувшей недели в обзоре самых важных и интересных новостей российского рынка.",
+      "categories": [
+        "Retail",
+        "MediaAdvertising"
+      ],
+      "primary_category": "Retail",
+      "topics": [
+        "Форматы и экспансия",
+        "Маркетинг и медиа"
+      ],
+      "brands": [],
+      "score": 3.2,
+      "strategic_relevance_score": 64,
+      "why_it_matters": "Сигнал влияет на рыночный, потребительский или коммуникационный контекст и может быть полезен для стратегической работы.",
+      "market_scope": "Russia",
+      "metrics": [],
+      "image_url": "",
+      "source_quality": 4.2,
+      "content_type": "company_plan",
+      "future_signal": true,
+      "future_horizon": [
+        "future"
+      ],
+      "pdf_urls": [],
+      "research_primary": false,
+      "publisher_id": "new-retail.ru"
+    },
+    {
       "id": "54799f86bb6949caab",
       "title": "Компания X5 вложит около 6 млрд рублей в закупку серверов Nvidia для развития ИИ",
       "url": "https://retail.ru/news/kompaniya-x5-vlozhit-okolo-6-mlrd-rubley-v-zakupku-serverov-nvidia-dlya-razvitiya-17-dekabrya-2026-285736",
@@ -75238,6 +75412,41 @@
       "content_type": "research",
       "source_quality": 4.0,
       "publisher_id": "sostav.ru"
+    },
+    {
+      "id": "f394c657d541ec34c3",
+      "title": "В АИРР предложили распространить льготную ипотеку на семьи молодых ученых",
+      "url": "https://tass.ru/obschestvo/28434827",
+      "source": "ТАСС — экономика и компании",
+      "published_at": "2026-12-19T07:32:54+00:00",
+      "summary": "В долгосрочной перспективе инвестиции в такие семьи способны дать значительный эффект как для демографии, так и для технологического развития страны, считает директор Ассоциации инновационных регионов России Александр Смекалин",
+      "categories": [
+        "BanksFintech",
+        "RealEstate",
+        "TechnologyAI"
+      ],
+      "primary_category": "BanksFintech",
+      "topics": [
+        "Потребитель",
+        "Digital и технологии",
+        "M&A и инвестиции"
+      ],
+      "brands": [],
+      "score": 3.0,
+      "strategic_relevance_score": 60,
+      "relevance_reasons": [
+        "потребитель",
+        "инвестиции / M&A"
+      ],
+      "why_it_matters": "Может менять банковские офферы, финтех-сервисы, клиентское поведение и коммуникационную конкуренцию. Отобрано как: потребитель, инвестиции / M&A.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.5,
+      "publisher_id": "tass.ru"
     },
     {
       "id": "1c029f1287f7bc9f32",
@@ -81771,6 +81980,79 @@
       "publisher_id": "rbc.ru"
     },
     {
+      "id": "c64aa39f05763b5fe5",
+      "title": "Минфин утвердил новые минимальные цены на водку, коньяк и виски",
+      "url": "https://rbc.ru/sport/15/12/2026/6b210946769d38f7cd2f3ff1",
+      "source": "РБК — бизнес и экономика",
+      "published_at": "2026-12-19T09:48:16+00:00",
+      "summary": "Минимальная розничная цена 0,5 литра водки в 2027 году вырастет до 439 руб., коньяка — до 789 руб. Иной алкоголь крепче 28 градусов будет продаваться минимум за 348 руб., следует из приказа Минфина",
+      "categories": [
+        "Retail"
+      ],
+      "primary_category": "Retail",
+      "topics": [
+        "Цены и промо",
+        "Регулирование"
+      ],
+      "brands": [],
+      "score": 2.7,
+      "strategic_relevance_score": 54,
+      "relevance_reasons": [
+        "регулирование",
+        "будущий горизонт",
+        "есть данные"
+      ],
+      "why_it_matters": "Показывает изменение в бизнесе ритейла: формате, продажах, ценах, ассортименте или конкурентной динамике. Горизонт: 2027. Отобрано как: регулирование, будущий горизонт, есть данные.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [
+        "2027"
+      ],
+      "future_signal": true,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.5,
+      "publisher_id": "rbc.ru"
+    },
+    {
+      "id": "172a3c02a99dd351e0",
+      "title": "ЦБ ужесточил сигнал о своих будущих действиях",
+      "url": "https://kommersant.ru/doc/9203070",
+      "source": "Коммерсантъ — новости",
+      "published_at": "2026-12-18T17:41:46+00:00",
+      "summary": "Исход заседания совета директоров Банка России выглядит самым жестким в этом году: ключевая ставка на уровне 14% сохранена, но дан вполне определенный сигнал о возможности ее повышения. Основная причина ужесточения риторики — повышенное инфляционное давление, ставшее следствием «временного выбытия мощностей» из-за атак на инфраструктуру.",
+      "categories": [
+        "FinanceEconomy"
+      ],
+      "primary_category": "FinanceEconomy",
+      "topics": [
+        "Цены и промо",
+        "Регулирование"
+      ],
+      "brands": [],
+      "score": 2.7,
+      "strategic_relevance_score": 54,
+      "relevance_reasons": [
+        "регулирование",
+        "есть данные"
+      ],
+      "why_it_matters": "Задает макроконтекст для спроса, потребительских расходов и бизнес-планирования. Отобрано как: регулирование, есть данные.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [
+        {
+          "type": "Рыночная метрика",
+          "value": "14%",
+          "context": "Исход заседания совета директоров Банка России выглядит самым жестким в этом году: ключевая ставка на уровне 14% сохранена, но дан вполне определенный сигнал о возможности ее повышения."
+        }
+      ],
+      "source_quality": 4.6,
+      "publisher_id": "kommersant.ru"
+    },
+    {
       "id": "1b17d6a063ac35a406",
       "title": "Компания X5 увеличила объем закупки овощей, фруктов и ягод у малых хозяйств на 70%",
       "url": "https://retail.ru/news/kompaniya-x5-uvelichila-obem-zakupki-ovoshchey-fruktov-i-yagod-u-malykh-khozyays-18-dekabrya-2026-285798",
@@ -84820,10 +85102,10 @@
       "published_at": "2026-12-17T00:00:00+00:00",
       "summary": "Газпромбанк Автолизинг и агентство «АВТОСТАТ» провели совместное исследование рынка новых легковых автомобилей в России и определили его финансовую емкость...",
       "categories": [
-        "Automotive",
-        "BanksFintech"
+        "BanksFintech",
+        "Automotive"
       ],
-      "primary_category": "Automotive",
+      "primary_category": "BanksFintech",
       "topics": [
         "Исследования и прогнозы"
       ],
@@ -84836,7 +85118,7 @@
         "крупный игрок",
         "есть данные"
       ],
-      "why_it_matters": "Важен для понимания продаж, цен, модельного ряда, дилерской сети и конкурентной динамики авторынка. В фокусе: Газпромбанк. Отобрано как: крупный игрок, есть данные.",
+      "why_it_matters": "Может менять банковские офферы, финтех-сервисы, клиентское поведение и коммуникационную конкуренцию. В фокусе: Газпромбанк. Отобрано как: крупный игрок, есть данные.",
       "client_matches": {},
       "market_scope": "Russia",
       "future_horizon": [],
@@ -87494,6 +87776,41 @@
       "content_type": "news",
       "source_quality": 4.0,
       "publisher_id": "sostav.ru"
+    },
+    {
+      "id": "9f3a393bd926b7e76b",
+      "title": "Жесткость ЦБ оставила рынок без покупателей",
+      "url": "https://finam.ru/publications/item/zhestkost-tsb-ostavila-rynok-bez-pokupateley-20261218-2100?news_to_finamb=new_compaigns",
+      "source": "Finam — компании и рынки",
+      "published_at": "2026-12-18T16:53:32+00:00",
+      "summary": "Ключевым событием дня стало заседание Банка России по кредитно-денежной политике...",
+      "categories": [
+        "BanksFintech",
+        "Consumer"
+      ],
+      "primary_category": "BanksFintech",
+      "topics": [
+        "Рынок и продажи",
+        "Потребитель",
+        "Регулирование"
+      ],
+      "brands": [],
+      "score": 2.5,
+      "strategic_relevance_score": 50,
+      "relevance_reasons": [
+        "рынок / бизнес",
+        "потребитель",
+        "регулирование"
+      ],
+      "why_it_matters": "Может менять банковские офферы, финтех-сервисы, клиентское поведение и коммуникационную конкуренцию. Отобрано как: рынок / бизнес, потребитель, регулирование.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.0,
+      "publisher_id": "finam.ru"
     },
     {
       "id": "152234d4f5159dbbcb",
@@ -91976,6 +92293,112 @@
       "content_type": "news",
       "source_quality": 4.0,
       "publisher_id": "retail.ru"
+    },
+    {
+      "id": "66fc8c8ab631278aca",
+      "title": "Книжный рынок потерял 20 млн экземпляров из-за атак БПЛА на склады маркетплейсов",
+      "url": "https://retail.ru/news/knizhnyy-rynok-poteryal-20-mln-ekzemplyarov-iz-za-atak-bpla-na-sklady-marketpley-19-dekabrya-2026-285833",
+      "source": "Retail.ru — новости",
+      "published_at": "2026-12-19T07:49:08+00:00",
+      "summary": "",
+      "categories": [
+        "DeliveryEcom"
+      ],
+      "primary_category": "DeliveryEcom",
+      "topics": [
+        "Рынок и продажи"
+      ],
+      "brands": [],
+      "score": 2.4,
+      "strategic_relevance_score": 48,
+      "relevance_reasons": [
+        "рынок / бизнес",
+        "есть данные"
+      ],
+      "why_it_matters": "Помогает отслеживать рынок e-commerce и доставки: модели сервиса, игроков, логистику и поведение покупателей. Отобрано как: рынок / бизнес, есть данные.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.5,
+      "publisher_id": "retail.ru"
+    },
+    {
+      "id": "5354a2c3ba9248eab6",
+      "title": "Шереметьево и Домодедово запланировали повышение сборов с января",
+      "url": "https://kommersant.ru/doc/9203457",
+      "source": "Коммерсантъ — новости",
+      "published_at": "2026-12-19T04:39:51+00:00",
+      "summary": "Российским авиакомпаниям планируют повысить основные сборы и тарифы в Шереметьево и подконтрольном ему Домодедово на 6,3–7,8%. Речь идет о платежах, которые не регулирует государство.",
+      "categories": [
+        "BanksFintech"
+      ],
+      "primary_category": "BanksFintech",
+      "topics": [
+        "Цены и промо"
+      ],
+      "brands": [],
+      "score": 2.4,
+      "strategic_relevance_score": 48,
+      "relevance_reasons": [
+        "будущий горизонт",
+        "есть данные"
+      ],
+      "why_it_matters": "Может менять банковские офферы, финтех-сервисы, клиентское поведение и коммуникационную конкуренцию. Горизонт: future. Отобрано как: будущий горизонт, есть данные.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [
+        "future"
+      ],
+      "future_signal": true,
+      "content_type": "company_plan",
+      "metrics": [
+        {
+          "type": "Рыночная метрика",
+          "value": "7,8%",
+          "context": "Российским авиакомпаниям планируют повысить основные сборы и тарифы в Шереметьево и подконтрольном ему Домодедово на 6,3–7,8%."
+        }
+      ],
+      "source_quality": 4.6,
+      "publisher_id": "kommersant.ru"
+    },
+    {
+      "id": "0d7434e12d60cdad28",
+      "title": "Проезд по Московскому скоростному диаметру подорожает с 1 января в часы пик",
+      "url": "https://kommersant.ru/doc/9203101",
+      "source": "Коммерсантъ — новости",
+      "published_at": "2026-12-18T19:01:38+00:00",
+      "summary": "С 1 января 2027 года автомобилисты будут платить за проезд по Московскому скоростному диаметру (МСД) 35 руб. вместо 25 руб. Тариф будет действовать в будние дни с 7:00 до 11:00 и с 16:00 до 20:00.",
+      "categories": [
+        "Automotive"
+      ],
+      "primary_category": "Automotive",
+      "topics": [
+        "Цены и промо"
+      ],
+      "brands": [
+        "ПИК"
+      ],
+      "score": 2.4,
+      "strategic_relevance_score": 48,
+      "relevance_reasons": [
+        "крупный игрок",
+        "будущий горизонт",
+        "есть данные"
+      ],
+      "why_it_matters": "Важен для понимания продаж, цен, модельного ряда, дилерской сети и конкурентной динамики авторынка. В фокусе: ПИК. Горизонт: 2027. Отобрано как: крупный игрок, будущий горизонт, есть данные.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [
+        "2027"
+      ],
+      "future_signal": true,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.6,
+      "publisher_id": "kommersant.ru"
     },
     {
       "id": "8d2533a7f288b77157",
@@ -100084,6 +100507,45 @@
       "metrics": [],
       "source_quality": 4.5,
       "publisher_id": "tass.ru"
+    },
+    {
+      "id": "68337b17d7b77bd609",
+      "title": "ЦБ в третий раз подряд сохранил ключевую ставку: что ждать от ипотеки",
+      "url": "https://realty.rbc.ru/news/6b25001c3e3a1e126ddec2a2",
+      "source": "РБК Недвижимость — рынок недвижимости",
+      "published_at": "2026-12-18T12:53:23+00:00",
+      "summary": "Решение Центробанка сохранить ключевую ставку на текущем уровне не окажет серьезного влияния на ипотечные ставки. В ближайшие месяцы ставки по рыночной ипотеке будут превышать 18% годовых",
+      "categories": [
+        "RealEstate",
+        "BanksFintech",
+        "FinanceEconomy"
+      ],
+      "primary_category": "RealEstate",
+      "topics": [
+        "Регулирование"
+      ],
+      "brands": [],
+      "score": 2.2,
+      "strategic_relevance_score": 44,
+      "relevance_reasons": [
+        "регулирование",
+        "есть данные"
+      ],
+      "why_it_matters": "Отражает динамику спроса, цен, ипотеки, девелопмента и коммерческой недвижимости. Отобрано как: регулирование, есть данные.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [
+        {
+          "type": "Кредитование",
+          "value": "18%",
+          "context": "В ближайшие месяцы ставки по рыночной ипотеке будут превышать 18% годовых"
+        }
+      ],
+      "source_quality": 4.5,
+      "publisher_id": "rbc.ru"
     },
     {
       "id": "639dd59755032bd5b1",
@@ -112747,6 +113209,43 @@
       "publisher_id": "retail.ru"
     },
     {
+      "id": "d308a1108cb4f18a91",
+      "title": "Аналитики «ДОМ.РФ» ждут ограниченного эффекта для рынка новостроек от сворачивания IT-ипотеки",
+      "url": "https://finam.ru/publications/item/analitiki-domrf-zhdut-ogranichennogo-effekta-dlya-rynka-novostroek-ot-svorachivaniya-it-ipoteki-20261218-1455?news_to_finamb=new_compaigns",
+      "source": "Finam — компании и рынки",
+      "published_at": "2026-12-18T11:55:47+00:00",
+      "summary": "С января по ноябрь по IT-ипотеке банки предоставили 12,5 тысячи кредитов — около 3% от всех кредитов с господдержкой...",
+      "categories": [
+        "BanksFintech",
+        "RealEstate"
+      ],
+      "primary_category": "BanksFintech",
+      "topics": [
+        "Исследования и прогнозы"
+      ],
+      "brands": [],
+      "score": 2.0,
+      "strategic_relevance_score": 40,
+      "relevance_reasons": [
+        "есть данные"
+      ],
+      "why_it_matters": "Может менять банковские офферы, финтех-сервисы, клиентское поведение и коммуникационную конкуренцию. Отобрано как: есть данные.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [
+        {
+          "type": "Кредитование",
+          "value": "3%",
+          "context": "С января по ноябрь по IT-ипотеке банки предоставили 12,5 тысячи кредитов — около 3% от всех кредитов с господдержкой."
+        }
+      ],
+      "source_quality": 4.0,
+      "publisher_id": "finam.ru"
+    },
+    {
       "id": "9d2c760cffa4234df6",
       "title": "Programmatic для банков: два подхода к продвижению на примере «МТбанка»",
       "url": "https://sostav.ru/publication/dva-podkhoda-k-prodvizheniyu-na-primere-mtbanka-89540.html",
@@ -122068,6 +122567,75 @@
       "publisher_id": "retail.ru"
     },
     {
+      "id": "b8bb6ca685f91f4f51",
+      "title": "Электронику и гаджеты хотели бы получить в подарок на Новый год 35% россиян",
+      "url": "https://cnews.ru/news/line/2026-12-18_elektroniku_i_gadzhety_hoteli",
+      "source": "CNews — бизнес и технологии",
+      "published_at": "2026-12-18T14:45:00+00:00",
+      "summary": "Ozon провел опрос и выяснил, какие подарки россияне хотели бы получить на Новый год. Электроника, впечатления, ювелирные...",
+      "categories": [
+        "DeliveryEcom"
+      ],
+      "primary_category": "DeliveryEcom",
+      "topics": [
+        "Исследования и прогнозы"
+      ],
+      "brands": [
+        "Ozon"
+      ],
+      "score": 1.9,
+      "strategic_relevance_score": 38,
+      "relevance_reasons": [
+        "крупный игрок",
+        "есть данные"
+      ],
+      "why_it_matters": "Помогает отслеживать рынок e-commerce и доставки: модели сервиса, игроков, логистику и поведение покупателей. В фокусе: Ozon. Отобрано как: крупный игрок, есть данные.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [
+        {
+          "type": "Рыночная метрика",
+          "value": "35%",
+          "context": "Электронику и гаджеты хотели бы получить в подарок на Новый год 35% россиян."
+        }
+      ],
+      "source_quality": 4.1,
+      "publisher_id": "cnews.ru"
+    },
+    {
+      "id": "0473b12c68cf67c46e",
+      "title": "Набиуллина рассказала, когда ипотека в России станет доступной",
+      "url": "https://finam.ru/publications/item/nabiullina-rasskazala-kogda-ipoteka-v-rossii-stanet-dostupnoy-20261218-1639?news_to_finamb=new_compaigns",
+      "source": "Finam — компании и рынки",
+      "published_at": "2026-12-18T13:39:32+00:00",
+      "summary": "Нужно не только снизить инфляцию, но и убедить вкладчиков и инвесторов, что низкая инфляция – это всерьез и надолго...",
+      "categories": [
+        "BanksFintech",
+        "FinanceEconomy",
+        "RealEstate"
+      ],
+      "primary_category": "BanksFintech",
+      "topics": [
+        "Цены и промо"
+      ],
+      "brands": [],
+      "score": 1.9,
+      "strategic_relevance_score": 38,
+      "relevance_reasons": [],
+      "why_it_matters": "Может менять банковские офферы, финтех-сервисы, клиентское поведение и коммуникационную конкуренцию.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.0,
+      "publisher_id": "finam.ru"
+    },
+    {
       "id": "93efd112b88a4ca72e",
       "title": "ЦБ оценит целесообразность повышения ключевой ставки в ближайшее время",
       "url": "https://rbc.ru/rbcfreenews/6b250d92d8f010c1f4873aa4",
@@ -130459,6 +131027,67 @@
       "publisher_id": "finam.ru"
     },
     {
+      "id": "c248ec9482a47838f7",
+      "title": "Магнитогорскому «Металлургу» открыли современную академию",
+      "url": "https://kommersant.ru/doc/9203015",
+      "source": "Коммерсантъ — новости",
+      "published_at": "2026-12-18T16:36:42+00:00",
+      "summary": "Состоялось торжественное открытие Академии хоккея «Металлург» в Магнитогорске. Комплекс площадью 16,5 тыс. кв. м, в цветах местного клуба — одного из грандов КХЛ, был возведен за полтора года.",
+      "categories": [
+        "Retail"
+      ],
+      "primary_category": "Retail",
+      "topics": [
+        "Форматы и экспансия"
+      ],
+      "brands": [
+        "Магнит"
+      ],
+      "score": 1.8,
+      "strategic_relevance_score": 36,
+      "relevance_reasons": [
+        "крупный игрок"
+      ],
+      "why_it_matters": "Показывает изменение в бизнесе ритейла: формате, продажах, ценах, ассортименте или конкурентной динамике. В фокусе: Магнит. Отобрано как: крупный игрок.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.6,
+      "publisher_id": "kommersant.ru"
+    },
+    {
+      "id": "b6bf7f05f5e7c0ed2d",
+      "title": "В Узбекистане развивают голосовых ИИ-агентов: телеком-операторы усиливают автоматизацию обслуживания клиентов",
+      "url": "https://cnews.ru/news/line/2026-12-18_v_uzbekistane_razvivayut",
+      "source": "CNews — бизнес и технологии",
+      "published_at": "2026-12-18T14:51:00+00:00",
+      "summary": "В Узбекистане расширяется применение искусственного интеллекта для автоматизации клиентского обслуживания....",
+      "categories": [
+        "Telecom"
+      ],
+      "primary_category": "Telecom",
+      "topics": [
+        "Форматы и экспансия",
+        "Digital и технологии"
+      ],
+      "brands": [],
+      "score": 1.8,
+      "strategic_relevance_score": 36,
+      "relevance_reasons": [],
+      "why_it_matters": "Материал влияет на рыночный или конкурентный контекст.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.1,
+      "publisher_id": "cnews.ru"
+    },
+    {
       "id": "d99910c9baa0661819",
       "title": "«МойСклад»: как изменилось поведение селлеров Wildberries и Ozon после периода летних атак?",
       "url": "https://retail.ru/news/moysklad-kak-izmenilos-povedenie-sellerov-wildberries-i-ozon-posle-perioda-letni-18-dekabrya-2026-285801",
@@ -138525,6 +139154,43 @@
       "publisher_id": "sostav.ru"
     },
     {
+      "id": "3185f364cc5162c48f",
+      "title": "Рекламное агентство LBL сменило владельца",
+      "url": "https://sostav.ru/publication/reklamnoe-agentstvo-lbl-smenilo-vladeltsa-89617.html",
+      "source": "Sostav — маркетинг и бренды",
+      "published_at": "2026-12-18T12:12:00+00:00",
+      "summary": "Новому собственнику перешли 100% долей ООО «Рекламное агентство ЛБЛ»",
+      "categories": [
+        "MediaAdvertising"
+      ],
+      "primary_category": "MediaAdvertising",
+      "topics": [
+        "Маркетинг и медиа"
+      ],
+      "brands": [],
+      "score": 1.7,
+      "strategic_relevance_score": 34,
+      "relevance_reasons": [
+        "маркетинг",
+        "есть данные"
+      ],
+      "why_it_matters": "Помогает видеть изменения рекламного и медиарынка, бюджетов, каналов и рекламных технологий. Отобрано как: маркетинг, есть данные.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [
+        {
+          "type": "Рыночная метрика",
+          "value": "100%",
+          "context": "Новому собственнику перешли 100% долей ООО «Рекламное агентство ЛБЛ»"
+        }
+      ],
+      "source_quality": 4.2,
+      "publisher_id": "sostav.ru"
+    },
+    {
       "id": "9668d51ee0de9c4779",
       "title": "Эксперт Хусаинов предупредил о риске дефицита новостроек к 2029 году",
       "url": "https://tass.ru/nedvizhimost/28431821",
@@ -142755,6 +143421,69 @@
       "content_type": "news",
       "source_quality": 4.0,
       "publisher_id": "sostav.ru"
+    },
+    {
+      "id": "77b9322cf1f116a70f",
+      "title": "Набиуллина заявила, что потенциала для снижения ключевой ставки в феврале практически нет",
+      "url": "https://finam.ru/publications/item/nabiullina-zayavila-chto-potentsiala-dlya-snizheniya-klyuchevoy-stavki-v-fevrale-prakticheski-net-20261218-1545?news_to_finamb=new_compaigns",
+      "source": "Finam — компании и рынки",
+      "published_at": "2026-12-18T12:45:24+00:00",
+      "summary": "Для рассмотрения вопроса о снижении ставки нужны очень серьезные изменения в динамике инфляции...",
+      "categories": [
+        "FinanceEconomy"
+      ],
+      "primary_category": "FinanceEconomy",
+      "topics": [
+        "Цены и промо",
+        "Исследования и прогнозы"
+      ],
+      "brands": [],
+      "score": 1.6,
+      "strategic_relevance_score": 32,
+      "relevance_reasons": [],
+      "why_it_matters": "Задает макроконтекст для спроса, потребительских расходов и бизнес-планирования.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.0,
+      "publisher_id": "finam.ru"
+    },
+    {
+      "id": "8025ba7a1f0c701d63",
+      "title": "ЦБ заявил о рисках перехода к проинфляционному сценарию, не предполагающему снижения ставки в 2027 году",
+      "url": "https://finam.ru/publications/item/tsb-zayavil-o-riskakh-perekhoda-k-proinflyatsionnomu-stsenariyu-ne-predpolagayushchemu-snizheniya-stavki-v-2027-godu-20261218-1540?news_to_finamb=new_compaigns",
+      "source": "Finam — компании и рынки",
+      "published_at": "2026-12-18T12:40:05+00:00",
+      "summary": "Если на ближайших заседаниях ЦБ не будет признаков замедления инфляции, это будет означать переход к проинфляционному сценарию...",
+      "categories": [
+        "FinanceEconomy"
+      ],
+      "primary_category": "FinanceEconomy",
+      "topics": [
+        "Цены и промо",
+        "Регулирование"
+      ],
+      "brands": [],
+      "score": 1.6,
+      "strategic_relevance_score": 32,
+      "relevance_reasons": [
+        "регулирование",
+        "будущий горизонт"
+      ],
+      "why_it_matters": "Задает макроконтекст для спроса, потребительских расходов и бизнес-планирования. Горизонт: 2027. Отобрано как: регулирование, будущий горизонт.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [
+        "2027"
+      ],
+      "future_signal": true,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.0,
+      "publisher_id": "finam.ru"
     },
     {
       "id": "a97e15f539fb4a3249",
@@ -153589,6 +154318,65 @@
       "content_type": "news",
       "source_quality": 4.0,
       "publisher_id": "cnews.ru"
+    },
+    {
+      "id": "b250715db507701ce4",
+      "title": "Набиуллина объяснила, какой фактор важен для долгосрочной стабильности рубля",
+      "url": "https://finam.ru/publications/item/nabiullina-obyasnila-kakoy-faktor-vazhen-dlya-dolgosrochnoy-stabilnosti-rublya-20261218-1717?news_to_finamb=new_compaigns",
+      "source": "Finam — компании и рынки",
+      "published_at": "2026-12-18T14:17:29+00:00",
+      "summary": "Важна разница между инфляцией в России и странах - торговых партнерах...",
+      "categories": [
+        "FinanceEconomy"
+      ],
+      "primary_category": "FinanceEconomy",
+      "topics": [
+        "Цены и промо"
+      ],
+      "brands": [],
+      "score": 1.4,
+      "strategic_relevance_score": 28,
+      "relevance_reasons": [],
+      "why_it_matters": "Задает макроконтекст для спроса, потребительских расходов и бизнес-планирования.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.0,
+      "publisher_id": "finam.ru"
+    },
+    {
+      "id": "5cd51a133f5a7f8a7e",
+      "title": "Не призами едиными: что привлекает покупателей в промоакциях в 2026 году",
+      "url": "https://sostav.ru/publication/chto-privlekaet-pokupatelej-v-promoaktsiyakh-v-2026-godu-89606.html",
+      "source": "Sostav — маркетинг и бренды",
+      "published_at": "2026-12-18T12:25:00+00:00",
+      "summary": "Простые условия, понятная выгода и креатив — в Progression Group рассказали, что стоит учитывать при разработке промоакций",
+      "categories": [
+        "Consumer"
+      ],
+      "primary_category": "Consumer",
+      "topics": [
+        "Потребитель",
+        "Цены и промо"
+      ],
+      "brands": [],
+      "score": 1.4,
+      "strategic_relevance_score": 28,
+      "relevance_reasons": [
+        "потребитель"
+      ],
+      "why_it_matters": "Материал влияет на рыночный или конкурентный контекст. Отобрано как: потребитель.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.2,
+      "publisher_id": "sostav.ru"
     },
     {
       "id": "560a0ff121beec0144",
@@ -167894,6 +168682,136 @@
       "metrics": [],
       "source_quality": 4.0,
       "publisher_id": "finam.ru"
+    },
+    {
+      "id": "7fd91efcc5d8813589",
+      "title": "Набиуллина рассказала, какой подарок хотела бы на Новый год",
+      "url": "https://finam.ru/publications/item/nabiullina-rasskazala-kakoy-podarok-khotela-by-na-novyy-god-20261218-1751?news_to_finamb=new_compaigns",
+      "source": "Finam — компании и рынки",
+      "published_at": "2026-12-18T14:51:10+00:00",
+      "summary": "В ЦБ хотят, чтобы люди и бизнес почувствовали преимущества низкой инфляции...",
+      "categories": [
+        "FinanceEconomy"
+      ],
+      "primary_category": "FinanceEconomy",
+      "topics": [
+        "Цены и промо",
+        "Регулирование"
+      ],
+      "brands": [],
+      "score": 1.1,
+      "strategic_relevance_score": 22,
+      "relevance_reasons": [
+        "регулирование"
+      ],
+      "why_it_matters": "Задает макроконтекст для спроса, потребительских расходов и бизнес-планирования. Отобрано как: регулирование.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.0,
+      "publisher_id": "finam.ru"
+    },
+    {
+      "id": "615b4cb78d632da666",
+      "title": "ЦБ считает важным учесть интересы владельцев облигаций при добанкротной санации «Самолета»",
+      "url": "https://finam.ru/publications/item/tsb-schitaet-vazhnym-uchest-interesy-vladeltsev-obligatsiy-pri-dobankrotnoy-sanatsii-samoleta-20261218-1734?news_to_finamb=new_compaigns",
+      "source": "Finam — компании и рынки",
+      "published_at": "2026-12-18T14:34:43+00:00",
+      "summary": "На рынке есть опасения, что интересы банков будут максимально защищены, а интересы владельцев облигаций - нет...",
+      "categories": [
+        "BanksFintech",
+        "FinanceEconomy"
+      ],
+      "primary_category": "BanksFintech",
+      "topics": [
+        "Регулирование"
+      ],
+      "brands": [
+        "Самолет"
+      ],
+      "score": 1.1,
+      "strategic_relevance_score": 22,
+      "relevance_reasons": [
+        "регулирование",
+        "крупный игрок"
+      ],
+      "why_it_matters": "Может менять банковские офферы, финтех-сервисы, клиентское поведение и коммуникационную конкуренцию. В фокусе: Самолет. Отобрано как: регулирование, крупный игрок.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.0,
+      "publisher_id": "finam.ru"
+    },
+    {
+      "id": "0b6e7bf6ba6bbc6eb1",
+      "title": "ЦБ на заседании предметно рассматривал сохранение и повышение ставки",
+      "url": "https://finam.ru/publications/item/tsb-na-zasedanii-predmetno-rassmatrival-sokhranenie-i-povyshenie-stavki-20261218-1550?news_to_finamb=new_compaigns",
+      "source": "Finam — компании и рынки",
+      "published_at": "2026-12-18T12:50:12+00:00",
+      "summary": "Дискуссия складывалась вокруг того, в каком сценарии находится нынешняя ситуация, - ближе к базовому сценарию или к проинфляционному...",
+      "categories": [
+        "FinanceEconomy"
+      ],
+      "primary_category": "FinanceEconomy",
+      "topics": [
+        "Цены и промо",
+        "Регулирование"
+      ],
+      "brands": [],
+      "score": 1.1,
+      "strategic_relevance_score": 22,
+      "relevance_reasons": [
+        "регулирование"
+      ],
+      "why_it_matters": "Задает макроконтекст для спроса, потребительских расходов и бизнес-планирования. Отобрано как: регулирование.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.0,
+      "publisher_id": "finam.ru"
+    },
+    {
+      "id": "a8ed3e4f122073fd83",
+      "title": "«Самокат» представил спектакль о курьерах",
+      "url": "https://sostav.ru/publication/samokat-predstavil-spektakl-o-kurerakh-partnerakh-89616.html",
+      "source": "Sostav — маркетинг и бренды",
+      "published_at": "2026-12-18T12:40:00+00:00",
+      "summary": "Постановка основана на реальных событиях",
+      "categories": [
+        "DeliveryEcom"
+      ],
+      "primary_category": "DeliveryEcom",
+      "topics": [
+        "Доставка",
+        "Запуск продукта/сервиса"
+      ],
+      "brands": [
+        "Самокат"
+      ],
+      "score": 1.1,
+      "strategic_relevance_score": 22,
+      "relevance_reasons": [
+        "доставка",
+        "крупный игрок"
+      ],
+      "why_it_matters": "Помогает отслеживать рынок e-commerce и доставки: модели сервиса, игроков, логистику и поведение покупателей. В фокусе: Самокат. Отобрано как: доставка, крупный игрок.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.2,
+      "publisher_id": "sostav.ru"
     },
     {
       "id": "8ef00a721f7e035395",
