@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T12:25:49.359209+00:00",
+  "updated_at": "2026-12-23T13:06:46.481685+00:00",
   "source_count": 43,
   "item_count": 5000,
   "retention_days": 365,
@@ -74,11 +74,11 @@
   "source_stats": [
     {
       "source": "Retail.ru — новости",
-      "added": 5
+      "added": 1
     },
     {
       "source": "Retail.ru — статьи",
-      "added": 1
+      "added": 0
     },
     {
       "source": "Банки.ру — новости",
@@ -90,35 +90,35 @@
     },
     {
       "source": "Коммерсантъ — новости",
-      "added": 4
+      "added": 3
     },
     {
       "source": "Ведомости — новости",
-      "added": 2
-    },
-    {
-      "source": "Sostav — маркетинг и бренды",
-      "added": 6
-    },
-    {
-      "source": "CNews — бизнес и технологии",
-      "added": 18
-    },
-    {
-      "source": "ТАСС — экономика и компании",
-      "added": 4
-    },
-    {
-      "source": "Finam — компании и рынки",
-      "added": 1
-    },
-    {
-      "source": "АВТОСТАТ — авторынок",
       "added": 0
     },
     {
+      "source": "Sostav — маркетинг и бренды",
+      "added": 0
+    },
+    {
+      "source": "CNews — бизнес и технологии",
+      "added": 2
+    },
+    {
+      "source": "ТАСС — экономика и компании",
+      "added": 1
+    },
+    {
+      "source": "Finam — компании и рынки",
+      "added": 0
+    },
+    {
+      "source": "АВТОСТАТ — авторынок",
+      "added": 3
+    },
+    {
       "source": "РБК Недвижимость — рынок недвижимости",
-      "added": 5
+      "added": 3
     },
     {
       "source": "Банк России — новости",
@@ -132,7 +132,7 @@
     },
     {
       "source": "Marketing Dive",
-      "added": 6,
+      "added": 5,
       "status": "ok"
     },
     {
@@ -207,7 +207,7 @@
     },
     {
       "source": "Фармацевтический вестник",
-      "added": 3,
+      "added": 2,
       "status": "ok"
     },
     {
@@ -242,7 +242,7 @@
     },
     {
       "source": "ИРН",
-      "added": 6,
+      "added": 5,
       "status": "ok"
     },
     {
@@ -277,10 +277,6 @@
     }
   ],
   "errors": [
-    {
-      "source": "АВТОСТАТ — авторынок",
-      "error": "HTTP Error 403: Forbidden"
-    },
     {
       "source": "Росстат — новости статистики",
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1011)>"
@@ -40787,6 +40783,44 @@
       "publisher_id": "profashion.ru"
     },
     {
+      "id": "0eeb4e0cbb40c4c399",
+      "title": "На российский рынок выйдет премиум-модель бренда Jetour – внедорожник G700",
+      "url": "https://autostat.ru/news/63729",
+      "source": "АВТОСТАТ — авторынок",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "summary": "Бренд Jetour анонсировал первую премиальную модель на российском рынке – внедорожник G700. Начало продаж новинки запланировано на первый квартал 2027 года, сообщ...",
+      "categories": [
+        "Automotive"
+      ],
+      "primary_category": "Automotive",
+      "topics": [
+        "Рынок и продажи",
+        "Маркетинг и медиа"
+      ],
+      "brands": [
+        "Jetour"
+      ],
+      "score": 3.4,
+      "strategic_relevance_score": 68,
+      "relevance_reasons": [
+        "рынок / бизнес",
+        "маркетинг",
+        "крупный игрок",
+        "будущий горизонт"
+      ],
+      "why_it_matters": "Важен для понимания продаж, цен, модельного ряда, дилерской сети и конкурентной динамики авторынка. В фокусе: Jetour. Горизонт: 2027. Отобрано как: рынок / бизнес, маркетинг, крупный игрок.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [
+        "2027"
+      ],
+      "future_signal": true,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.8,
+      "publisher_id": "autostat.ru"
+    },
+    {
       "id": "051e74abc516c5b268",
       "title": "FDA проведет крупнейшую реформу правил проведения испытаний на людях за последние 40 лет",
       "url": "https://pharmvestnik.ru/content/news/fda-provedet-krupneishuu-reformu-pravil-provedeniya-ispytanii-na-ludyah-za-poslednie-40-let.html",
@@ -76252,6 +76286,41 @@
       "publisher_id": "retail.ru"
     },
     {
+      "id": "070dc294a2785f8070",
+      "title": "ЦБ ожидает постепенного восстановления производственных мощностей в 2027 году",
+      "url": "https://kommersant.ru/doc/9207172",
+      "source": "Коммерсантъ — новости",
+      "published_at": "2026-12-23T12:58:04+00:00",
+      "summary": "Банк России (ЦБ) по-прежнему сохраняет базовый прогноз о постепенном восстановлении производственных мощностей и возвращении к прежним параметрам в 2027 году. Об этом сообщил «Интерфаксу» директор департамента денежно-кредитной политики регулятора Андрей Ганган.",
+      "categories": [
+        "BanksFintech",
+        "FinanceEconomy"
+      ],
+      "primary_category": "BanksFintech",
+      "topics": [
+        "Регулирование",
+        "Исследования и прогнозы"
+      ],
+      "brands": [],
+      "score": 3.1,
+      "strategic_relevance_score": 62,
+      "relevance_reasons": [
+        "регулирование",
+        "будущий горизонт"
+      ],
+      "why_it_matters": "Может менять банковские офферы, финтех-сервисы, клиентское поведение и коммуникационную конкуренцию. Горизонт: 2027. Отобрано как: регулирование, будущий горизонт.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [
+        "2027"
+      ],
+      "future_signal": true,
+      "content_type": "forecast",
+      "metrics": [],
+      "source_quality": 4.6,
+      "publisher_id": "kommersant.ru"
+    },
+    {
       "id": "37870442a3c53ee5b6",
       "title": "ФАС нашла нарушение в рекламе вклада «Сбербанка» в метро Москвы",
       "url": "https://kommersant.ru/doc/9206750",
@@ -90740,6 +90809,43 @@
       "publisher_id": "sostav.ru"
     },
     {
+      "id": "ecb1c397ebad4240fa",
+      "title": "Мировой авторынок в ноябре сократился на 8,5%",
+      "url": "https://autostat.ru/news/63730",
+      "source": "АВТОСТАТ — авторынок",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "summary": "Продажи легковых и легких коммерческих машин во всем мире по итогам ноября 2026 года составили 7 501 896 единиц, что на 8,5% меньше, чем в том же месяце прошлого года....",
+      "categories": [
+        "Automotive"
+      ],
+      "primary_category": "Automotive",
+      "topics": [
+        "Рынок и продажи"
+      ],
+      "brands": [],
+      "score": 2.5,
+      "strategic_relevance_score": 50,
+      "relevance_reasons": [
+        "рынок / бизнес",
+        "есть данные"
+      ],
+      "why_it_matters": "Важен для понимания продаж, цен, модельного ряда, дилерской сети и конкурентной динамики авторынка. Отобрано как: рынок / бизнес, есть данные.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [
+        {
+          "type": "Продажи",
+          "value": "8,5%",
+          "context": "Мировой авторынок в ноябре сократился на 8,5%."
+        }
+      ],
+      "source_quality": 4.8,
+      "publisher_id": "autostat.ru"
+    },
+    {
       "id": "36e195d6a2fa7f5028",
       "title": "«Сбер» ожидает, что объем строящегося многоквартирного жилья в России в 2027 году снизится на 5,3%",
       "url": "https://finam.ru/publications/item/sber-ozhidaet-chto-obem-stroyashchegosya-mnogokvartirnogo-zhilya-v-rossii-v-2027-godu-snizitsya-na-53-20261222-1540?news_to_finamb=new_compaigns",
@@ -101488,6 +101594,37 @@
       "publisher_id": "sostav.ru"
     },
     {
+      "id": "6d38b4234e87ef0511",
+      "title": "Матвиенко призвала регулировать ИИ «не с топором, а со скальпелем»",
+      "url": "https://rbc.ru/politics/08/07/2026/6a4e41119a79470a08b83951",
+      "source": "РБК — бизнес и экономика",
+      "published_at": "2026-12-23T12:48:27+00:00",
+      "summary": "К регулированию искусственного интеллекта нужно подходить «не с топором, а со скальпелем», чтобы не тормозить развитие технологий и не допустить отъезда российских разработчиков.",
+      "categories": [
+        "TechnologyAI"
+      ],
+      "primary_category": "TechnologyAI",
+      "topics": [
+        "Digital и технологии",
+        "Регулирование"
+      ],
+      "brands": [],
+      "score": 2.3,
+      "strategic_relevance_score": 46,
+      "relevance_reasons": [
+        "регулирование"
+      ],
+      "why_it_matters": "Материал влияет на рыночный или конкурентный контекст. Отобрано как: регулирование.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.5,
+      "publisher_id": "rbc.ru"
+    },
+    {
       "id": "92f23e4c19dac4a348",
       "title": "Михаил Бурмистров, «Infoline-Аналитика»: «Повышение плотности продаж становится для ритейла единственным инструментом выживания»",
       "url": "https://retail.ru/articles/mikhail-burmistrov-infoline-analitika-povyshenie-plotnosti-prodazh-stanovitsya-edinstvennym-instrume",
@@ -103933,6 +104070,47 @@
       "publisher_id": "tass.ru"
     },
     {
+      "id": "03a92ca2f6c76fc894",
+      "title": "X5 выяснила, как россияне балуют себя и на чем не готовы экономить",
+      "url": "https://retail.ru/news/x5-vyyasnila-kak-rossiyane-baluyut-sebya-i-na-chem-ne-gotovy-ekonomit-23-dekabrya-2026-286084",
+      "source": "Retail.ru — новости",
+      "published_at": "2026-12-23T12:55:03+00:00",
+      "summary": "",
+      "categories": [
+        "Retail"
+      ],
+      "primary_category": "Retail",
+      "topics": [
+        "Бизнес-изменения"
+      ],
+      "brands": [
+        "X5"
+      ],
+      "score": 2.2,
+      "strategic_relevance_score": 44,
+      "relevance_reasons": [
+        "клиент",
+        "крупный игрок"
+      ],
+      "why_it_matters": "Показывает изменение в бизнесе ритейла: формате, продажах, ценах, ассортименте или конкурентной динамике. В фокусе: X5. Отобрано как: клиент, крупный игрок.",
+      "client_matches": {
+        "x5": {
+          "name": "X5",
+          "score": 3.4,
+          "matches": [
+            "X5"
+          ]
+        }
+      },
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.5,
+      "publisher_id": "retail.ru"
+    },
+    {
       "id": "580bea0b911f1a58d8",
       "title": "Toyota нарастит производство автомобилей до 10 млн в год",
       "url": "https://kommersant.ru/doc/9206992",
@@ -104027,6 +104205,49 @@
       "metrics": [],
       "source_quality": 4.2,
       "publisher_id": "sostav.ru"
+    },
+    {
+      "id": "05db105940e72baa4e",
+      "title": "Вторичный рынок LCV в ноябре упал на 20%",
+      "url": "https://autostat.ru/news/63731",
+      "source": "АВТОСТАТ — авторынок",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "summary": "По данным агентства «АВТОСТАТ», за ноябрь 2026 года в нашей стране было куплено 28,1 тыс. легких коммерческих автомобилей (LCV) с пробегом. Это на 20,1% ме...",
+      "categories": [
+        "Automotive"
+      ],
+      "primary_category": "Automotive",
+      "topics": [
+        "Рынок и продажи",
+        "Исследования и прогнозы"
+      ],
+      "brands": [],
+      "score": 2.2,
+      "strategic_relevance_score": 44,
+      "relevance_reasons": [
+        "рынок / бизнес",
+        "есть данные"
+      ],
+      "why_it_matters": "Важен для понимания продаж, цен, модельного ряда, дилерской сети и конкурентной динамики авторынка. Отобрано как: рынок / бизнес, есть данные.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [
+        {
+          "type": "Рыночная метрика",
+          "value": "20%",
+          "context": "Вторичный рынок LCV в ноябре упал на 20%."
+        },
+        {
+          "type": "Рыночная метрика",
+          "value": "20,1%",
+          "context": "Это на 20,1% ме."
+        }
+      ],
+      "source_quality": 4.8,
+      "publisher_id": "autostat.ru"
     },
     {
       "id": "9d7baebd6051e8bb52",
@@ -117317,6 +117538,42 @@
       "content_type": "news",
       "source_quality": 4.0,
       "publisher_id": "retail.ru"
+    },
+    {
+      "id": "90649d3661ee6643d3",
+      "title": "Инвестклимат Калужской области отметили высшей наградой НААИР",
+      "url": "https://tass.ru/ekonomika/28447279",
+      "source": "ТАСС — экономика и компании",
+      "published_at": "2026-12-23T12:39:59+00:00",
+      "summary": "За время работы с различными инвесторами в экономику региона привлечено более 2 трлн рублей, открыто около 200 производств и образованы высокотехнологичные кластеры",
+      "categories": [
+        "TechnologyAI"
+      ],
+      "primary_category": "TechnologyAI",
+      "topics": [
+        "Digital и технологии"
+      ],
+      "brands": [],
+      "score": 2.0,
+      "strategic_relevance_score": 40,
+      "relevance_reasons": [
+        "есть данные"
+      ],
+      "why_it_matters": "Материал влияет на рыночный или конкурентный контекст. Отобрано как: есть данные.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [
+        {
+          "type": "Рыночная метрика",
+          "value": "2 трлн рублей",
+          "context": "За время работы с различными инвесторами в экономику региона привлечено более 2 трлн рублей, открыто около 200 производств и образованы высокотехнологичные кластеры"
+        }
+      ],
+      "source_quality": 4.5,
+      "publisher_id": "tass.ru"
     },
     {
       "id": "db2651f4cf191e55e6",
@@ -144437,6 +144694,40 @@
       "publisher_id": "sostav.ru"
     },
     {
+      "id": "2314f4bf67e0adbdfa",
+      "title": "ФАС потребовала от «Билайна» объяснить рост тарифов",
+      "url": "https://kommersant.ru/doc/9207153",
+      "source": "Коммерсантъ — новости",
+      "published_at": "2026-12-23T12:48:24+00:00",
+      "summary": "Федеральная антимонопольная служба (ФАС) направила оператору связи «Билайн» запрос о причинах повышения тарифов. Об этом сообщили ТАСС в пресс-службе ведомства.",
+      "categories": [
+        "Telecom"
+      ],
+      "primary_category": "Telecom",
+      "topics": [
+        "Цены и промо",
+        "Регулирование"
+      ],
+      "brands": [
+        "Билайн"
+      ],
+      "score": 1.7,
+      "strategic_relevance_score": 34,
+      "relevance_reasons": [
+        "регулирование",
+        "крупный игрок"
+      ],
+      "why_it_matters": "Материал влияет на рыночный или конкурентный контекст. В фокусе: Билайн. Отобрано как: регулирование, крупный игрок.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.6,
+      "publisher_id": "kommersant.ru"
+    },
+    {
       "id": "ab83a9e6f49c4d5739",
       "title": "От нейросетей до столярного дела: куда хотят уйти из офиса россияне",
       "url": "https://cnews.ru/news/line/2026-12-23_ot_nejrosetej_do_stolyarnogo",
@@ -149007,6 +149298,34 @@
       "content_type": "news",
       "source_quality": 4.0,
       "publisher_id": "sostav.ru"
+    },
+    {
+      "id": "3dabc03a9d2a2dc7f9",
+      "title": "METR: системы Anthropic не выявляют всех вышедших из-под контроля ИИ-агентов",
+      "url": "https://kommersant.ru/doc/9207104",
+      "source": "Коммерсантъ — новости",
+      "published_at": "2026-12-23T12:25:12+00:00",
+      "summary": "METR — некоммерческая организация, оценивающая риски искусственного интеллекта (ИИ) — опубликовала отчет, посвященный системам безопасности разработчика нейросетей Anthropic. Из него следует, что внутренние системы контроля этой компании не в состоянии выявить всех ИИ-агентов, вышедших из-под контроля и совершающих не предусмотренные людьми действия.",
+      "categories": [
+        "TechnologyAI"
+      ],
+      "primary_category": "TechnologyAI",
+      "topics": [
+        "Digital и технологии"
+      ],
+      "brands": [],
+      "score": 1.6,
+      "strategic_relevance_score": 32,
+      "relevance_reasons": [],
+      "why_it_matters": "Материал влияет на рыночный или конкурентный контекст.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "research",
+      "metrics": [],
+      "source_quality": 4.6,
+      "publisher_id": "kommersant.ru"
     },
     {
       "id": "f46681a8a25e2b4713",
@@ -160294,6 +160613,38 @@
       "content_type": "news",
       "source_quality": 4.0,
       "publisher_id": "cnews.ru"
+    },
+    {
+      "id": "8208979ffb723aa3e3",
+      "title": "Программы поддержки малого бизнеса в Москве",
+      "url": "https://rbc.ru/tv/23/12/2026/6b2baa410abc901bcb4a30c6",
+      "source": "РБК — бизнес и экономика",
+      "published_at": "2026-12-23T12:40:00+00:00",
+      "summary": "Акцию, скидку, мастер-класс и другие бесплатные мероприятия для москвичей предлагают предприятия малого бизнеса",
+      "categories": [
+        "Automotive"
+      ],
+      "primary_category": "Automotive",
+      "topics": [
+        "Цены и промо"
+      ],
+      "brands": [
+        "Москвич"
+      ],
+      "score": 1.4,
+      "strategic_relevance_score": 28,
+      "relevance_reasons": [
+        "крупный игрок"
+      ],
+      "why_it_matters": "Важен для понимания продаж, цен, модельного ряда, дилерской сети и конкурентной динамики авторынка. В фокусе: Москвич. Отобрано как: крупный игрок.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.5,
+      "publisher_id": "rbc.ru"
     },
     {
       "id": "565f0bd73d42bd7306",
@@ -175020,329 +175371,6 @@
         "крупный игрок"
       ],
       "why_it_matters": "Может менять банковские офферы, финтех-сервисы, клиентское поведение и коммуникационную конкуренцию. В фокусе: МКБ. Отобрано как: инвестиции / M&A, крупный игрок.",
-      "client_matches": {},
-      "market_scope": "Russia",
-      "future_horizon": [],
-      "future_signal": false,
-      "content_type": "news",
-      "metrics": [],
-      "source_quality": 4.0,
-      "publisher_id": "finam.ru"
-    },
-    {
-      "id": "f57b27fe35c0d2758f",
-      "title": "На воскресных торгах рынок умеренно подрастает",
-      "url": "https://finam.ru/publications/item/na-voskresnykh-torgakh-rynok-umerenno-podrastaet-20260927-1130?news_to_finamb=new_compaigns",
-      "source": "Finam — компании и рынки",
-      "published_at": "2026-09-27T08:30:28+00:00",
-      "summary": "В топе лидеров роста держатся акции БСП, «Магнита», ДВМП, «Газпром нефти»...",
-      "categories": [
-        "Retail"
-      ],
-      "primary_category": "Retail",
-      "topics": [
-        "Рынок и продажи"
-      ],
-      "brands": [
-        "Магнит"
-      ],
-      "score": 1.2,
-      "strategic_relevance_score": 24,
-      "relevance_reasons": [
-        "рынок / бизнес",
-        "крупный игрок"
-      ],
-      "why_it_matters": "Показывает изменение в бизнесе ритейла: формате, продажах, ценах, ассортименте или конкурентной динамике. В фокусе: Магнит. Отобрано как: рынок / бизнес, крупный игрок.",
-      "client_matches": {},
-      "market_scope": "Russia",
-      "future_horizon": [],
-      "future_signal": false,
-      "content_type": "news",
-      "metrics": [],
-      "source_quality": 4.0,
-      "publisher_id": "finam.ru"
-    },
-    {
-      "id": "931f6c5e5faf758fa6",
-      "title": "\"Перекресток\" на Новом Арбате возобновил работу по решению суда",
-      "url": "https://tass.ru/obschestvo/28154173",
-      "source": "ТАСС — экономика и компании",
-      "published_at": "2026-09-26T08:55:13+00:00",
-      "summary": "Работу супермаркета приостанавливали из-за нарушения санитарно-эпидемиологических норм",
-      "categories": [
-        "Retail"
-      ],
-      "primary_category": "Retail",
-      "topics": [
-        "Бизнес-изменения"
-      ],
-      "brands": [
-        "Перекресток"
-      ],
-      "score": 1.2,
-      "strategic_relevance_score": 24,
-      "relevance_reasons": [
-        "клиент",
-        "крупный игрок"
-      ],
-      "why_it_matters": "Показывает изменение в бизнесе ритейла: формате, продажах, ценах, ассортименте или конкурентной динамике. В фокусе: Перекресток. Отобрано как: клиент, крупный игрок.",
-      "client_matches": {
-        "x5": {
-          "name": "X5",
-          "score": 3.4,
-          "matches": [
-            "Перекресток"
-          ]
-        }
-      },
-      "market_scope": "Russia",
-      "future_horizon": [],
-      "future_signal": false,
-      "content_type": "news",
-      "metrics": [],
-      "source_quality": 4.5,
-      "publisher_id": "tass.ru"
-    },
-    {
-      "id": "067ecaea565b3851d8",
-      "title": "Путин поздравил \"Автоваз\" с началом серийного выпуска Lada Azimut",
-      "url": "https://tass.ru/ekonomika/28151435",
-      "source": "ТАСС — экономика и компании",
-      "published_at": "2026-09-25T10:23:01+00:00",
-      "summary": "Президент РФ рассчитывает, что предприятие, ориентируясь на передовой отраслевой опыт и современные требования к качеству, надежности, безопасности автомобилей, продолжит пополнять линейку своей продукции",
-      "categories": [
-        "Automotive"
-      ],
-      "primary_category": "Automotive",
-      "topics": [
-        "Регулирование"
-      ],
-      "brands": [
-        "LADA",
-        "АвтоВАЗ"
-      ],
-      "score": 1.2,
-      "strategic_relevance_score": 24,
-      "relevance_reasons": [
-        "регулирование",
-        "крупный игрок"
-      ],
-      "why_it_matters": "Важен для понимания продаж, цен, модельного ряда, дилерской сети и конкурентной динамики авторынка. В фокусе: LADA, АвтоВАЗ. Отобрано как: регулирование, крупный игрок.",
-      "client_matches": {},
-      "market_scope": "Russia",
-      "future_horizon": [],
-      "future_signal": false,
-      "content_type": "news",
-      "metrics": [],
-      "source_quality": 4.5,
-      "publisher_id": "tass.ru"
-    },
-    {
-      "id": "57dce8b049e6625eac",
-      "title": "Костин подтвердил сохранение планов ВТБ по сделке с RWB",
-      "url": "https://finam.ru/publications/item/kostin-podtverdil-sokhranenie-planov-vtb-po-sdelke-s-rwb-20260924-1201?news_to_finamb=new_compaigns",
-      "source": "Finam — компании и рынки",
-      "published_at": "2026-09-24T08:55:54+00:00",
-      "summary": "Глава ВТБ полагает, что в ближайший месяц могут быть завершены все договоренности...",
-      "categories": [
-        "BanksFintech"
-      ],
-      "primary_category": "BanksFintech",
-      "topics": [
-        "M&A и инвестиции"
-      ],
-      "brands": [
-        "ВТБ"
-      ],
-      "score": 1.2,
-      "strategic_relevance_score": 24,
-      "relevance_reasons": [
-        "инвестиции / M&A",
-        "крупный игрок"
-      ],
-      "why_it_matters": "Может менять банковские офферы, финтех-сервисы, клиентское поведение и коммуникационную конкуренцию. В фокусе: ВТБ. Отобрано как: инвестиции / M&A, крупный игрок.",
-      "client_matches": {},
-      "market_scope": "Russia",
-      "future_horizon": [],
-      "future_signal": false,
-      "content_type": "news",
-      "metrics": [],
-      "source_quality": 4.0,
-      "publisher_id": "finam.ru"
-    },
-    {
-      "id": "068c1f9517ef84b22a",
-      "title": "Рынок идет к 2350 пунктам на фоне нефти выше $100 и сигналов из Вашингтона",
-      "url": "https://finam.ru/publications/item/mosbirzha-idet-k-2350-punktam-na-fone-nefti-vyshe-100-i-signalov-iz-vashingtona-20260924-0923?news_to_finamb=new_compaigns",
-      "source": "Finam — компании и рынки",
-      "published_at": "2026-09-24T06:23:24+00:00",
-      "summary": "При этом акции Ozon отыграли всю просадку после атак на склады компании...",
-      "categories": [
-        "DeliveryEcom"
-      ],
-      "primary_category": "DeliveryEcom",
-      "topics": [
-        "Рынок и продажи"
-      ],
-      "brands": [
-        "Ozon"
-      ],
-      "score": 1.2,
-      "strategic_relevance_score": 24,
-      "relevance_reasons": [
-        "рынок / бизнес",
-        "крупный игрок"
-      ],
-      "why_it_matters": "Помогает отслеживать рынок e-commerce и доставки: модели сервиса, игроков, логистику и поведение покупателей. В фокусе: Ozon. Отобрано как: рынок / бизнес, крупный игрок.",
-      "client_matches": {},
-      "market_scope": "Russia",
-      "future_horizon": [],
-      "future_signal": false,
-      "content_type": "news",
-      "metrics": [],
-      "source_quality": 4.0,
-      "publisher_id": "finam.ru"
-    },
-    {
-      "id": "74688be52ec603e837",
-      "title": "МТУСИ создает центр коллективного пользования для квантовых технологий и искусственного интеллекта",
-      "url": "https://cnews.ru/news/line/2026-12-23_mtusi_sozdaet_tsentr_kollektivnogo",
-      "source": "CNews — бизнес и технологии",
-      "published_at": "2026-12-23T08:30:00+00:00",
-      "summary": "Московский технический университет связи и информатики (МТУСИ) приступил к созданию Центра коллективного пользования...",
-      "categories": [
-        "TechnologyAI"
-      ],
-      "primary_category": "TechnologyAI",
-      "topics": [
-        "Digital и технологии"
-      ],
-      "brands": [],
-      "score": 1.1,
-      "strategic_relevance_score": 22,
-      "relevance_reasons": [],
-      "why_it_matters": "Материал влияет на рыночный или конкурентный контекст.",
-      "client_matches": {},
-      "market_scope": "Russia",
-      "future_horizon": [],
-      "future_signal": false,
-      "content_type": "news",
-      "metrics": [],
-      "source_quality": 4.1,
-      "publisher_id": "cnews.ru"
-    },
-    {
-      "id": "cf20d3dec5f952ed87",
-      "title": "Объем платежей за ЖКУ через «Мажордом» вырос в 42 раза в 2026 году",
-      "url": "https://cnews.ru/news/line/2026-12-23_obem_platezhej_za_zhku_cherez",
-      "source": "CNews — бизнес и технологии",
-      "published_at": "2026-12-23T08:03:00+00:00",
-      "summary": "ИТ-компания «Философт» подвела итоги развития цифровой платформы «Мажордом» за 2026 г. По сравнению с 2025 г. количество...",
-      "categories": [
-        "BanksFintech"
-      ],
-      "primary_category": "BanksFintech",
-      "topics": [
-        "Бизнес-изменения"
-      ],
-      "brands": [],
-      "score": 1.1,
-      "strategic_relevance_score": 22,
-      "relevance_reasons": [],
-      "why_it_matters": "Может менять банковские офферы, финтех-сервисы, клиентское поведение и коммуникационную конкуренцию.",
-      "client_matches": {},
-      "market_scope": "Russia",
-      "future_horizon": [],
-      "future_signal": false,
-      "content_type": "news",
-      "metrics": [],
-      "source_quality": 4.1,
-      "publisher_id": "cnews.ru"
-    },
-    {
-      "id": "9a4c48f6dc9e633915",
-      "title": "Axel Pro и Positive Technologies объявили о технологическом партнерстве для автоматизации расследования киберинцидентов",
-      "url": "https://cnews.ru/news/line/2026-12-21_axel_pro_i_positive_technologies_obyavili",
-      "source": "CNews — бизнес и технологии",
-      "published_at": "2026-12-21T09:50:00+00:00",
-      "summary": "Axel Pro и Positive Technologies объявили о технологическом партнерстве: платформа сбора, обработки и хранения событий «Логикор»...",
-      "categories": [
-        "TechnologyAI"
-      ],
-      "primary_category": "TechnologyAI",
-      "topics": [
-        "Digital и технологии"
-      ],
-      "brands": [],
-      "score": 1.1,
-      "strategic_relevance_score": 22,
-      "relevance_reasons": [],
-      "why_it_matters": "Материал влияет на рыночный или конкурентный контекст.",
-      "client_matches": {},
-      "market_scope": "Russia",
-      "future_horizon": [],
-      "future_signal": false,
-      "content_type": "news",
-      "metrics": [],
-      "source_quality": 4.1,
-      "publisher_id": "cnews.ru"
-    },
-    {
-      "id": "7fd91efcc5d8813589",
-      "title": "Набиуллина рассказала, какой подарок хотела бы на Новый год",
-      "url": "https://finam.ru/publications/item/nabiullina-rasskazala-kakoy-podarok-khotela-by-na-novyy-god-20261218-1751?news_to_finamb=new_compaigns",
-      "source": "Finam — компании и рынки",
-      "published_at": "2026-12-18T14:51:10+00:00",
-      "summary": "В ЦБ хотят, чтобы люди и бизнес почувствовали преимущества низкой инфляции...",
-      "categories": [
-        "FinanceEconomy"
-      ],
-      "primary_category": "FinanceEconomy",
-      "topics": [
-        "Цены и промо",
-        "Регулирование"
-      ],
-      "brands": [],
-      "score": 1.1,
-      "strategic_relevance_score": 22,
-      "relevance_reasons": [
-        "регулирование"
-      ],
-      "why_it_matters": "Задает макроконтекст для спроса, потребительских расходов и бизнес-планирования. Отобрано как: регулирование.",
-      "client_matches": {},
-      "market_scope": "Russia",
-      "future_horizon": [],
-      "future_signal": false,
-      "content_type": "news",
-      "metrics": [],
-      "source_quality": 4.0,
-      "publisher_id": "finam.ru"
-    },
-    {
-      "id": "615b4cb78d632da666",
-      "title": "ЦБ считает важным учесть интересы владельцев облигаций при добанкротной санации «Самолета»",
-      "url": "https://finam.ru/publications/item/tsb-schitaet-vazhnym-uchest-interesy-vladeltsev-obligatsiy-pri-dobankrotnoy-sanatsii-samoleta-20261218-1734?news_to_finamb=new_compaigns",
-      "source": "Finam — компании и рынки",
-      "published_at": "2026-12-18T14:34:43+00:00",
-      "summary": "На рынке есть опасения, что интересы банков будут максимально защищены, а интересы владельцев облигаций - нет...",
-      "categories": [
-        "BanksFintech",
-        "FinanceEconomy"
-      ],
-      "primary_category": "BanksFintech",
-      "topics": [
-        "Регулирование"
-      ],
-      "brands": [
-        "Самолет"
-      ],
-      "score": 1.1,
-      "strategic_relevance_score": 22,
-      "relevance_reasons": [
-        "регулирование",
-        "крупный игрок"
-      ],
-      "why_it_matters": "Может менять банковские офферы, финтех-сервисы, клиентское поведение и коммуникационную конкуренцию. В фокусе: Самолет. Отобрано как: регулирование, крупный игрок.",
       "client_matches": {},
       "market_scope": "Russia",
       "future_horizon": [],
