@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T12:21:03.233718+00:00",
+  "updated_at": "2026-12-26T11:46:32.133406+00:00",
   "source_count": 43,
   "item_count": 5000,
   "retention_days": 365,
@@ -74,11 +74,11 @@
   "source_stats": [
     {
       "source": "Retail.ru — новости",
-      "added": 2
+      "added": 1
     },
     {
       "source": "Retail.ru — статьи",
-      "added": 0
+      "added": 1
     },
     {
       "source": "Банки.ру — новости",
@@ -86,39 +86,39 @@
     },
     {
       "source": "РБК — бизнес и экономика",
-      "added": 3
+      "added": 2
     },
     {
       "source": "Коммерсантъ — новости",
-      "added": 8
+      "added": 4
     },
     {
       "source": "Ведомости — новости",
-      "added": 3
+      "added": 1
     },
     {
       "source": "Sostav — маркетинг и бренды",
-      "added": 6
+      "added": 0
     },
     {
       "source": "CNews — бизнес и технологии",
-      "added": 12
+      "added": 4
     },
     {
       "source": "ТАСС — экономика и компании",
-      "added": 3
+      "added": 0
     },
     {
       "source": "Finam — компании и рынки",
-      "added": 8
+      "added": 4
     },
     {
       "source": "АВТОСТАТ — авторынок",
-      "added": 7
+      "added": 0
     },
     {
       "source": "РБК Недвижимость — рынок недвижимости",
-      "added": 7
+      "added": 3
     },
     {
       "source": "Банк России — новости",
@@ -127,7 +127,7 @@
     },
     {
       "source": "Банк России — пресс-релизы",
-      "added": 18,
+      "added": 15,
       "status": "ok"
     },
     {
@@ -162,7 +162,7 @@
     },
     {
       "source": "AdIndex — реклама и медиа",
-      "added": 9,
+      "added": 8,
       "status": "ok"
     },
     {
@@ -197,8 +197,8 @@
     },
     {
       "source": "РБК Тренды",
-      "added": 1,
-      "status": "ok"
+      "added": 0,
+      "status": "no_dated_items"
     },
     {
       "source": "ФармМедПром",
@@ -207,8 +207,8 @@
     },
     {
       "source": "Фармацевтический вестник",
-      "added": 2,
-      "status": "ok"
+      "added": 0,
+      "status": "no_dated_items"
     },
     {
       "source": "DSM Group",
@@ -252,8 +252,8 @@
     },
     {
       "source": "Левада-Центр",
-      "added": 1,
-      "status": "ok"
+      "added": 0,
+      "status": "error"
     },
     {
       "source": "ВЦИОМ",
@@ -262,8 +262,8 @@
     },
     {
       "source": "PROfashion",
-      "added": 4,
-      "status": "ok"
+      "added": 0,
+      "status": "error"
     },
     {
       "source": "Fashion Consulting Group — Telegram",
@@ -277,6 +277,10 @@
     }
   ],
   "errors": [
+    {
+      "source": "АВТОСТАТ — авторынок",
+      "error": "HTTP Error 403: Forbidden"
+    },
     {
       "source": "Росстат — новости статистики",
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1011)>"
@@ -294,8 +298,16 @@
       "error": "<urlopen error timed out>"
     },
     {
+      "source": "Левада-Центр",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
       "source": "ВЦИОМ",
       "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "PROfashion",
+      "error": "<urlopen error timed out>"
     }
   ],
   "items": [
@@ -81284,6 +81296,41 @@
       "publisher_id": "rbc.ru"
     },
     {
+      "id": "e56336453b15ac4d2f",
+      "title": "ВТБ назвал тренды смены стратегии инвестирования состоятельных клиентов",
+      "url": "https://rbc.ru/quote/03/12/2026/6b119aff8d828e856204ca2c",
+      "source": "РБК — бизнес и экономика",
+      "published_at": "2026-12-26T09:08:31+00:00",
+      "summary": "Среди основных трендов смены стратегии состоятельных клиентов в управлении портфелями зампред правления ВТБ Дмитрий Брейтенбихер назвал вопрос наследования, кибербезопасность и возможности ИИ",
+      "categories": [
+        "BanksFintech"
+      ],
+      "primary_category": "BanksFintech",
+      "topics": [
+        "Digital и технологии",
+        "M&A и инвестиции",
+        "Исследования и прогнозы"
+      ],
+      "brands": [
+        "ВТБ"
+      ],
+      "score": 2.9,
+      "strategic_relevance_score": 58,
+      "relevance_reasons": [
+        "инвестиции / M&A",
+        "крупный игрок"
+      ],
+      "why_it_matters": "Может менять банковские офферы, финтех-сервисы, клиентское поведение и коммуникационную конкуренцию. В фокусе: ВТБ. Отобрано как: инвестиции / M&A, крупный игрок.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.5,
+      "publisher_id": "rbc.ru"
+    },
+    {
       "id": "ed790ce1e80c4b71e5",
       "title": "Рост туристического рынка России в 2026 году замедлился до 6,5%",
       "url": "https://kommersant.ru/doc/9205354",
@@ -83614,6 +83661,48 @@
       "content_type": "news",
       "source_quality": 4.0,
       "publisher_id": "sostav.ru"
+    },
+    {
+      "id": "d9cb65827e501d5421",
+      "title": "Компания X5 оценила спрос на готовые блюда русской кухни",
+      "url": "https://retail.ru/news/kompaniya-x5-otsenila-spros-na-gotovye-blyuda-russkoy-kukhni-25-dekabrya-2026-286173",
+      "source": "Retail.ru — новости",
+      "published_at": "2026-12-25T12:28:18+00:00",
+      "summary": "",
+      "categories": [
+        "Retail"
+      ],
+      "primary_category": "Retail",
+      "topics": [
+        "Потребитель"
+      ],
+      "brands": [
+        "X5"
+      ],
+      "score": 2.8,
+      "strategic_relevance_score": 56,
+      "relevance_reasons": [
+        "потребитель",
+        "клиент",
+        "крупный игрок"
+      ],
+      "why_it_matters": "Показывает изменение в бизнесе ритейла: формате, продажах, ценах, ассортименте или конкурентной динамике. В фокусе: X5. Отобрано как: потребитель, клиент, крупный игрок.",
+      "client_matches": {
+        "x5": {
+          "name": "X5",
+          "score": 3.4,
+          "matches": [
+            "X5"
+          ]
+        }
+      },
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.5,
+      "publisher_id": "retail.ru"
     },
     {
       "id": "f4163bc61d1e788eb0",
@@ -89766,10 +89855,10 @@
       "published_at": "2026-12-25T00:00:00+00:00",
       "summary": "Газпромбанк Автолизинг и аналитическое агентство «АВТОСТАТ» провели совместное исследование российского рынка легковых автомобилей с пробегом и определили ...",
       "categories": [
-        "Automotive",
-        "BanksFintech"
+        "BanksFintech",
+        "Automotive"
       ],
-      "primary_category": "Automotive",
+      "primary_category": "BanksFintech",
       "topics": [
         "Исследования и прогнозы"
       ],
@@ -89782,7 +89871,7 @@
         "крупный игрок",
         "есть данные"
       ],
-      "why_it_matters": "Важен для понимания продаж, цен, модельного ряда, дилерской сети и конкурентной динамики авторынка. В фокусе: Газпромбанк. Отобрано как: крупный игрок, есть данные.",
+      "why_it_matters": "Может менять банковские офферы, финтех-сервисы, клиентское поведение и коммуникационную конкуренцию. В фокусе: Газпромбанк. Отобрано как: крупный игрок, есть данные.",
       "client_matches": {},
       "market_scope": "Russia",
       "future_horizon": [],
@@ -104122,6 +104211,38 @@
       "publisher_id": "sostav.ru"
     },
     {
+      "id": "73bed06a013484b637",
+      "title": "ЦБ в феврале оценит необходимость ужесточения денежно-кредитной политики",
+      "url": "https://kommersant.ru/doc/9224412",
+      "source": "Коммерсантъ — новости",
+      "published_at": "2026-12-25T15:52:32+00:00",
+      "summary": "Центробанк в феврале оценит необходимость ужесточения денежно-кредитной политики, чтобы обеспечить возвращение к низкой инфляции, заявил зампред регулятора Алексей Заботкин в эфире радио РБК. По его словам, альтернатива с повышением ключевой ставки обсуждалась и на декабрьском заседании.",
+      "categories": [
+        "BanksFintech",
+        "FinanceEconomy"
+      ],
+      "primary_category": "BanksFintech",
+      "topics": [
+        "Цены и промо",
+        "Регулирование"
+      ],
+      "brands": [],
+      "score": 2.3,
+      "strategic_relevance_score": 46,
+      "relevance_reasons": [
+        "регулирование"
+      ],
+      "why_it_matters": "Может менять банковские офферы, финтех-сервисы, клиентское поведение и коммуникационную конкуренцию. Отобрано как: регулирование.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.6,
+      "publisher_id": "kommersant.ru"
+    },
+    {
       "id": "7b359146a733ac01a7",
       "title": "Спрос на ипотеку и кредиты наличными вырос почти вдвое",
       "url": "https://vedomosti.ru/finance/news/2026/12/24/1423583-spros-na-ipoteku",
@@ -106629,45 +106750,6 @@
       "publisher_id": "tass.ru"
     },
     {
-      "id": "4d3a1fccf738e2c22c",
-      "title": "Вторичный рынок электромобилей падает второй месяц подряд",
-      "url": "https://autostat.ru/news/63748",
-      "source": "АВТОСТАТ — авторынок",
-      "published_at": "2026-12-25T00:00:00+00:00",
-      "summary": "Согласно данным агентства «АВТОСТАТ», в ноябре 2026 года россияне приобрели 1 130 подержанных электрокаров. Это на 29% меньше, чем в том же месяце прошлого...",
-      "categories": [
-        "Automotive"
-      ],
-      "primary_category": "Automotive",
-      "topics": [
-        "Рынок и продажи",
-        "M&A и инвестиции"
-      ],
-      "brands": [],
-      "score": 2.2,
-      "strategic_relevance_score": 44,
-      "relevance_reasons": [
-        "рынок / бизнес",
-        "инвестиции / M&A",
-        "есть данные"
-      ],
-      "why_it_matters": "Важен для понимания продаж, цен, модельного ряда, дилерской сети и конкурентной динамики авторынка. Отобрано как: рынок / бизнес, инвестиции / M&A, есть данные.",
-      "client_matches": {},
-      "market_scope": "Russia",
-      "future_horizon": [],
-      "future_signal": false,
-      "content_type": "news",
-      "metrics": [
-        {
-          "type": "Рыночная метрика",
-          "value": "29%",
-          "context": "Это на 29% меньше, чем в том же месяце прошлого."
-        }
-      ],
-      "source_quality": 4.8,
-      "publisher_id": "autostat.ru"
-    },
-    {
       "id": "7dcff4565fae8626de",
       "title": "Россияне назвали долю дохода, которую тратят на аренду",
       "url": "https://realty.rbc.ru/news/6b2cf0e1dacf96b2ff923951",
@@ -106675,10 +106757,10 @@
       "published_at": "2026-12-24T11:53:33+00:00",
       "summary": "Несмотря на то что долгосрочная аренда обходится дешевле ипотеки, на оплату съемного жилья у российской семьи уходит треть дохода, а более 90% арендаторов при наличии финансовых возможностей приобретут собственную квартиру или дом",
       "categories": [
-        "RealEstate",
-        "BanksFintech"
+        "BanksFintech",
+        "RealEstate"
       ],
-      "primary_category": "RealEstate",
+      "primary_category": "BanksFintech",
       "topics": [
         "Цены и промо"
       ],
@@ -106688,7 +106770,7 @@
       "relevance_reasons": [
         "есть данные"
       ],
-      "why_it_matters": "Отражает динамику спроса, цен, ипотеки, девелопмента и коммерческой недвижимости. Отобрано как: есть данные.",
+      "why_it_matters": "Может менять банковские офферы, финтех-сервисы, клиентское поведение и коммуникационную конкуренцию. Отобрано как: есть данные.",
       "client_matches": {},
       "market_scope": "Russia",
       "future_horizon": [],
@@ -113890,6 +113972,40 @@
       "publisher_id": "sostav.ru"
     },
     {
+      "id": "ed217d1738d20b9f49",
+      "title": "ЦБ на год продлил рекомендацию по отсрочке кредитов для МСП в некоторых регионах",
+      "url": "https://kommersant.ru/doc/9224382",
+      "source": "Коммерсантъ — новости",
+      "published_at": "2026-12-25T15:16:41+00:00",
+      "summary": "Центральный банк еще на год (до 31 декабря 2027 года) продлил рекомендацию для финансовых организаций в части отсрочки по выплате кредитов для субъектов малого и среднего предпринимательства (МСП) в некоторых регионах. Об этом говорится в информационном письме регулятора.",
+      "categories": [
+        "BanksFintech",
+        "FinanceEconomy"
+      ],
+      "primary_category": "BanksFintech",
+      "topics": [
+        "Регулирование"
+      ],
+      "brands": [],
+      "score": 2.1,
+      "strategic_relevance_score": 42,
+      "relevance_reasons": [
+        "регулирование",
+        "будущий горизонт"
+      ],
+      "why_it_matters": "Может менять банковские офферы, финтех-сервисы, клиентское поведение и коммуникационную конкуренцию. Горизонт: 2027. Отобрано как: регулирование, будущий горизонт.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [
+        "2027"
+      ],
+      "future_signal": true,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.6,
+      "publisher_id": "kommersant.ru"
+    },
+    {
       "id": "239a2602f467b4748f",
       "title": "РФ и Армения запустят спутник для студенческих исследований в 2027 году",
       "url": "https://tass.ru/kosmos/28454089",
@@ -120405,6 +120521,117 @@
       "publisher_id": "retail.ru"
     },
     {
+      "id": "4415fe72f476b81f0f",
+      "title": "«Превзойдет почти всех». Что ждет ИИ и человечество в 2027 году",
+      "url": "https://rbc.ru/rbcfreenews/6b1c98ade053f0846144fd6c",
+      "source": "РБК — бизнес и экономика",
+      "published_at": "2026-12-26T09:01:35+00:00",
+      "summary": "Главы крупнейших технологических компаний США допускают, что 2027 год станет переломным для развития искусственного интеллекта. Чего они ждут от ИИ и его влияния на человечество в следующем году — в подборке цитат",
+      "categories": [
+        "TechnologyAI"
+      ],
+      "primary_category": "TechnologyAI",
+      "topics": [
+        "Digital и технологии"
+      ],
+      "brands": [],
+      "score": 2.0,
+      "strategic_relevance_score": 40,
+      "relevance_reasons": [
+        "будущий горизонт"
+      ],
+      "why_it_matters": "Материал влияет на рыночный или конкурентный контекст. Горизонт: 2027. Отобрано как: будущий горизонт.",
+      "client_matches": {},
+      "market_scope": "Global",
+      "future_horizon": [
+        "2027"
+      ],
+      "future_signal": true,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.5,
+      "publisher_id": "rbc.ru"
+    },
+    {
+      "id": "9ba4c80142c73fb033",
+      "title": "Средняя стоимость новой машины в России выросла до 3,5 млн рублей",
+      "url": "https://kommersant.ru/doc/9224454",
+      "source": "Коммерсантъ — новости",
+      "published_at": "2026-12-25T16:55:04+00:00",
+      "summary": "В ноябре средневзвешенная цена нового автомобиля на российском рынке выросла на 2,3% месяц к месяцу, но осталась на прошлогоднем уровне. Повышение ценников из-за увеличения издержек, НДС и утилизационного сбора сдерживается ростом доли массового сегмента.",
+      "categories": [
+        "Automotive"
+      ],
+      "primary_category": "Automotive",
+      "topics": [
+        "Цены и промо"
+      ],
+      "brands": [],
+      "score": 2.0,
+      "strategic_relevance_score": 40,
+      "relevance_reasons": [
+        "есть данные"
+      ],
+      "why_it_matters": "Важен для понимания продаж, цен, модельного ряда, дилерской сети и конкурентной динамики авторынка. Отобрано как: есть данные.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [
+        {
+          "type": "Цены",
+          "value": "2,3%",
+          "context": "В ноябре средневзвешенная цена нового автомобиля на российском рынке выросла на 2,3% месяц к месяцу, но осталась на прошлогоднем уровне."
+        },
+        {
+          "type": "Цены",
+          "value": "3,5 млн рублей",
+          "context": "Средняя стоимость новой машины в России выросла до 3,5 млн рублей."
+        }
+      ],
+      "source_quality": 4.6,
+      "publisher_id": "kommersant.ru"
+    },
+    {
+      "id": "d7df94d5ccb494b677",
+      "title": "Московский венчурный фонд вложил 150 млн руб. в разработчика тест-систем",
+      "url": "https://kommersant.ru/doc/9224269",
+      "source": "Коммерсантъ — новости",
+      "published_at": "2026-12-25T13:57:56+00:00",
+      "summary": "Московский венчурный фонд (МВФ) вложил 150 млн руб. в бизнес биотехнологической компании «Рапид Био», рассказали «Ъ» участники сделки. Размер доли, которую инвестор получит в компании, не раскрывается.",
+      "categories": [
+        "TechnologyAI"
+      ],
+      "primary_category": "TechnologyAI",
+      "topics": [
+        "Digital и технологии",
+        "M&A и инвестиции"
+      ],
+      "brands": [],
+      "score": 2.0,
+      "strategic_relevance_score": 40,
+      "relevance_reasons": [
+        "инвестиции / M&A",
+        "есть данные"
+      ],
+      "why_it_matters": "Материал влияет на рыночный или конкурентный контекст. Отобрано как: инвестиции / M&A, есть данные.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [
+        {
+          "type": "Инвестиции",
+          "value": "150 млн руб.",
+          "context": "Московский венчурный фонд вложил 150 млн руб. в разработчика тест-систем."
+        }
+      ],
+      "source_quality": 4.6,
+      "publisher_id": "kommersant.ru"
+    },
+    {
       "id": "e9869228703eef5af6",
       "title": "Акции «Самолета» выросли на 7% на сообщении об условиях реструктуризации долга",
       "url": "https://kommersant.ru/doc/9224067",
@@ -120592,43 +120819,6 @@
       "metrics": [],
       "source_quality": 4.1,
       "publisher_id": "cnews.ru"
-    },
-    {
-      "id": "72866fe5ff09be1e9e",
-      "title": "Рынок автобусов с пробегом в ноябре снизился на 16%",
-      "url": "https://autostat.ru/news/63743",
-      "source": "АВТОСТАТ — авторынок",
-      "published_at": "2026-12-24T00:00:00+00:00",
-      "summary": "Согласно данным агентства «АВТОСТАТ», за ноябрь 2026 года в России был куплен 971 подержанный автобус. Это на 16% меньше, чем в ноябре прошлого года.",
-      "categories": [
-        "Automotive"
-      ],
-      "primary_category": "Automotive",
-      "topics": [
-        "Рынок и продажи"
-      ],
-      "brands": [],
-      "score": 2.0,
-      "strategic_relevance_score": 40,
-      "relevance_reasons": [
-        "рынок / бизнес",
-        "есть данные"
-      ],
-      "why_it_matters": "Важен для понимания продаж, цен, модельного ряда, дилерской сети и конкурентной динамики авторынка. Отобрано как: рынок / бизнес, есть данные.",
-      "client_matches": {},
-      "market_scope": "Russia",
-      "future_horizon": [],
-      "future_signal": false,
-      "content_type": "news",
-      "metrics": [
-        {
-          "type": "Рыночная метрика",
-          "value": "16%",
-          "context": "Рынок автобусов с пробегом в ноябре снизился на 16%."
-        }
-      ],
-      "source_quality": 4.8,
-      "publisher_id": "autostat.ru"
     },
     {
       "id": "90649d3661ee6643d3",
@@ -130371,6 +130561,46 @@
       "publisher_id": "retail.ru"
     },
     {
+      "id": "801736b55481d57103",
+      "title": "Рынок выбрался выше 2200, ВТБ вышел в лидеры на завершении допэмиссии",
+      "url": "https://finam.ru/publications/item/rynok-vybralsya-vyshe-2200-vtb-vyshel-v-lidery-na-zavershenii-dopemissii-20261225-1940?news_to_finamb=new_compaigns",
+      "source": "Finam — компании и рынки",
+      "published_at": "2026-12-25T16:40:03+00:00",
+      "summary": "Индекс МосБиржи растет на 1%...",
+      "categories": [
+        "BanksFintech"
+      ],
+      "primary_category": "BanksFintech",
+      "topics": [
+        "Рынок и продажи"
+      ],
+      "brands": [
+        "ВТБ"
+      ],
+      "score": 1.9,
+      "strategic_relevance_score": 38,
+      "relevance_reasons": [
+        "рынок / бизнес",
+        "крупный игрок",
+        "есть данные"
+      ],
+      "why_it_matters": "Может менять банковские офферы, финтех-сервисы, клиентское поведение и коммуникационную конкуренцию. В фокусе: ВТБ. Отобрано как: рынок / бизнес, крупный игрок, есть данные.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [
+        {
+          "type": "Рыночная метрика",
+          "value": "1%",
+          "context": "Индекс МосБиржи растет на 1%."
+        }
+      ],
+      "source_quality": 4.0,
+      "publisher_id": "finam.ru"
+    },
+    {
       "id": "2c3b376d2cbd333569",
       "title": "Совфед одобрил отсрочку выплат неустойки для застройщиков до лета 2029 года",
       "url": "https://kommersant.ru/doc/9224145",
@@ -139908,10 +140138,9 @@
       "published_at": "2026-12-25T05:33:51+00:00",
       "summary": "Для строительного сектора Москвы в 2027 году одним из вызовов будет необходимость повышать производительность труда. Это связано с ростом стоимости рабочей силы и с внедрением новых технологий, основанных в том числе на искусственном интеллекте",
       "categories": [
-        "RealEstate",
         "TechnologyAI"
       ],
-      "primary_category": "RealEstate",
+      "primary_category": "TechnologyAI",
       "topics": [
         "Digital и технологии"
       ],
@@ -139921,7 +140150,7 @@
       "relevance_reasons": [
         "будущий горизонт"
       ],
-      "why_it_matters": "Отражает динамику спроса, цен, ипотеки, девелопмента и коммерческой недвижимости. Горизонт: 2027. Отобрано как: будущий горизонт.",
+      "why_it_matters": "Материал влияет на рыночный или конкурентный контекст. Горизонт: 2027. Отобрано как: будущий горизонт.",
       "client_matches": {},
       "market_scope": "Russia",
       "future_horizon": [
@@ -148556,6 +148785,36 @@
       "publisher_id": "sostav.ru"
     },
     {
+      "id": "f6670fe89e8390f30c",
+      "title": "Совфед одобрил закон об упрощении аккредитации медиков и фармацевтов",
+      "url": "https://vedomosti.ru/society/news/2026/12/25/1424052-sovfed-odobril-zakon",
+      "source": "Ведомости — новости",
+      "published_at": "2026-12-25T13:19:28+00:00",
+      "summary": "",
+      "categories": [
+        "BanksFintech"
+      ],
+      "primary_category": "BanksFintech",
+      "topics": [
+        "Регулирование"
+      ],
+      "brands": [],
+      "score": 1.7,
+      "strategic_relevance_score": 34,
+      "relevance_reasons": [
+        "регулирование"
+      ],
+      "why_it_matters": "Может менять банковские офферы, финтех-сервисы, клиентское поведение и коммуникационную конкуренцию. Отобрано как: регулирование.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.5,
+      "publisher_id": "vedomosti.ru"
+    },
+    {
       "id": "e611a9bee76aa5d09e",
       "title": "СФ одобрил закон об упрощении аккредитации медиков и фармацевтов",
       "url": "https://tass.ru/obschestvo/28454041",
@@ -153291,6 +153550,39 @@
       "publisher_id": "sostav.ru"
     },
     {
+      "id": "594a10163d9a18b3de",
+      "title": "Акционеры «Роснефти» утвердили дивиденды за 9 месяцев в размере 9,44 рубля на акцию",
+      "url": "https://finam.ru/publications/item/aktsionery-rosnefti-utverdili-dividendy-za-9-mesyatsev-v-razmere-944-rublya-na-aktsiyu-20261225-2221?news_to_finamb=new_compaigns",
+      "source": "Finam — компании и рынки",
+      "published_at": "2026-12-25T19:21:36+00:00",
+      "summary": "Дата закрытия дивидендного реестра – 12 января 2027 года...",
+      "categories": [
+        "FinanceEconomy"
+      ],
+      "primary_category": "FinanceEconomy",
+      "topics": [
+        "Бизнес-изменения"
+      ],
+      "brands": [],
+      "score": 1.6,
+      "strategic_relevance_score": 32,
+      "relevance_reasons": [
+        "будущий горизонт",
+        "есть данные"
+      ],
+      "why_it_matters": "Задает макроконтекст для спроса, потребительских расходов и бизнес-планирования. Горизонт: 2027. Отобрано как: будущий горизонт, есть данные.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [
+        "2027"
+      ],
+      "future_signal": true,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.0,
+      "publisher_id": "finam.ru"
+    },
+    {
       "id": "e4d7353387a39f657f",
       "title": "В квартирах россиян может появиться Wi-Fi нового поколения. Власти смягчат ограничения",
       "url": "https://cnews.ru/news/top/2026-12-25_v_kvartirah_rossiyan_mozhet",
@@ -153806,6 +154098,48 @@
           "type": "Рыночная метрика",
           "value": "6%",
           "context": "Акции ТМК падают на 6% после сообщений об обращении за господдержкой в Минфин."
+        }
+      ],
+      "source_quality": 4.0,
+      "publisher_id": "finam.ru"
+    },
+    {
+      "id": "433fca5fa9195f1571",
+      "title": "Какие квартиры покупали в ипотеку в России в 2026 году",
+      "url": "https://finam.ru/publications/item/kakie-kvartiry-pokupali-v-ipoteku-v-rossii-v-2026-godu-20261226-1230?news_to_finamb=new_compaigns",
+      "source": "Finam — компании и рынки",
+      "published_at": "2026-12-22T10:19:08+00:00",
+      "summary": "По данным «Домклик», на новостройки пришлось 52% сделок, на готовое жилье - 48%...",
+      "categories": [
+        "BanksFintech",
+        "RealEstate"
+      ],
+      "primary_category": "BanksFintech",
+      "topics": [
+        "Исследования и прогнозы"
+      ],
+      "brands": [],
+      "score": 1.6,
+      "strategic_relevance_score": 32,
+      "relevance_reasons": [
+        "есть данные"
+      ],
+      "why_it_matters": "Может менять банковские офферы, финтех-сервисы, клиентское поведение и коммуникационную конкуренцию. Отобрано как: есть данные.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [
+        {
+          "type": "Кредитование",
+          "value": "52%",
+          "context": "По данным «Домклик», на новостройки пришлось 52% сделок, на готовое жилье - 48%."
+        },
+        {
+          "type": "Рыночная метрика",
+          "value": "48%",
+          "context": "По данным «Домклик», на новостройки пришлось 52% сделок, на готовое жилье - 48%."
         }
       ],
       "source_quality": 4.0,
@@ -164993,6 +165327,64 @@
       "publisher_id": "cnews.ru"
     },
     {
+      "id": "119ee0c4f8bbfc46fe",
+      "title": "«Эксперт РА» повысил некредитный рейтинг обыкновенным акциям «Эн+» до пяти звезд",
+      "url": "https://finam.ru/publications/item/ekspert-ra-povysil-nekreditnyy-reyting-obyknovennym-aktsiyam-en-do-pyati-zvezd-20261225-2029?news_to_finamb=new_compaigns",
+      "source": "Finam — компании и рынки",
+      "published_at": "2026-12-25T17:23:12+00:00",
+      "summary": "Как отмечает «Эксперт РА», акции компании значительно недооценены, поскольку рыночная цена находится существенно ниже справедливой стоимости...",
+      "categories": [
+        "BanksFintech"
+      ],
+      "primary_category": "BanksFintech",
+      "topics": [
+        "Цены и промо"
+      ],
+      "brands": [],
+      "score": 1.4,
+      "strategic_relevance_score": 28,
+      "relevance_reasons": [],
+      "why_it_matters": "Может менять банковские офферы, финтех-сервисы, клиентское поведение и коммуникационную конкуренцию.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.0,
+      "publisher_id": "finam.ru"
+    },
+    {
+      "id": "4219875d3ba02226ab",
+      "title": "Россия освоила производство особо чистого газа для выпуска чипов",
+      "url": "https://cnews.ru/news/top/2026-12-25_v_rossii_osvoili_proizvodstvo",
+      "source": "CNews — бизнес и технологии",
+      "published_at": "2026-12-25T15:21:00+00:00",
+      "summary": "В России освоили производство тетрафторида кремния особой чистоты для выпуска чипов. Выпущена опытная партия, проведены приемочные испытания от российских потребителей. Производители утверждают, что характеристики материала соответствуют мировому уровню.",
+      "categories": [
+        "Consumer"
+      ],
+      "primary_category": "Consumer",
+      "topics": [
+        "Потребитель"
+      ],
+      "brands": [],
+      "score": 1.4,
+      "strategic_relevance_score": 28,
+      "relevance_reasons": [
+        "потребитель"
+      ],
+      "why_it_matters": "Материал влияет на рыночный или конкурентный контекст. Отобрано как: потребитель.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.1,
+      "publisher_id": "cnews.ru"
+    },
+    {
       "id": "b889eab61261b59aa9",
       "title": "«Сравни» запустил сервис по проверке курса и резервированию новых купюр доллара США",
       "url": "https://cnews.ru/news/line/2026-12-25_sravni_zapustil_servis",
@@ -175371,364 +175763,6 @@
       "source": "CNews — бизнес и технологии",
       "published_at": "2026-11-20T12:09:00+00:00",
       "summary": "МТС продолжает расширять функционал сервиса для бизнеса «МТС Optimus», который теперь дополнен ИИ-диктофоном. Он...",
-      "categories": [
-        "Telecom"
-      ],
-      "primary_category": "Telecom",
-      "topics": [
-        "Форматы и экспансия"
-      ],
-      "brands": [
-        "МТС"
-      ],
-      "score": 1.3,
-      "strategic_relevance_score": 26,
-      "relevance_reasons": [
-        "крупный игрок"
-      ],
-      "why_it_matters": "Материал влияет на рыночный или конкурентный контекст. В фокусе: МТС. Отобрано как: крупный игрок.",
-      "client_matches": {},
-      "market_scope": "Russia",
-      "future_horizon": [],
-      "future_signal": false,
-      "content_type": "news",
-      "metrics": [],
-      "source_quality": 4.1,
-      "publisher_id": "cnews.ru"
-    },
-    {
-      "id": "b90211e2793882311e",
-      "title": "Почему компании ищут замену привычному мессенджеру: исследование «билайн бизнес»",
-      "url": "https://cnews.ru/news/line/2026-11-20_pochemu_kompanii_ishchut_zamenu",
-      "source": "CNews — бизнес и технологии",
-      "published_at": "2026-11-20T11:30:00+00:00",
-      "summary": "«Билайн бизнес» провел исследование корпоративных коммуникаций: как компании выбирают рабочий мессенджер и...",
-      "categories": [
-        "Telecom"
-      ],
-      "primary_category": "Telecom",
-      "topics": [
-        "Исследования и прогнозы"
-      ],
-      "brands": [
-        "Билайн"
-      ],
-      "score": 1.3,
-      "strategic_relevance_score": 26,
-      "relevance_reasons": [
-        "крупный игрок"
-      ],
-      "why_it_matters": "Материал влияет на рыночный или конкурентный контекст. В фокусе: Билайн. Отобрано как: крупный игрок.",
-      "client_matches": {},
-      "market_scope": "Russia",
-      "future_horizon": [],
-      "future_signal": false,
-      "content_type": "research",
-      "metrics": [],
-      "source_quality": 4.1,
-      "publisher_id": "cnews.ru"
-    },
-    {
-      "id": "d0b6689b7d9a84eabe",
-      "title": "«Т-Банк» расширил инструменты защиты рабочих устройств сотрудников решением BI.Zone EDR",
-      "url": "https://cnews.ru/news/line/2026-11-20_t-bank_rasshiril_instrumenty",
-      "source": "CNews — бизнес и технологии",
-      "published_at": "2026-11-20T09:44:00+00:00",
-      "summary": "В «Т-Банке» BI.Zone EDR помогает централизованно мониторить, какие программы запускаются на рабочих устройствах сотрудников....",
-      "categories": [
-        "BanksFintech"
-      ],
-      "primary_category": "BanksFintech",
-      "topics": [
-        "Форматы и экспансия",
-        "Запуск продукта/сервиса"
-      ],
-      "brands": [
-        "Т-Банк"
-      ],
-      "score": 1.3,
-      "strategic_relevance_score": 26,
-      "relevance_reasons": [
-        "крупный игрок"
-      ],
-      "why_it_matters": "Может менять банковские офферы, финтех-сервисы, клиентское поведение и коммуникационную конкуренцию. В фокусе: Т-Банк. Отобрано как: крупный игрок.",
-      "client_matches": {},
-      "market_scope": "Russia",
-      "future_horizon": [],
-      "future_signal": false,
-      "content_type": "news",
-      "metrics": [],
-      "source_quality": 4.1,
-      "publisher_id": "cnews.ru"
-    },
-    {
-      "id": "b181f5f4723500fb6e",
-      "title": "ЦБ предложил снизить нижнюю границу тарифа ОСАГО до одного рубля",
-      "url": "https://kommersant.ru/doc/9114422",
-      "source": "Коммерсантъ — новости",
-      "published_at": "2026-11-20T08:19:39+00:00",
-      "summary": "Банк России предложил снизить до одного рубля нижнюю границу тарифного коридора ОСАГО для всех категорий транспорта и водителей. Об этом сообщила пресс-служба регулятора в Telegram-канале.",
-      "categories": [
-        "BanksFintech"
-      ],
-      "primary_category": "BanksFintech",
-      "topics": [
-        "Цены и промо",
-        "Регулирование"
-      ],
-      "brands": [],
-      "score": 1.3,
-      "strategic_relevance_score": 26,
-      "relevance_reasons": [
-        "регулирование"
-      ],
-      "why_it_matters": "Может менять банковские офферы, финтех-сервисы, клиентское поведение и коммуникационную конкуренцию. Отобрано как: регулирование.",
-      "client_matches": {},
-      "market_scope": "Russia",
-      "future_horizon": [],
-      "future_signal": false,
-      "content_type": "news",
-      "metrics": [],
-      "source_quality": 4.6,
-      "publisher_id": "kommersant.ru"
-    },
-    {
-      "id": "e21ee52301b397d945",
-      "title": "Воронежские аграрии увеличили инвестиции в деловые коммуникации",
-      "url": "https://cnews.ru/news/line/2026-11-20_voronezhskie_agrarii_uvelichili",
-      "source": "CNews — бизнес и технологии",
-      "published_at": "2026-11-20T07:26:00+00:00",
-      "summary": "Компания МТС и «МТС Линк» зафиксировали рост инвестиций воронежского бизнеса в отечественные платформы для делового...",
-      "categories": [
-        "Telecom"
-      ],
-      "primary_category": "Telecom",
-      "topics": [
-        "M&A и инвестиции"
-      ],
-      "brands": [
-        "МТС"
-      ],
-      "score": 1.3,
-      "strategic_relevance_score": 26,
-      "relevance_reasons": [
-        "инвестиции / M&A",
-        "крупный игрок"
-      ],
-      "why_it_matters": "Материал влияет на рыночный или конкурентный контекст. В фокусе: МТС. Отобрано как: инвестиции / M&A, крупный игрок.",
-      "client_matches": {},
-      "market_scope": "Russia",
-      "future_horizon": [],
-      "future_signal": false,
-      "content_type": "news",
-      "metrics": [],
-      "source_quality": 4.1,
-      "publisher_id": "cnews.ru"
-    },
-    {
-      "id": "a0f51bf128a9e2b97d",
-      "title": "МТС ускорила интернет на Кравцовских водопадах",
-      "url": "https://cnews.ru/news/line/2026-11-20_mts_uskorila_internet_na",
-      "source": "CNews — бизнес и технологии",
-      "published_at": "2026-11-20T06:06:00+00:00",
-      "summary": "Компания МТС расширила LTE-сеть в селе Кравцовка Хасанского округа. Благодаря установке нового телеком-оборудования...",
-      "categories": [
-        "Telecom"
-      ],
-      "primary_category": "Telecom",
-      "topics": [
-        "Форматы и экспансия"
-      ],
-      "brands": [
-        "МТС"
-      ],
-      "score": 1.3,
-      "strategic_relevance_score": 26,
-      "relevance_reasons": [
-        "крупный игрок"
-      ],
-      "why_it_matters": "Материал влияет на рыночный или конкурентный контекст. В фокусе: МТС. Отобрано как: крупный игрок.",
-      "client_matches": {},
-      "market_scope": "Russia",
-      "future_horizon": [],
-      "future_signal": false,
-      "content_type": "news",
-      "metrics": [],
-      "source_quality": 4.1,
-      "publisher_id": "cnews.ru"
-    },
-    {
-      "id": "438749172e9294f35e",
-      "title": "«МегаФон» завершил масштабную кампанию по запуску новых базовых станций в Липецкой области",
-      "url": "https://cnews.ru/news/line/2026-11-19_megafon_zavershil_masshtabnuyu",
-      "source": "CNews — бизнес и технологии",
-      "published_at": "2026-11-19T14:46:00+00:00",
-      "summary": "Инженеры оператора завершили масштабную кампанию по запуску новых базовых станций в одном из самых густонаселенных...",
-      "categories": [
-        "Telecom"
-      ],
-      "primary_category": "Telecom",
-      "topics": [
-        "Маркетинг и медиа",
-        "Запуск продукта/сервиса"
-      ],
-      "brands": [
-        "МегаФон"
-      ],
-      "score": 1.3,
-      "strategic_relevance_score": 26,
-      "relevance_reasons": [
-        "маркетинг",
-        "крупный игрок"
-      ],
-      "why_it_matters": "Материал влияет на рыночный или конкурентный контекст. В фокусе: МегаФон. Отобрано как: маркетинг, крупный игрок.",
-      "client_matches": {},
-      "market_scope": "Russia",
-      "future_horizon": [],
-      "future_signal": false,
-      "content_type": "news",
-      "metrics": [],
-      "source_quality": 4.1,
-      "publisher_id": "cnews.ru"
-    },
-    {
-      "id": "669906e810a2fd74f5",
-      "title": "МТС прокачала связь в Плавково, Травково и Железково",
-      "url": "https://cnews.ru/news/line/2026-11-19_mts_prokachala_svyaz_v_plavkovo",
-      "source": "CNews — бизнес и технологии",
-      "published_at": "2026-11-19T09:54:00+00:00",
-      "summary": "МТС расширила покрытие сети и улучшила качество мобильного интернета в трех населенных пунктах под Боровичами...",
-      "categories": [
-        "Telecom"
-      ],
-      "primary_category": "Telecom",
-      "topics": [
-        "Форматы и экспансия"
-      ],
-      "brands": [
-        "МТС"
-      ],
-      "score": 1.3,
-      "strategic_relevance_score": 26,
-      "relevance_reasons": [
-        "крупный игрок"
-      ],
-      "why_it_matters": "Материал влияет на рыночный или конкурентный контекст. В фокусе: МТС. Отобрано как: крупный игрок.",
-      "client_matches": {},
-      "market_scope": "Russia",
-      "future_horizon": [],
-      "future_signal": false,
-      "content_type": "news",
-      "metrics": [],
-      "source_quality": 4.1,
-      "publisher_id": "cnews.ru"
-    },
-    {
-      "id": "88ea31b37869bcd888",
-      "title": "Астраханский бизнес на четверть увеличил спрос на умное видеонаблюдение",
-      "url": "https://cnews.ru/news/line/2026-11-19_astrahanskij_biznes_na_chetvert",
-      "source": "CNews — бизнес и технологии",
-      "published_at": "2026-11-19T09:49:00+00:00",
-      "summary": "МТС проанализировала спрос на решения для интеллектуального видеонаблюдения среди организаций Астраханской...",
-      "categories": [
-        "Telecom"
-      ],
-      "primary_category": "Telecom",
-      "topics": [
-        "Потребитель"
-      ],
-      "brands": [
-        "МТС"
-      ],
-      "score": 1.3,
-      "strategic_relevance_score": 26,
-      "relevance_reasons": [
-        "потребитель",
-        "крупный игрок"
-      ],
-      "why_it_matters": "Материал влияет на рыночный или конкурентный контекст. В фокусе: МТС. Отобрано как: потребитель, крупный игрок.",
-      "client_matches": {},
-      "market_scope": "Russia",
-      "future_horizon": [],
-      "future_signal": false,
-      "content_type": "news",
-      "metrics": [],
-      "source_quality": 4.1,
-      "publisher_id": "cnews.ru"
-    },
-    {
-      "id": "13bd108b3afcbffc2b",
-      "title": "Волгоградский бизнес на треть увеличил спрос на умное видеонаблюдение",
-      "url": "https://cnews.ru/news/line/2026-11-19_volgogradskij_biznes_na",
-      "source": "CNews — бизнес и технологии",
-      "published_at": "2026-11-19T09:24:00+00:00",
-      "summary": "МТС проанализировала спрос на решения для интеллектуального видеонаблюдения среди предприятий Волгоградской...",
-      "categories": [
-        "Telecom"
-      ],
-      "primary_category": "Telecom",
-      "topics": [
-        "Потребитель"
-      ],
-      "brands": [
-        "МТС"
-      ],
-      "score": 1.3,
-      "strategic_relevance_score": 26,
-      "relevance_reasons": [
-        "потребитель",
-        "крупный игрок"
-      ],
-      "why_it_matters": "Материал влияет на рыночный или конкурентный контекст. В фокусе: МТС. Отобрано как: потребитель, крупный игрок.",
-      "client_matches": {},
-      "market_scope": "Russia",
-      "future_horizon": [],
-      "future_signal": false,
-      "content_type": "news",
-      "metrics": [],
-      "source_quality": 4.1,
-      "publisher_id": "cnews.ru"
-    },
-    {
-      "id": "e1f42096de2092a794",
-      "title": "В Хибинах запустили высокогорную сеть LTE",
-      "url": "https://cnews.ru/news/line/2026-11-19_v_hibinah_zapustili_vysokogornuyu",
-      "source": "CNews — бизнес и технологии",
-      "published_at": "2026-11-19T09:13:00+00:00",
-      "summary": "МТС расширила зону покрытия сети LTE на территории туристско-рекреационного кластера «Хибины» в Мурманской области....",
-      "categories": [
-        "Telecom"
-      ],
-      "primary_category": "Telecom",
-      "topics": [
-        "Форматы и экспансия",
-        "Запуск продукта/сервиса"
-      ],
-      "brands": [
-        "МТС"
-      ],
-      "score": 1.3,
-      "strategic_relevance_score": 26,
-      "relevance_reasons": [
-        "крупный игрок"
-      ],
-      "why_it_matters": "Материал влияет на рыночный или конкурентный контекст. В фокусе: МТС. Отобрано как: крупный игрок.",
-      "client_matches": {},
-      "market_scope": "Russia",
-      "future_horizon": [],
-      "future_signal": false,
-      "content_type": "news",
-      "metrics": [],
-      "source_quality": 4.1,
-      "publisher_id": "cnews.ru"
-    },
-    {
-      "id": "0a50db48eff7c247ad",
-      "title": "«МТС Линк» расширил возможности онлайн-обучения в Ярославской духовной семинарии",
-      "url": "https://cnews.ru/news/line/2026-11-19_mts_link_rasshiril_vozmozhnosti",
-      "source": "CNews — бизнес и технологии",
-      "published_at": "2026-11-19T09:01:00+00:00",
-      "summary": "«МТС Линк», платформа для бизнес-коммуникаций, обучения и совместной работы, стала частью образовательного процесса...",
       "categories": [
         "Telecom"
       ],
