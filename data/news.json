@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T11:46:32.133406+00:00",
+  "updated_at": "2026-12-27T11:53:30.309364+00:00",
   "source_count": 43,
   "item_count": 5000,
   "retention_days": 365,
@@ -86,15 +86,15 @@
     },
     {
       "source": "РБК — бизнес и экономика",
-      "added": 2
+      "added": 0
     },
     {
       "source": "Коммерсантъ — новости",
-      "added": 4
+      "added": 0
     },
     {
       "source": "Ведомости — новости",
-      "added": 1
+      "added": 0
     },
     {
       "source": "Sostav — маркетинг и бренды",
@@ -102,7 +102,7 @@
     },
     {
       "source": "CNews — бизнес и технологии",
-      "added": 4
+      "added": 3
     },
     {
       "source": "ТАСС — экономика и компании",
@@ -110,7 +110,7 @@
     },
     {
       "source": "Finam — компании и рынки",
-      "added": 4
+      "added": 0
     },
     {
       "source": "АВТОСТАТ — авторынок",
@@ -118,7 +118,7 @@
     },
     {
       "source": "РБК Недвижимость — рынок недвижимости",
-      "added": 3
+      "added": 0
     },
     {
       "source": "Банк России — новости",
@@ -127,7 +127,7 @@
     },
     {
       "source": "Банк России — пресс-релизы",
-      "added": 15,
+      "added": 14,
       "status": "ok"
     },
     {
@@ -142,7 +142,7 @@
     },
     {
       "source": "TechCrunch",
-      "added": 1,
+      "added": 2,
       "status": "ok"
     },
     {
@@ -193,12 +193,12 @@
     {
       "source": "Mediascope — исследования",
       "added": 0,
-      "status": "no_dated_items"
+      "status": "error"
     },
     {
       "source": "РБК Тренды",
       "added": 0,
-      "status": "no_dated_items"
+      "status": "error"
     },
     {
       "source": "ФармМедПром",
@@ -208,7 +208,7 @@
     {
       "source": "Фармацевтический вестник",
       "added": 0,
-      "status": "no_dated_items"
+      "status": "error"
     },
     {
       "source": "DSM Group",
@@ -217,8 +217,8 @@
     },
     {
       "source": "РБК Исследования рынков",
-      "added": 6,
-      "status": "ok"
+      "added": 0,
+      "status": "error"
     },
     {
       "source": "Retailer.ru",
@@ -252,8 +252,8 @@
     },
     {
       "source": "Левада-Центр",
-      "added": 0,
-      "status": "error"
+      "added": 1,
+      "status": "ok"
     },
     {
       "source": "ВЦИОМ",
@@ -262,8 +262,8 @@
     },
     {
       "source": "PROfashion",
-      "added": 0,
-      "status": "error"
+      "added": 4,
+      "status": "ok"
     },
     {
       "source": "Fashion Consulting Group — Telegram",
@@ -278,8 +278,16 @@
   ],
   "errors": [
     {
+      "source": "РБК — бизнес и экономика",
+      "error": "The read operation timed out"
+    },
+    {
       "source": "АВТОСТАТ — авторынок",
       "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "РБК Недвижимость — рынок недвижимости",
+      "error": "The read operation timed out"
     },
     {
       "source": "Росстат — новости статистики",
@@ -298,16 +306,24 @@
       "error": "<urlopen error timed out>"
     },
     {
-      "source": "Левада-Центр",
-      "error": "HTTP Error 500: Internal Server Error"
+      "source": "Mediascope — исследования",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "РБК Тренды",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Фармацевтический вестник",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "РБК Исследования рынков",
+      "error": "The read operation timed out"
     },
     {
       "source": "ВЦИОМ",
       "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "PROfashion",
-      "error": "<urlopen error timed out>"
     }
   ],
   "items": [
@@ -41839,6 +41855,65 @@
       "pdf_urls": [],
       "research_primary": false,
       "publisher_id": "romir.ru"
+    },
+    {
+      "id": "a7d19224b53938adb8",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+      "source": "TechCrunch",
+      "published_at": "2026-12-26T21:30:32+00:00",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "categories": [
+        "TechnologyAI"
+      ],
+      "primary_category": "TechnologyAI",
+      "topics": [
+        "Digital и технологии",
+        "Исследования и прогнозы"
+      ],
+      "brands": [],
+      "score": 3.4,
+      "strategic_relevance_score": 68,
+      "why_it_matters": "Международный сигнал, который может повлиять на маркетинг, потребление или бизнес-модели и быть релевантен российскому рынку. Есть исследовательская или прогнозная база.",
+      "market_scope": "Global",
+      "metrics": [],
+      "image_url": "",
+      "source_quality": 4.3,
+      "content_type": "research",
+      "future_signal": false,
+      "future_horizon": [],
+      "publisher_id": "techcrunch.com"
+    },
+    {
+      "id": "edbcf3098589b2170f",
+      "title": "Бизнес-аналитика в fashion: Omnidata выпустила 5 модуль гайда",
+      "url": "https://profashion.ru/business/marketing/biznes-analitika-v-fashion-omnidata-vypustila-5-modul-gayda",
+      "source": "PROfashion",
+      "published_at": "2026-12-25T10:06:00+00:00",
+      "summary": "Эксперты из Love Republic, Mark Formelle, Look (In) и I Want Dress разбирают, как связать продажи, маржу, остатки и закупки. - новости PROfashion/журнал PROfashion",
+      "categories": [
+        "Fashion"
+      ],
+      "primary_category": "Fashion",
+      "topics": [
+        "Рынок и продажи"
+      ],
+      "brands": [],
+      "score": 3.4,
+      "strategic_relevance_score": 68,
+      "why_it_matters": "Сигнал влияет на рыночный, потребительский или коммуникационный контекст и может быть полезен для стратегической работы.",
+      "market_scope": "Russia",
+      "metrics": [],
+      "image_url": "",
+      "source_quality": 4.4,
+      "content_type": "news",
+      "future_signal": false,
+      "future_horizon": [],
+      "pdf_urls": [
+        "https://omnidata.ru/wp-content/uploads/2026/12/Guide_M5.pdf"
+      ],
+      "research_primary": false,
+      "publisher_id": "profashion.ru"
     },
     {
       "id": "6d1b5550d671340b87",
@@ -93130,40 +93205,6 @@
       "publisher_id": "cnews.ru"
     },
     {
-      "id": "9345502a143534b06c",
-      "title": "Что будет со спросом и ценами на вторичное жилье в Москве в 2027 году Эксклюзив",
-      "url": "https://realty.rbc.ru/news/6b24505ab62d0b9a31ed9095",
-      "source": "РБК Недвижимость — рынок недвижимости",
-      "published_at": "2026-12-24T06:00:00+00:00",
-      "summary": "Наиболее вероятный сценарий для рынка вторичного жилья Москвы в 2027 году — это рост цен и спроса, а также пополнение экспозиции «новой вторичкой», прогнозируют эксперты",
-      "categories": [
-        "RealEstate"
-      ],
-      "primary_category": "RealEstate",
-      "topics": [
-        "Потребитель",
-        "Исследования и прогнозы"
-      ],
-      "brands": [],
-      "score": 2.5,
-      "strategic_relevance_score": 50,
-      "relevance_reasons": [
-        "потребитель",
-        "будущий горизонт"
-      ],
-      "why_it_matters": "Отражает динамику спроса, цен, ипотеки, девелопмента и коммерческой недвижимости. Горизонт: 2027. Отобрано как: потребитель, будущий горизонт.",
-      "client_matches": {},
-      "market_scope": "Russia",
-      "future_horizon": [
-        "2027"
-      ],
-      "future_signal": true,
-      "content_type": "forecast",
-      "metrics": [],
-      "source_quality": 4.5,
-      "publisher_id": "rbc.ru"
-    },
-    {
       "id": "c73f15ce8a5d78d4c2",
       "title": "TANK запустил программу продажи сертифицированных автомобилей с пробегом",
       "url": "https://autostat.ru/news/63742",
@@ -104209,6 +104250,40 @@
       ],
       "source_quality": 4.2,
       "publisher_id": "sostav.ru"
+    },
+    {
+      "id": "ee540598ccff28016b",
+      "title": "Дайджест 21.12-27.12: «Магнит» открыл первое гастропространство «Вкускорт», Аптеки «Эркафарм» приостановили работу из-за технического сбоя, 2026-й год стал самым нерентабельным в истории российского ритейла",
+      "url": "https://retail.ru/news/daydzhest-21-12-27-12--27-dekabrya-2026-286190",
+      "source": "Retail.ru — новости",
+      "published_at": "2026-12-27T07:25:00+00:00",
+      "summary": "",
+      "categories": [
+        "Pharma",
+        "Retail"
+      ],
+      "primary_category": "Pharma",
+      "topics": [
+        "Форматы и экспансия",
+        "Исследования и прогнозы"
+      ],
+      "brands": [
+        "Магнит"
+      ],
+      "score": 2.3,
+      "strategic_relevance_score": 46,
+      "relevance_reasons": [
+        "крупный игрок"
+      ],
+      "why_it_matters": "Материал влияет на рыночный или конкурентный контекст. В фокусе: Магнит. Отобрано как: крупный игрок.",
+      "client_matches": {},
+      "market_scope": "Russia",
+      "future_horizon": [],
+      "future_signal": false,
+      "content_type": "news",
+      "metrics": [],
+      "source_quality": 4.5,
+      "publisher_id": "retail.ru"
     },
     {
       "id": "73bed06a013484b637",
@@ -130831,39 +130906,6 @@
       "publisher_id": "sostav.ru"
     },
     {
-      "id": "378b7a27b3784b8f28",
-      "title": "Хуснуллин рассказал о плане по снижению себестоимости жилья в России",
-      "url": "https://realty.rbc.ru/news/6b2cd4c3f8f720ccdf15f0ac",
-      "source": "РБК Недвижимость — рынок недвижимости",
-      "published_at": "2026-12-24T09:10:18+00:00",
-      "summary": "Сократить себестоимость строительства планируется за счет сокращения инвестиционно-строительного цикла и снижения доли финансовых расходов в структуре себестоимости",
-      "categories": [
-        "RealEstate"
-      ],
-      "primary_category": "RealEstate",
-      "topics": [
-        "M&A и инвестиции"
-      ],
-      "brands": [],
-      "score": 1.9,
-      "strategic_relevance_score": 38,
-      "relevance_reasons": [
-        "инвестиции / M&A",
-        "будущий горизонт"
-      ],
-      "why_it_matters": "Отражает динамику спроса, цен, ипотеки, девелопмента и коммерческой недвижимости. Горизонт: future. Отобрано как: инвестиции / M&A, будущий горизонт.",
-      "client_matches": {},
-      "market_scope": "Russia",
-      "future_horizon": [
-        "future"
-      ],
-      "future_signal": true,
-      "content_type": "company_plan",
-      "metrics": [],
-      "source_quality": 4.5,
-      "publisher_id": "rbc.ru"
-    },
-    {
       "id": "2189d2cd01b501f501",
       "title": "Заседания советов директоров «Транснефти», ВТБ, БСП и «Казаньоргсинтеза» - основные события 24 декабря",
       "url": "https://finam.ru/publications/item/zasedaniya-sovetov-direktorov-transnefti-vtb-bsp-i-kazanorgsinteza-osnovnye-sobytiya-24-dekabrya-20261224-0900?news_to_finamb=new_compaigns",
@@ -131103,40 +131145,6 @@
       ],
       "source_quality": 4.2,
       "publisher_id": "sostav.ru"
-    },
-    {
-      "id": "4c3817e4a74344c714",
-      "title": "Дума одобрила отсрочку по выплате неустоек дольщикам до середины 2029-го",
-      "url": "https://realty.rbc.ru/news/6b2a948d9957085a088506e8",
-      "source": "РБК Недвижимость — рынок недвижимости",
-      "published_at": "2026-12-22T16:43:35+00:00",
-      "summary": "Отсрочка распространяется на решения суда, вступившие в силу с 2023 по 2027 год, если к концу нынешнего года выплаты по ним не будут исполнены",
-      "categories": [
-        "RealEstate"
-      ],
-      "primary_category": "RealEstate",
-      "topics": [
-        "Потребитель"
-      ],
-      "brands": [],
-      "score": 1.9,
-      "strategic_relevance_score": 38,
-      "relevance_reasons": [
-        "потребитель",
-        "будущий горизонт"
-      ],
-      "why_it_matters": "Отражает динамику спроса, цен, ипотеки, девелопмента и коммерческой недвижимости. Горизонт: 2029, 2027. Отобрано как: потребитель, будущий горизонт.",
-      "client_matches": {},
-      "market_scope": "Russia",
-      "future_horizon": [
-        "2029",
-        "2027"
-      ],
-      "future_signal": true,
-      "content_type": "news",
-      "metrics": [],
-      "source_quality": 4.5,
-      "publisher_id": "rbc.ru"
     },
     {
       "id": "d043da77bc33e44025",
